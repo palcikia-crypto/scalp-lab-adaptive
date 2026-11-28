@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T11:16:47Z",
- "equity": 1363.44,
- "peak": 1363.44,
+ "updated": "2026-11-28T19:06:42Z",
+ "equity": 1381.1,
+ "peak": 1381.1,
  "drawdown_pct": 0.0,
  "global_mult": 1.0,
  "alerts": [
@@ -25,8 +25,8 @@
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-5m": {
-   "n_paper": 12,
-   "avg_paper_pct": -1.208,
+   "n_paper": 13,
+   "avg_paper_pct": -0.618,
    "bt_expect_pct": null
   },
   "spike_revert-SUIUSDT-15m": {
@@ -35,13 +35,13 @@
    "bt_expect_pct": null
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 29,
-   "avg_paper_pct": -0.035,
+   "n_paper": 31,
+   "avg_paper_pct": 0.069,
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 22,
-   "avg_paper_pct": 0.086,
+   "n_paper": 24,
+   "avg_paper_pct": -0.069,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
