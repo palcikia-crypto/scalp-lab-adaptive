@@ -1,12 +1,10 @@
 {
- "updated": "2026-11-28T19:06:42Z",
- "equity": 1381.1,
+ "updated": "2026-11-29T00:49:38Z",
+ "equity": 1343.63,
  "peak": 1381.1,
- "drawdown_pct": 0.0,
+ "drawdown_pct": 2.71,
  "global_mult": 1.0,
- "alerts": [
-  "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
- ],
+ "alerts": [],
  "actions": [],
  "per_strategy": {
   "bb_regime-NEARUSDT-1m": {
@@ -20,8 +18,8 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-1m": {
-   "n_paper": 14,
-   "avg_paper_pct": 0.87,
+   "n_paper": 15,
+   "avg_paper_pct": 0.599,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-5m": {
@@ -40,13 +38,13 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 24,
-   "avg_paper_pct": -0.069,
+   "n_paper": 27,
+   "avg_paper_pct": -0.326,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 10,
-   "avg_paper_pct": 1.161,
+   "n_paper": 11,
+   "avg_paper_pct": 0.958,
    "bt_expect_pct": null
   }
  }

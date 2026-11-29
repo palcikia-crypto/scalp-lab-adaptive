@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28T19:06:42Z",
+ "updated": "2026-11-29T00:49:38Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 4860,
-  "done": 4860,
+  "total": 4878,
+  "done": 4878,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 464,
+  "checked": 466,
   "passed": 20,
   "passed_list": [
    {
@@ -86,7 +86,7 @@
    },
    {
     "key": "spike_revert-XRPUSDT-15m",
-    "sharpe": 3.84
+    "sharpe": 3.72
    },
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -96,16 +96,18 @@
  },
  "brain": {
   "regimes": {
-   "calm": 4,
-   "range": 4
+   "range": 5,
+   "spike": 1,
+   "trend": 1,
+   "calm": 1
   },
   "learned": {
-   "meanrev:range": 0.16,
-   "meanrev:calm": 0.159,
-   "meanrev:spike": -0.4,
+   "meanrev:range": 0.063,
+   "meanrev:calm": 0.177,
+   "meanrev:spike": -0.297,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.327,
+   "meanrev:trend": 0.223,
    "meanrev:chop": -0.273
   },
   "confidence_pct": {
@@ -120,31 +122,29 @@
  },
  "reality": {
   "mult": 1.0,
-  "drawdown_pct": 0.0,
-  "alerts": [
-   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
-  ]
+  "drawdown_pct": 2.71,
+  "alerts": []
  },
  "paper": {
-  "equity": 1381.1,
-  "pnl_pct": 38.11,
-  "winrate": 67.3,
-  "n_trades": 156,
-  "open": 4,
+  "equity": 1343.63,
+  "pnl_pct": 34.36,
+  "winrate": 66.0,
+  "n_trades": 162,
+  "open": 2,
   "portfolio": [
-   {
-    "key": "bb_maker-NEARUSDT-1m",
-    "weight": 1.82,
-    "fit": 1.3,
-    "gold": false,
-    "signal": 1.0
-   },
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.65,
     "fit": 1.3,
     "gold": false,
     "signal": 1.0
+   },
+   {
+    "key": "bb_maker-NEARUSDT-5m",
+    "weight": 1.417,
+    "fit": 1.3,
+    "gold": false,
+    "signal": 0.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
@@ -162,8 +162,8 @@
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.778,
-    "fit": 0.72,
+    "weight": 1.404,
+    "fit": 1.3,
     "gold": true,
     "signal": 0.0
    },
@@ -172,21 +172,21 @@
     "weight": 0.65,
     "fit": 1.3,
     "gold": false,
-    "signal": 1.0
-   },
-   {
-    "key": "bb_maker-NEARUSDT-5m",
-    "weight": 1.391,
-    "fit": 1.3,
-    "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 1.391,
+    "weight": 1.404,
     "fit": 1.3,
     "gold": false,
     "signal": 1.0
+   },
+   {
+    "key": "spike_bb-BNBUSDT-5m",
+    "weight": 1.339,
+    "fit": 1.3,
+    "gold": false,
+    "signal": 0.0
    }
   ]
  },
