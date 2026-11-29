@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T17:09:15Z",
- "equity": 1344.82,
- "peak": 1381.1,
- "drawdown_pct": 2.63,
+ "updated": "2026-11-29T23:21:36Z",
+ "equity": 1394.84,
+ "peak": 1394.84,
+ "drawdown_pct": 0.0,
  "global_mult": 1.0,
  "alerts": [],
  "actions": [],
@@ -33,13 +33,13 @@
    "bt_expect_pct": null
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "n_paper": 37,
-   "avg_paper_pct": 0.225,
+   "n_paper": 39,
+   "avg_paper_pct": 0.571,
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 30,
-   "avg_paper_pct": 0.29,
+   "n_paper": 33,
+   "avg_paper_pct": 0.69,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
