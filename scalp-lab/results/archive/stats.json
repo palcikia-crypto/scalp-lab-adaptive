@@ -1,7 +1,7 @@
 {
- "total": 6728,
+ "total": 6746,
  "backtest_results": 4232,
- "admitted": 206,
+ "admitted": 212,
  "waves": {
   "frontier": 2480,
   "base": 2306,
@@ -17,7 +17,7 @@
   "combo": 180,
   "pump-dump": 120,
   "pump-dump-2": 180,
-  "gold": 390
+  "gold": 408
  },
- "updated": "2026-11-29T08:15:00Z"
+ "updated": "2026-11-29T17:09:53Z"
 }
