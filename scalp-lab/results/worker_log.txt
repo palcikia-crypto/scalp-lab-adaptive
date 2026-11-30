@@ -1,24 +1,22 @@
-done gold-vwap_reversion-ATOMUSDT-15m
-done gold-flow_fade-APTUSDT-15m
-done gold-spike_follow-UNIUSDT-15m
-done gold-vol_burst_revert-SOLUSDT-15m
-done gold-ema_snap-PEPEUSDT-15m
-done gold-vol_burst_revert-FILUSDT-1m
+done gold-wick_vol-DOTUSDT-15m
+done gold-bb_vol-PEPEUSDT-5m
+done gold-bb_maker-DOGEUSDT-15m
+done gold-streak_reversion-LTCUSDT-15m
+done gold-bb_regime-DOTUSDT-15m
+done gold-vol_burst_revert-ETHUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-bb_maker-PEPEUSDT-15m
-done gold-bb_regime-FILUSDT-5m
-done gold-level_fade-NEARUSDT-5m
-done gold-wick_vol-DOGEUSDT-5m
-done gold-volume_surge-DOTUSDT-15m
-done gold-flow_fade-LINKUSDT-15m
+done gold-bb_fast-LINKUSDT-15m
+done gold-streak_bb-XRPUSDT-5m
+done gold-wick_vol-LTCUSDT-15m
+done gold-vol_pop-NEARUSDT-15m
+done gold-ema_snap-BTCUSDT-15m
+done gold-level_fade-LTCUSDT-15m
 gold: 6 leaders -> robustness check
-done gold-spike_follow-DOGEUSDT-5m
-deriv enrich skip: funding deriv request cap 1000ARBUSDT
-deriv enrich skip: metrics deriv request cap 1000ARBUSDT
-done gold-funding_revert-ARBUSDT-15m
-done gold-vol_pop-LINKUSDT-15m
-done gold-spike_revert-PEPEUSDT-15m
-done gold-vol_burst_revert-DOGEUSDT-15m
-done gold-vol_burst_revert-SUIUSDT-15m
+done gold-ema_snap-XRPUSDT-5m
+done gold-vol_pop-PEPEUSDT-15m
+done gold-vwap_reversion-OPUSDT-15m
+done gold-bb_regime-PEPEUSDT-5m
+done gold-flow_fade-SUIUSDT-15m
+done gold-streak_bb-APTUSDT-15m
 gold: 6 leaders -> robustness check
 processed 18

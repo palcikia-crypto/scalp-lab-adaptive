@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.07, "base_pf": 0.999, "neighbor_median_sharpe": -0.22, "n_neighbors": 6, "sharpe_half1": -1.85, "sharpe_half2": 1.57, "mc_p5_total": -1.4613, "folds": 47, "params": {"k": 2.0, "n": 100, "vz_max": 1.0}, "kind": "gold", "symbol": "PEPEUSDT", "tf": "5m", "strategy": "bb_regime", "fee_mode": "maker"}
