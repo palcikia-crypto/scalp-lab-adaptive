@@ -1,34 +1,23 @@
-done gold-vol_drift-ARBUSDT-15m
-done gold-streak_reversion-LTCUSDT-5m
-done gold-squeeze_pop-ARBUSDT-1m
-done gold-vwap_reversion-LINKUSDT-5m
-done gold-vol_pop-ATOMUSDT-15m
-deriv enrich skip: metrics no metrics data for 1000XRPUSDT
-done gold-funding_revert-XRPUSDT-5m
-rotation: 10 re-verify tasks -> results/queue190.json
+done gold-bb_regime-UNIUSDT-15m
+done gold-ema_snap-AVAXUSDT-15m
+done gold-bb_regime-BNBUSDT-5m
+done gold-streak_vol-OPUSDT-5m
+done gold-flow_fade-UNIUSDT-15m
+done gold-streak_bb-APTUSDT-5m
 gold: 6 leaders -> robustness check
-done rot-20261201-vol_burst_revert-ARBUSDT-15m
-done rot-20261201-bb_maker-NEARUSDT-5m
-done rot-20261201-vol_burst_revert-ARBUSDT-5m
-done rot-20261201-spike_revert-SUIUSDT-15m
-done rot-20261201-wick_vol-FILUSDT-5m
-done rot-20261201-bollinger_reversion-NEARUSDT-5m
-done rot-20261201-wick_vol-OPUSDT-15m
-done rot-20261201-wick_vol-APTUSDT-15m
-done rot-20261201-ema_snap-NEARUSDT-5m
-done rot-20261201-vol_drift-PEPEUSDT-15m
-done gold-streak_vol-BNBUSDT-15m
-done gold-level_fade-FILUSDT-15m
-done gold-bb_maker-ADAUSDT-15m
-done gold-vol_drift-ARBUSDT-5m
-done gold-streak_reversion-APTUSDT-5m
-done gold-vwap_reversion-BTCUSDT-15m
+done gold-bb_regime-UNIUSDT-5m
+done gold-vol_burst_revert-DOGEUSDT-5m
+done gold-flow_fade-DOGEUSDT-15m
+done gold-vol_burst_revert-BNBUSDT-5m
+done gold-bb_fast-SUIUSDT-5m
+done gold-streak_vol-DOGEUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-level_fade-UNIUSDT-15m
-done gold-flow_fade-ADAUSDT-5m
-done gold-bb_regime-ADAUSDT-15m
-done gold-streak_vol-ARBUSDT-5m
-done gold-vol_drift-DOGEUSDT-15m
-done gold-streak_bb-LINKUSDT-15m
+done gold-vol_pop-PEPEUSDT-5m
+done gold-ema_snap-UNIUSDT-5m
+done gold-streak_vol-DOTUSDT-5m
+done gold-ema_snap-SOLUSDT-5m
+deriv enrich skip: metrics no metrics data for 1000DOTUSDT
+done gold-funding_revert-DOTUSDT-15m
+done gold-spike_follow-DOTUSDT-15m
 gold: 6 leaders -> robustness check
-processed 28
+processed 18
