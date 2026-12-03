@@ -96,3 +96,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.WORKER_PAT }}
         run: gh workflow run bt-worker.yml --repo palcikia-crypto/scalp-lab-adaptive --ref main || true
+# kick: verify shift machinery 2026-12-03 (no logic changes)
