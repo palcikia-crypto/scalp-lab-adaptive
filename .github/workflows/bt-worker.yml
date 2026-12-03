@@ -2,7 +2,9 @@ name: BT Worker
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # подстраховка: GitHub троттлит и пропускает частые cron, поэтому частота
+    # повышена, а повторные запуски отсекает гейт по свежести данных
+    - cron: '*/10 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,55 +22,77 @@ concurrency:
 jobs:
   worker:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
+      - name: Gate - skip if a fresh cycle just ran
+        id: gate
+        env:
+          EVT: ${{ github.event_name }}
+        run: |
+          if [ "$EVT" = "workflow_dispatch" ]; then
+            echo "run=run" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          AGE=$(python3 -c "import json,datetime,pathlib; d=json.loads(pathlib.Path('scalp-lab/results/paper.json').read_text()); print(int((datetime.datetime.utcnow()-datetime.datetime.strptime(d['updated'],'%Y-%m-%dT%H:%M:%SZ')).total_seconds()/60))" 2>/dev/null || echo 9999)
+          echo "data age: ${AGE} min"
+          if [ "$AGE" -lt 30 ]; then
+            echo "run=skip" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=run" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'run'
         with:
           python-version: '3.11'
 
       - name: Install deps
+        if: steps.gate.outputs.run == 'run'
         run: pip install pandas numpy requests
 
-      - name: Run worker (queue + waves)
+      - name: Trading shift (loop of ~30-min cycles for ~5.5 hours)
+        if: steps.gate.outputs.run == 'run'
         working-directory: scalp-lab
-        run: timeout 480 python worker.py --budget 32 > results/worker_log.txt 2> results/worker_err.txt || echo "worker exit nonzero" > results/worker_flag.txt
-
-      - name: Run reporter
-        working-directory: scalp-lab
-        run: python reporter.py > results/reporter_log.txt 2> results/reporter_err.txt || echo "reporter exit nonzero" > results/reporter_flag.txt
-
-      - name: Brain (market regime)
-        working-directory: scalp-lab
-        run: python brain.py > results/brain_log.txt 2> results/brain_err.txt || echo "brain exit nonzero" > results/brain_flag.txt
-
-      - name: Reality check
-        working-directory: scalp-lab
-        run: python reality_check.py > results/reality_log.txt 2> results/reality_err.txt || echo "reality exit nonzero" > results/reality_flag.txt
-
-      - name: System status + log
-        working-directory: scalp-lab
-        run: python status.py > results/status_log.txt 2> results/status_err.txt || echo "status exit nonzero" > results/status_flag.txt
-
-      - name: Paper trading (adaptive + brain + reality)
-        working-directory: scalp-lab
-        run: timeout 180 python paper.py > results/paper_log.txt 2> results/paper_err.txt || echo "paper exit nonzero" > results/paper_flag.txt
-
-      - name: Live verification on real Binance data
-        working-directory: scalp-lab
-        run: timeout 240 python live_check.py > results/livecheck_log.txt 2> results/livecheck_err.txt || echo "live_check exit nonzero" > results/livecheck_flag.txt
-
-      - name: Strategy archive (save every developed strategy)
-        working-directory: scalp-lab
-        run: python strategy_archive.py > results/archive_log.txt 2> results/archive_err.txt || echo "archive exit nonzero" > results/archive_flag.txt
-
-      - name: Commit results
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet && echo "no changes" || git commit -m "bt: auto results $(date -u +'%m-%d %H:%M')"
-          git push || (git fetch origin && git rebase origin/main && git push)
+          set -u
+          START=$(date +%s)
+          CYCLE=0
+          while :; do
+            CYCLE=$((CYCLE+1))
+            echo "=== cycle $CYCLE $(date -u +'%H:%M') ==="
+            timeout 480 python worker.py --budget 32 > results/worker_log.txt 2> results/worker_err.txt || echo "worker exit nonzero" > results/worker_flag.txt
+            python reporter.py > results/reporter_log.txt 2> results/reporter_err.txt || echo "reporter exit nonzero" > results/reporter_flag.txt
+            python brain.py > results/brain_log.txt 2> results/brain_err.txt || echo "brain exit nonzero" > results/brain_flag.txt
+            python reality_check.py > results/reality_log.txt 2> results/reality_err.txt || echo "reality exit nonzero" > results/reality_flag.txt
+            python status.py > results/status_log.txt 2> results/status_err.txt || echo "status exit nonzero" > results/status_flag.txt
+            timeout 180 python paper.py > results/paper_log.txt 2> results/paper_err.txt || echo "paper exit nonzero" > results/paper_flag.txt
+            timeout 240 python live_check.py > results/livecheck_log.txt 2> results/livecheck_err.txt || echo "live_check exit nonzero" > results/livecheck_flag.txt
+            python strategy_archive.py > results/archive_log.txt 2> results/archive_err.txt || echo "archive exit nonzero" > results/archive_flag.txt
+            cd "$GITHUB_WORKSPACE"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git pull --rebase origin main || true
+            git add -A
+            git diff --cached --quiet || git commit -m "bt: auto results $(date -u +'%m-%d %H:%M')"
+            git push || (git fetch origin && git rebase origin/main && git push)
+            cd scalp-lab
+            NOW=$(date +%s)
+            if [ $((NOW-START)) -gt 19200 ]; then echo "shift deadline reached"; break; fi
+            sleep 1500
+          done
 
-# kick: one-time manual wake-up 2026-12-03 (GitHub schedule throttling; no logic changes)
+      - name: Check for self-kick PAT
+        id: pat
+        if: steps.gate.outputs.run == 'run'
+        env:
+          PAT: ${{ secrets.WORKER_PAT }}
+        run: |
+          if [ -n "$PAT" ]; then echo "has=yes" >> "$GITHUB_OUTPUT"; else echo "has=no" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Self-kick next shift (activates when WORKER_PAT secret is set)
+        if: steps.pat.outputs.has == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.WORKER_PAT }}
+        run: gh workflow run bt-worker.yml --repo palcikia-crypto/scalp-lab-adaptive --ref main || true
