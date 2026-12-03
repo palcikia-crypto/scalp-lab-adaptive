@@ -1,23 +1,22 @@
-done gold-bb_regime-UNIUSDT-15m
-done gold-ema_snap-AVAXUSDT-15m
-done gold-bb_regime-BNBUSDT-5m
-done gold-streak_vol-OPUSDT-5m
-done gold-flow_fade-UNIUSDT-15m
-done gold-streak_bb-APTUSDT-5m
+done gold-vwap_reversion-ADAUSDT-5m
+done gold-streak_bb-DOGEUSDT-15m
+done gold-bb_vol-LTCUSDT-1m
+done gold-streak_bb-ETHUSDT-15m
+done gold-bb_regime-LTCUSDT-15m
+done gold-vol_drift-ADAUSDT-15m
 gold: 6 leaders -> robustness check
-done gold-bb_regime-UNIUSDT-5m
-done gold-vol_burst_revert-DOGEUSDT-5m
-done gold-flow_fade-DOGEUSDT-15m
-done gold-vol_burst_revert-BNBUSDT-5m
-done gold-bb_fast-SUIUSDT-5m
-done gold-streak_vol-DOGEUSDT-5m
+done gold-donchian_trend-FILUSDT-15m
+done gold-vwap_reversion-SOLUSDT-15m
+done gold-bb_vol-XRPUSDT-5m
+done gold-bb_maker-ADAUSDT-5m
+done gold-vol_burst_revert-LTCUSDT-1m
+done gold-vol_drift-ETHUSDT-15m
 gold: 6 leaders -> robustness check
-done gold-vol_pop-PEPEUSDT-5m
-done gold-ema_snap-UNIUSDT-5m
-done gold-streak_vol-DOTUSDT-5m
-done gold-ema_snap-SOLUSDT-5m
-deriv enrich skip: metrics no metrics data for 1000DOTUSDT
-done gold-funding_revert-DOTUSDT-15m
-done gold-spike_follow-DOTUSDT-15m
+done gold-bb_regime-BNBUSDT-15m
+done gold-streak_bb-DOGEUSDT-5m
+done gold-spike_follow-DOGEUSDT-15m
+done gold-vol_drift-UNIUSDT-5m
+done gold-vwap_reversion-FILUSDT-5m
+done gold-streak_vol-OPUSDT-15m
 gold: 6 leaders -> robustness check
 processed 18
