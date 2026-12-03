@@ -1,0 +1,1 @@
+{"gold": true, "base_sharpe": 1.19, "base_pf": 1.169, "neighbor_median_sharpe": 0.93, "n_neighbors": 6, "sharpe_half1": 1.43, "sharpe_half2": 0.92, "mc_p5_total": -0.0339, "folds": 47, "params": {"h": 60, "pct": 0.03, "vz": 2.0}, "kind": "gold", "symbol": "ADAUSDT", "tf": "5m", "strategy": "spike_follow", "fee_mode": "taker"}

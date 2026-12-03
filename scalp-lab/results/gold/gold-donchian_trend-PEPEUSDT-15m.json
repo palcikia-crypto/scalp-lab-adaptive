@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.62, "base_pf": 0.919, "neighbor_median_sharpe": -0.21, "n_neighbors": 2, "sharpe_half1": -1.76, "sharpe_half2": 0.22, "mc_p5_total": -0.4355, "folds": 22, "params": {"n": 384}, "kind": "gold", "symbol": "PEPEUSDT", "tf": "15m", "strategy": "donchian_trend", "fee_mode": "taker"}
