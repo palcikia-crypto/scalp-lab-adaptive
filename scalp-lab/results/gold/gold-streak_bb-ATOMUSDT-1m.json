@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.59, "base_pf": 0.998, "neighbor_median_sharpe": -0.55, "n_neighbors": 6, "sharpe_half1": -0.12, "sharpe_half2": -0.94, "mc_p5_total": -0.8065, "folds": 31, "params": {"h": 60, "k": 1.5, "n_streak": 3}, "kind": "gold", "symbol": "ATOMUSDT", "tf": "1m", "strategy": "streak_bb", "fee_mode": "maker"}
