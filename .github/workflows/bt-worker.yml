@@ -70,3 +70,5 @@ jobs:
           git add -A
           git diff --cached --quiet && echo "no changes" || git commit -m "bt: auto results $(date -u +'%m-%d %H:%M')"
           git push || (git fetch origin && git rebase origin/main && git push)
+
+# kick: one-time manual wake-up 2026-12-03 (GitHub schedule throttling; no logic changes)
