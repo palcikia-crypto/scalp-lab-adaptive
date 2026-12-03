@@ -2,13 +2,13 @@ strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wav
 vol_burst_revert,ARBUSDT,15m,2.49,1.059,2.29,209,22,1.0,365,,passed
 bb_maker,NEARUSDT,5m,2.367,1.028,2.25,3787,47,1.0,365,,passed
 crash_revert,SUIUSDT,1m,2.26,1.499,1.47,14,31,0.48,180,,filtered
+vol_burst_revert,ARBUSDT,5m,2.187,1.029,2.08,619,47,1.0,365,,passed
 spike_follow,SOLUSDT,1m,2.041,1.111,1.33,92,31,0.42,180,,filtered
-vol_burst_revert,ARBUSDT,5m,1.96,1.033,1.86,689,47,1.0,365,,passed
 spike_revert,SUIUSDT,15m,1.859,1.077,1.71,290,22,1.0,365,,passed
-wick_vol,FILUSDT,5m,1.857,1.025,1.76,1120,47,1.0,365,,passed
 spike_bb,SOLUSDT,1m,1.732,1.139,1.13,44,31,0.58,180,,filtered
 wick_vol,OPUSDT,15m,1.652,1.073,1.52,275,22,1.0,365,,passed
 wick_vol,APTUSDT,15m,1.582,1.054,1.45,783,22,1.0,365,,passed
+wick_vol,FILUSDT,5m,1.572,1.027,1.49,941,47,1.0,365,,passed
 crash_revert,ATOMUSDT,15m,1.558,1.11,1.43,61,22,0.23,365,,filtered
 spike_bb,OPUSDT,1m,1.548,1.061,1.01,140,31,0.35,180,,filtered
 crash_revert,LTCUSDT,15m,1.538,1.199,1.41,32,22,0.18,365,,filtered
@@ -286,7 +286,6 @@ vol_burst_revert,OPUSDT,1m,0.255,1.002,0.17,2035,31,0.35,180,,filtered
 bb_vol,NEARUSDT,5m,0.252,1.004,0.24,1118,47,0.15,365,,filtered
 ema_snap,DOTUSDT,5m,0.251,1.005,0.24,1888,47,0.32,365,,filtered
 crash_revert,LINKUSDT,15m,0.25,1.02,0.23,66,22,0.14,365,,filtered
-bb_fast,LTCUSDT,15m,0.249,1.007,0.46,5229,22,0.41,1460,,filtered
 vol_burst_revert,UNIUSDT,5m,0.244,1.004,0.23,873,47,0.45,365,,filtered
 spike_follow,OPUSDT,15m,0.24,1.009,0.22,253,22,0.27,365,,filtered
 bb_fast,ADAUSDT,15m,0.239,1.006,0.22,1038,22,0.45,365,,filtered
@@ -476,6 +475,7 @@ qr_revert,DOGEUSDT,15m,-0.007,1.0,-0.01,633,22,0.59,365,,filtered
 ema_snap,NEARUSDT,1m,-0.011,1.0,-0.01,4096,31,0.29,180,,filtered
 bb_vol,LINKUSDT,5m,-0.017,1.0,-0.02,1144,47,0.15,365,,filtered
 bb_maker,UNIUSDT,15m,-0.018,1.0,-0.02,586,22,0.32,365,,filtered
+bb_fast,LTCUSDT,15m,-0.021,0.999,-0.03,2754,22,0.41,730,,filtered
 squeeze_pop,BNBUSDT,5m,-0.022,0.999,-0.02,210,47,0.36,365,,filtered
 qr_revert,OPUSDT,1m,-0.024,1.0,-0.02,5399,32,0.44,180,,filtered
 spike_bb,OPUSDT,15m,-0.029,0.999,-0.03,194,22,0.23,365,,filtered
