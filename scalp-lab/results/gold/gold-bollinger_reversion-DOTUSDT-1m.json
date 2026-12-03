@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -2.42, "base_pf": 0.98, "neighbor_median_sharpe": -3.04, "n_neighbors": 4, "sharpe_half1": -0.68, "sharpe_half2": -3.81, "mc_p5_total": -0.9423, "folds": 31, "params": {"k": 3.0, "n": 50}, "kind": "gold", "symbol": "DOTUSDT", "tf": "1m", "strategy": "bollinger_reversion", "fee_mode": "maker"}

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T03:31:28Z",
+ "updated": "2026-12-03T03:58:34Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 5086,
-  "done": 5086,
+  "total": 5104,
+  "done": 5104,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 564,
-  "passed": 21,
+  "checked": 582,
+  "passed": 22,
   "passed_list": [
    {
     "key": "streak_vol-LTCUSDT-15m",
@@ -77,6 +77,10 @@
     "sharpe": 1.11
    },
    {
+    "key": "spike_revert-ARBUSDT-5m",
+    "sharpe": 1.33
+   },
+   {
     "key": "bollinger_reversion-SUIUSDT-15m",
     "sharpe": 1.45
    },
@@ -100,17 +104,17 @@
  },
  "brain": {
   "regimes": {
-   "range": 1,
-   "calm": 4,
+   "range": 2,
+   "calm": 3,
    "trend": 2
   },
   "learned": {
-   "meanrev:range": -0.753,
-   "meanrev:calm": 0.836,
+   "meanrev:range": -0.818,
+   "meanrev:calm": 0.881,
    "meanrev:spike": -0.199,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.263,
+   "meanrev:trend": 0.285,
    "meanrev:chop": -0.273
   },
   "confidence_pct": {

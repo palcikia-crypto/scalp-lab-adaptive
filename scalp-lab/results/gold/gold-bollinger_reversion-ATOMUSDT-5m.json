@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.6, "base_pf": 1.01, "neighbor_median_sharpe": 0.91, "n_neighbors": 4, "sharpe_half1": 0.51, "sharpe_half2": 0.68, "mc_p5_total": -0.3496, "folds": 47, "params": {"k": 3.0, "n": 50}, "kind": "gold", "symbol": "ATOMUSDT", "tf": "5m", "strategy": "bollinger_reversion", "fee_mode": "maker"}
