@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.88, "base_pf": 0.988, "neighbor_median_sharpe": -1.11, "n_neighbors": 4, "sharpe_half1": -1.28, "sharpe_half2": -0.47, "mc_p5_total": -1.0824, "folds": 47, "params": {"h": 60, "vz": 4.0}, "kind": "gold", "symbol": "ATOMUSDT", "tf": "5m", "strategy": "vol_burst_revert", "fee_mode": "maker"}
