@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.08, "base_pf": 0.972, "neighbor_median_sharpe": -0.83, "n_neighbors": 4, "sharpe_half1": 0.01, "sharpe_half2": -2.52, "mc_p5_total": -0.7305, "folds": 47, "params": {"k": 2.5, "n": 10}, "kind": "gold", "symbol": "SOLUSDT", "tf": "5m", "strategy": "bb_fast", "fee_mode": "maker"}

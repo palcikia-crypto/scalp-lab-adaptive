@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.14, "base_pf": 1.003, "neighbor_median_sharpe": 0.27, "n_neighbors": 4, "sharpe_half1": 0.47, "sharpe_half2": -0.36, "mc_p5_total": -1.0267, "folds": 22, "params": {"h": 30, "z": 1.5}, "kind": "gold", "symbol": "OPUSDT", "tf": "15m", "strategy": "funding_revert", "fee_mode": "maker"}
