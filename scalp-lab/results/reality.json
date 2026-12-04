@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T14:45:27Z",
- "equity": 1560.92,
+ "updated": "2026-12-04T15:12:12Z",
+ "equity": 1565.78,
  "peak": 1606.77,
- "drawdown_pct": 2.85,
+ "drawdown_pct": 2.55,
  "global_mult": 1.0,
  "alerts": [
   "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
@@ -45,8 +45,8 @@
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {
-   "n_paper": 55,
-   "avg_paper_pct": 1.234,
+   "n_paper": 56,
+   "avg_paper_pct": 0.784,
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
