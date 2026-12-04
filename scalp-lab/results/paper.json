@@ -11,7 +11,7 @@
    "opened": "2026-12-03 09:45:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-04 04:00:00",
+   "last_ts": "2026-12-04 04:30:00",
    "last_px": 0.1188,
    "fund": 0.0,
    "weight": 0.0,
@@ -4204,14 +4204,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-04 04:15:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-04 04:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-04 04:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 04:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-04 04:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-04 04:40:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-04 04:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-04 04:40:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 04:40:00",
+  "wick_vol-FILUSDT-5m": "2026-12-04 04:40:00"
  },
- "updated": "2026-12-04T04:20:52Z",
- "runs": 217,
+ "updated": "2026-12-04T04:48:20Z",
+ "runs": 218,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -4223,12 +4223,12 @@
    "n_recent": 8
   },
   "bb_maker-NEARUSDT-5m": {
-   "weight": 0.5,
+   "weight": 1.24,
    "mode": "live",
-   "reason": "минусовая серия (-0.3%, 0 убытков подряд) — размер снижен",
-   "recent_pnl": -0.28,
+   "reason": "стабильный плюс (wr 70%, +4.8%) — размер повышен",
+   "recent_pnl": 4.77,
    "recent_wr": 70.0,
-   "loss_streak": 0,
+   "loss_streak": 1,
    "n_recent": 10
   },
   "vol_burst_revert-ARBUSDT-5m": {
@@ -4268,9 +4268,9 @@
  },
  "reality": {
   "mult": 0.6,
-  "dd_pct": 6.22,
+  "dd_pct": 6.33,
   "alerts": [
-   "Просадка 6.2% от пика: глобальный размер x0.6"
+   "Просадка 6.3% от пика: глобальный размер x0.6"
   ]
  },
  "tops": [
@@ -4291,8 +4291,8 @@
    "weight": 0.0,
    "fit": 1.3,
    "mode": "shadow",
-   "sig_last": "2026-12-04 04:00:00",
-   "sig_pct": 53.61
+   "sig_last": "2026-12-04 04:30:00",
+   "sig_pct": 53.78
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -4308,11 +4308,11 @@
    "oos_sharpe": 2.37,
    "score": 2.37,
    "signal": 1.0,
-   "weight": 0.39,
+   "weight": 0.967,
    "fit": 1.3,
    "mode": "live",
-   "sig_last": "2026-12-04 04:15:00",
-   "sig_pct": 64.76
+   "sig_last": "2026-12-04 04:40:00",
+   "sig_pct": 64.02
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",

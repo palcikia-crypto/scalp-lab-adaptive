@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.56, "base_pf": 0.987, "neighbor_median_sharpe": -0.77, "n_neighbors": 4, "sharpe_half1": 0.49, "sharpe_half2": -1.62, "mc_p5_total": -0.6581, "folds": 47, "params": {"k": 3.0, "n": 20}, "kind": "gold", "symbol": "LINKUSDT", "tf": "5m", "strategy": "bollinger_reversion", "fee_mode": "maker"}

@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-04T04:20:26Z",
+ "updated": "2026-12-04T04:47:54Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 5320,
-  "done": 5320,
+  "total": 5338,
+  "done": 5338,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 798,
+  "checked": 816,
   "passed": 22,
   "passed_list": [
    {
@@ -104,12 +104,11 @@
  },
  "brain": {
   "regimes": {
-   "range": 3,
-   "calm": 2
+   "range": 5
   },
   "learned": {
-   "meanrev:range": 0.012,
-   "meanrev:calm": 0.236,
+   "meanrev:range": 0.088,
+   "meanrev:calm": 0.251,
    "meanrev:spike": -0.22,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -128,17 +127,17 @@
  },
  "reality": {
   "mult": 0.6,
-  "drawdown_pct": 6.22,
+  "drawdown_pct": 6.33,
   "alerts": [
-   "Просадка 6.2% от пика: глобальный размер x0.6"
+   "Просадка 6.3% от пика: глобальный размер x0.6"
   ]
  },
  "paper": {
-  "equity": 1506.88,
-  "pnl_pct": 50.69,
-  "winrate": 66.5,
-  "n_trades": 221,
-  "open": 2,
+  "equity": 1505.07,
+  "pnl_pct": 50.51,
+  "winrate": 66.2,
+  "n_trades": 222,
+  "open": 1,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
