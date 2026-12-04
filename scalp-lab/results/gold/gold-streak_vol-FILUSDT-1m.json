@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -3.25, "base_pf": 0.975, "neighbor_median_sharpe": -3.33, "n_neighbors": 6, "sharpe_half1": -0.1, "sharpe_half2": -6.11, "mc_p5_total": -1.7126, "folds": 32, "params": {"h": 60, "n_streak": 3, "vz": 3.0}, "kind": "gold", "symbol": "FILUSDT", "tf": "1m", "strategy": "streak_vol", "fee_mode": "maker"}

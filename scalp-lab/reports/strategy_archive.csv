@@ -6373,6 +6373,7 @@ bb_regime,APTUSDT,15m,gold,,,,,,,0,0,gold-bb_regime-APTUSDT-15m
 bb_regime,APTUSDT,1m,gold,,,,,,,0,0,gold-bb_regime-APTUSDT-1m
 bb_regime,APTUSDT,5m,gold,,,,,,,0,0,gold-bb_regime-APTUSDT-5m
 bb_regime,ARBUSDT,15m,gold,,,,,,,0,0,gold-bb_regime-ARBUSDT-15m
+bb_regime,ARBUSDT,1m,gold,,,,,,,0,0,gold-bb_regime-ARBUSDT-1m
 bb_regime,ARBUSDT,5m,gold,,,,,,,0,0,gold-bb_regime-ARBUSDT-5m
 bb_regime,ATOMUSDT,15m,gold,,,,,,,0,0,gold-bb_regime-ATOMUSDT-15m
 bb_regime,ATOMUSDT,1m,gold,,,,,,,0,0,gold-bb_regime-ATOMUSDT-1m
@@ -6451,6 +6452,7 @@ bb_vol,DOTUSDT,15m,gold,,,,,,,0,0,gold-bb_vol-DOTUSDT-15m
 bb_vol,DOTUSDT,1m,gold,,,,,,,0,0,gold-bb_vol-DOTUSDT-1m
 bb_vol,DOTUSDT,5m,gold,,,,,,,0,0,gold-bb_vol-DOTUSDT-5m
 bb_vol,ETHUSDT,15m,gold,,,,,,,0,0,gold-bb_vol-ETHUSDT-15m
+bb_vol,ETHUSDT,1m,gold,,,,,,,0,0,gold-bb_vol-ETHUSDT-1m
 bb_vol,ETHUSDT,5m,gold,,,,,,,0,0,gold-bb_vol-ETHUSDT-5m
 bb_vol,FILUSDT,15m,gold,,,,,,,0,0,gold-bb_vol-FILUSDT-15m
 bb_vol,FILUSDT,1m,gold,,,,,,,0,0,gold-bb_vol-FILUSDT-1m
@@ -6525,6 +6527,7 @@ bollinger_reversion,PEPEUSDT,15m,gold,,,,,,,0,0,gold-bollinger_reversion-PEPEUSD
 bollinger_reversion,PEPEUSDT,1m,gold,,,,,,,0,0,gold-bollinger_reversion-PEPEUSDT-1m
 bollinger_reversion,PEPEUSDT,5m,gold,,,,,,,0,0,gold-bollinger_reversion-PEPEUSDT-5m
 bollinger_reversion,SOLUSDT,15m,gold,,,,,,,0,0,gold-bollinger_reversion-SOLUSDT-15m
+bollinger_reversion,SOLUSDT,1m,gold,,,,,,,0,0,gold-bollinger_reversion-SOLUSDT-1m
 bollinger_reversion,SOLUSDT,5m,gold,,,,,,,0,0,gold-bollinger_reversion-SOLUSDT-5m
 bollinger_reversion,SUIUSDT,15m,gold,,,,,,,0,0,gold-bollinger_reversion-SUIUSDT-15m
 bollinger_reversion,SUIUSDT,1m,gold,,,,,,,0,0,gold-bollinger_reversion-SUIUSDT-1m
@@ -6539,7 +6542,9 @@ crash_revert,PEPEUSDT,15m,gold,,,,,,,0,0,gold-crash_revert-PEPEUSDT-15m
 crash_revert,SUIUSDT,5m,gold,,,,,,,0,0,gold-crash_revert-SUIUSDT-5m
 crash_revert,XRPUSDT,15m,gold,,,,,,,0,0,gold-crash_revert-XRPUSDT-15m
 donchian,ARBUSDT,15m,gold,,,,,,,0,0,gold-donchian-ARBUSDT-15m
+donchian,FILUSDT,15m,gold,,,,,,,0,0,gold-donchian-FILUSDT-15m
 donchian,PEPEUSDT,15m,gold,,,,,,,0,0,gold-donchian-PEPEUSDT-15m
+donchian,UNIUSDT,15m,gold,,,,,,,0,0,gold-donchian-UNIUSDT-15m
 donchian_trend,ADAUSDT,15m,gold,,,,,,,0,0,gold-donchian_trend-ADAUSDT-15m
 donchian_trend,APTUSDT,15m,gold,,,,,,,0,0,gold-donchian_trend-APTUSDT-15m
 donchian_trend,ARBUSDT,15m,gold,,,,,,,0,0,gold-donchian_trend-ARBUSDT-15m
@@ -6895,6 +6900,7 @@ streak_bb,ADAUSDT,15m,gold,,,,,,,0,0,gold-streak_bb-ADAUSDT-15m
 streak_bb,ADAUSDT,1m,gold,,,,,,,0,0,gold-streak_bb-ADAUSDT-1m
 streak_bb,ADAUSDT,5m,gold,,,,,,,0,0,gold-streak_bb-ADAUSDT-5m
 streak_bb,APTUSDT,15m,gold,,,,,,,0,0,gold-streak_bb-APTUSDT-15m
+streak_bb,APTUSDT,1m,gold,,,,,,,0,0,gold-streak_bb-APTUSDT-1m
 streak_bb,APTUSDT,5m,gold,,,,,,,0,0,gold-streak_bb-APTUSDT-5m
 streak_bb,ARBUSDT,15m,gold,,,,,,,0,0,gold-streak_bb-ARBUSDT-15m
 streak_bb,ARBUSDT,5m,gold,,,,,,,0,0,gold-streak_bb-ARBUSDT-5m
@@ -6951,6 +6957,7 @@ streak_reversion,ATOMUSDT,15m,gold,,,,,,,0,0,gold-streak_reversion-ATOMUSDT-15m
 streak_reversion,ATOMUSDT,1m,gold,,,,,,,0,0,gold-streak_reversion-ATOMUSDT-1m
 streak_reversion,ATOMUSDT,5m,gold,,,,,,,0,0,gold-streak_reversion-ATOMUSDT-5m
 streak_reversion,AVAXUSDT,15m,gold,,,,,,,0,0,gold-streak_reversion-AVAXUSDT-15m
+streak_reversion,AVAXUSDT,5m,gold,,,,,,,0,0,gold-streak_reversion-AVAXUSDT-5m
 streak_reversion,BNBUSDT,15m,gold,,,,,,,0,0,gold-streak_reversion-BNBUSDT-15m
 streak_reversion,BTCUSDT,15m,gold,,,,,,,0,0,gold-streak_reversion-BTCUSDT-15m
 streak_reversion,BTCUSDT,5m,gold,,,,,,,0,0,gold-streak_reversion-BTCUSDT-5m
@@ -6994,6 +7001,7 @@ streak_vol,ATOMUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-ATOMUSDT-15m
 streak_vol,ATOMUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-ATOMUSDT-1m
 streak_vol,ATOMUSDT,5m,gold,,,,,,,0,0,gold-streak_vol-ATOMUSDT-5m
 streak_vol,AVAXUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-AVAXUSDT-15m
+streak_vol,AVAXUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-AVAXUSDT-1m
 streak_vol,AVAXUSDT,5m,gold,,,,,,,0,0,gold-streak_vol-AVAXUSDT-5m
 streak_vol,BNBUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-BNBUSDT-15m
 streak_vol,BNBUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-BNBUSDT-1m
@@ -7013,6 +7021,7 @@ streak_vol,FILUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-FILUSDT-15m
 streak_vol,FILUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-FILUSDT-1m
 streak_vol,FILUSDT,5m,gold,,,,,,,0,0,gold-streak_vol-FILUSDT-5m
 streak_vol,LINKUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-LINKUSDT-15m
+streak_vol,LINKUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-LINKUSDT-1m
 streak_vol,LINKUSDT,5m,gold,,,,,,,0,0,gold-streak_vol-LINKUSDT-5m
 streak_vol,LTCUSDT,15m,gold,,,,,,,0,0,gold-streak_vol-LTCUSDT-15m
 streak_vol,LTCUSDT,1m,gold,,,,,,,0,0,gold-streak_vol-LTCUSDT-1m
@@ -7064,6 +7073,7 @@ vol_burst_revert,DOTUSDT,15m,gold,,,,,,,0,0,gold-vol_burst_revert-DOTUSDT-15m
 vol_burst_revert,DOTUSDT,1m,gold,,,,,,,0,0,gold-vol_burst_revert-DOTUSDT-1m
 vol_burst_revert,DOTUSDT,5m,gold,,,,,,,0,0,gold-vol_burst_revert-DOTUSDT-5m
 vol_burst_revert,ETHUSDT,15m,gold,,,,,,,0,0,gold-vol_burst_revert-ETHUSDT-15m
+vol_burst_revert,ETHUSDT,1m,gold,,,,,,,0,0,gold-vol_burst_revert-ETHUSDT-1m
 vol_burst_revert,ETHUSDT,5m,gold,,,,,,,0,0,gold-vol_burst_revert-ETHUSDT-5m
 vol_burst_revert,FILUSDT,15m,gold,,,,,,,0,0,gold-vol_burst_revert-FILUSDT-15m
 vol_burst_revert,FILUSDT,1m,gold,,,,,,,0,0,gold-vol_burst_revert-FILUSDT-1m
@@ -7153,6 +7163,7 @@ vol_drift,XRPUSDT,15m,gold,,,,,,,0,0,gold-vol_drift-XRPUSDT-15m
 vol_drift,XRPUSDT,1m,gold,,,,,,,0,0,gold-vol_drift-XRPUSDT-1m
 vol_drift,XRPUSDT,5m,gold,,,,,,,0,0,gold-vol_drift-XRPUSDT-5m
 vol_pop,ADAUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-ADAUSDT-15m
+vol_pop,ADAUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-ADAUSDT-5m
 vol_pop,APTUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-APTUSDT-15m
 vol_pop,APTUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-APTUSDT-5m
 vol_pop,ARBUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-ARBUSDT-15m
@@ -7167,6 +7178,7 @@ vol_pop,DOGEUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-DOGEUSDT-5m
 vol_pop,DOTUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-DOTUSDT-15m
 vol_pop,DOTUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-DOTUSDT-5m
 vol_pop,ETHUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-ETHUSDT-15m
+vol_pop,ETHUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-ETHUSDT-5m
 vol_pop,FILUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-FILUSDT-15m
 vol_pop,FILUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-FILUSDT-5m
 vol_pop,LINKUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-LINKUSDT-15m
@@ -7182,12 +7194,14 @@ vol_pop,SUIUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-SUIUSDT-15m
 vol_pop,SUIUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-SUIUSDT-5m
 vol_pop,UNIUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-UNIUSDT-15m
 vol_pop,XRPUSDT,15m,gold,,,,,,,0,0,gold-vol_pop-XRPUSDT-15m
+vol_pop,XRPUSDT,5m,gold,,,,,,,0,0,gold-vol_pop-XRPUSDT-5m
 volume_surge,ADAUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-ADAUSDT-15m
 volume_surge,APTUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-APTUSDT-15m
 volume_surge,APTUSDT,5m,gold,,,,,,,0,0,gold-volume_surge-APTUSDT-5m
 volume_surge,ARBUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-ARBUSDT-15m
 volume_surge,ATOMUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-ATOMUSDT-15m
 volume_surge,AVAXUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-AVAXUSDT-15m
+volume_surge,BNBUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-BNBUSDT-15m
 volume_surge,BTCUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-BTCUSDT-15m
 volume_surge,DOGEUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-DOGEUSDT-15m
 volume_surge,DOTUSDT,15m,gold,,,,,,,0,0,gold-volume_surge-DOTUSDT-15m
@@ -7224,6 +7238,7 @@ vwap_reversion,BNBUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-BNBUSDT-5m
 vwap_reversion,BTCUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-BTCUSDT-15m
 vwap_reversion,BTCUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-BTCUSDT-5m
 vwap_reversion,DOGEUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-DOGEUSDT-15m
+vwap_reversion,DOGEUSDT,1m,gold,,,,,,,0,0,gold-vwap_reversion-DOGEUSDT-1m
 vwap_reversion,DOGEUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-DOGEUSDT-5m
 vwap_reversion,DOTUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-DOTUSDT-15m
 vwap_reversion,DOTUSDT,1m,gold,,,,,,,0,0,gold-vwap_reversion-DOTUSDT-1m
@@ -7245,6 +7260,7 @@ vwap_reversion,OPUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-OPUSDT-15m
 vwap_reversion,OPUSDT,1m,gold,,,,,,,0,0,gold-vwap_reversion-OPUSDT-1m
 vwap_reversion,OPUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-OPUSDT-5m
 vwap_reversion,PEPEUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-PEPEUSDT-15m
+vwap_reversion,PEPEUSDT,1m,gold,,,,,,,0,0,gold-vwap_reversion-PEPEUSDT-1m
 vwap_reversion,PEPEUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-PEPEUSDT-5m
 vwap_reversion,SOLUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-SOLUSDT-15m
 vwap_reversion,SOLUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-SOLUSDT-5m
@@ -7256,6 +7272,7 @@ vwap_reversion,UNIUSDT,1m,gold,,,,,,,0,0,gold-vwap_reversion-UNIUSDT-1m
 vwap_reversion,UNIUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-UNIUSDT-5m
 vwap_reversion,XRPUSDT,15m,gold,,,,,,,0,0,gold-vwap_reversion-XRPUSDT-15m
 vwap_reversion,XRPUSDT,5m,gold,,,,,,,0,0,gold-vwap_reversion-XRPUSDT-5m
+wick_regime,ADAUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-ADAUSDT-15m
 wick_regime,APTUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-APTUSDT-15m
 wick_regime,ARBUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-ARBUSDT-15m
 wick_regime,AVAXUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-AVAXUSDT-15m
@@ -7266,6 +7283,7 @@ wick_regime,NEARUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-NEARUSDT-15m
 wick_regime,PEPEUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-PEPEUSDT-15m
 wick_regime,SUIUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-SUIUSDT-15m
 wick_regime,UNIUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-UNIUSDT-15m
+wick_regime,XRPUSDT,15m,gold,,,,,,,0,0,gold-wick_regime-XRPUSDT-15m
 wick_reversion,ADAUSDT,15m,gold,,,,,,,0,0,gold-wick_reversion-ADAUSDT-15m
 wick_reversion,APTUSDT,15m,gold,,,,,,,0,0,gold-wick_reversion-APTUSDT-15m
 wick_reversion,ARBUSDT,15m,gold,,,,,,,0,0,gold-wick_reversion-ARBUSDT-15m
