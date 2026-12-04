@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.87, "base_pf": 0.913, "neighbor_median_sharpe": -1.74, "n_neighbors": 4, "sharpe_half1": -2.11, "sharpe_half2": -1.66, "mc_p5_total": -0.7315, "folds": 22, "params": {"h": 10, "z": 4.0}, "kind": "gold", "symbol": "LTCUSDT", "tf": "15m", "strategy": "volume_surge", "fee_mode": "taker"}

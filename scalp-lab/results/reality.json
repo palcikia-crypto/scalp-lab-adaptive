@@ -1,10 +1,12 @@
 {
- "updated": "2026-12-04T08:47:17Z",
+ "updated": "2026-12-04T13:50:55Z",
  "equity": 1530.3,
  "peak": 1606.77,
  "drawdown_pct": 4.76,
  "global_mult": 1.0,
- "alerts": [],
+ "alerts": [
+  "ЗАВИСШИЕ: 1 позиций открыты >24ч (проверить сигнал/ротацию)"
+ ],
  "actions": [],
  "per_strategy": {
   "bb_regime-NEARUSDT-1m": {
