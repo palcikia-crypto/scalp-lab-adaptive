@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -3.86, "base_pf": 0.888, "neighbor_median_sharpe": -3.91, "n_neighbors": 4, "sharpe_half1": -4.18, "sharpe_half2": -3.53, "mc_p5_total": -0.9619, "folds": 47, "params": {"h": 15, "vz": 4.0}, "kind": "gold", "symbol": "BNBUSDT", "tf": "5m", "strategy": "vol_pop", "fee_mode": "taker"}

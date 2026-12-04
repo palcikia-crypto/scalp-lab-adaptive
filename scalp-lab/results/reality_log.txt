@@ -1,1 +1,1 @@
-reality: mult 1.00, dd 4.21%, alerts 1
+reality: mult 1.00, dd 4.21%, alerts 0
