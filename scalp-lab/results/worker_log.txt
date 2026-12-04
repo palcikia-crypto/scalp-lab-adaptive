@@ -1,22 +1,22 @@
-done gold-level_fade-FILUSDT-1m
-done gold-donchian_trend-SUIUSDT-5m
-done gold-bb_fast-APTUSDT-1m
-done gold-streak_reversion-OPUSDT-1m
-done gold-wick_reversion-BNBUSDT-15m
-done gold-donchian-OPUSDT-15m
+done gold-wick_vol-BNBUSDT-1m
+done gold-vwap_reversion-BTCUSDT-1m
+done gold-volume_surge-NEARUSDT-5m
+done gold-volume_surge-DOGEUSDT-5m
+done gold-ema_cross-ADAUSDT-5m
+done gold-volume_surge-BNBUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-wick_reversion-DOGEUSDT-15m
-done gold-donchian-DOTUSDT-15m
-done gold-level_fade-LTCUSDT-1m
-done gold-ema_cross-SUIUSDT-5m
-done gold-qr_revert-BNBUSDT-1m
-done gold-ema_cross-DOGEUSDT-5m
+done gold-bb_fast-AVAXUSDT-1m
+done gold-ema_cross-APTUSDT-5m
+done gold-streak_reversion-PEPEUSDT-1m
+done gold-streak_reversion-SUIUSDT-1m
+done gold-level_fade-ARBUSDT-1m
+done gold-ema_cross-UNIUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-wick_reversion-LTCUSDT-15m
-done gold-squeeze_pop-LINKUSDT-1m
-done gold-ema_snap-LINKUSDT-1m
-done gold-donchian_trend-AVAXUSDT-5m
-done gold-vwap_reversion-ARBUSDT-1m
-done gold-squeeze_pop-XRPUSDT-1m
+done gold-ema_cross-DOTUSDT-5m
+done gold-volume_surge-ARBUSDT-5m
+done gold-flow_fade-AVAXUSDT-1m
+done gold-volume_surge-XRPUSDT-5m
+done gold-ema_cross-NEARUSDT-5m
+done gold-wick_regime-BTCUSDT-15m
 gold: 6 leaders -> robustness check
 processed 18
