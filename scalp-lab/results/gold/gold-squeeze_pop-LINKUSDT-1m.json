@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -4.38, "base_pf": 0.893, "neighbor_median_sharpe": -4.11, "n_neighbors": 8, "sharpe_half1": -5.18, "sharpe_half2": -3.59, "mc_p5_total": -0.2657, "folds": 32, "params": {"h": 60, "m": 0.7, "n": 60, "vz": 2.0}, "kind": "gold", "symbol": "LINKUSDT", "tf": "1m", "strategy": "squeeze_pop", "fee_mode": "taker"}

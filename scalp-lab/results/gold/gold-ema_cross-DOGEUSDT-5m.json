@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -6.42, "base_pf": 0.94, "neighbor_median_sharpe": -6.46, "n_neighbors": 4, "sharpe_half1": -6.45, "sharpe_half2": -6.4, "mc_p5_total": -5.0093, "folds": 47, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "DOGEUSDT", "tf": "5m", "strategy": "ema_cross", "fee_mode": "taker"}
