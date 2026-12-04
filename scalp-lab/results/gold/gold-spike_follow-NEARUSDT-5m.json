@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.92, "base_pf": 1.178, "neighbor_median_sharpe": 0.87, "n_neighbors": 6, "sharpe_half1": 1.49, "sharpe_half2": 0.31, "mc_p5_total": -0.0318, "folds": 47, "params": {"h": 15, "pct": 0.03, "vz": 2.0}, "kind": "gold", "symbol": "NEARUSDT", "tf": "5m", "strategy": "spike_follow", "fee_mode": "taker"}

@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -0.35, "base_pf": 0.996, "neighbor_median_sharpe": 0.17, "n_neighbors": 4, "sharpe_half1": -1.49, "sharpe_half2": 0.93, "mc_p5_total": -0.8916, "folds": 47, "params": {"h": 60, "z": 1.5}, "kind": "gold", "symbol": "SOLUSDT", "tf": "5m", "strategy": "funding_revert", "fee_mode": "maker"}

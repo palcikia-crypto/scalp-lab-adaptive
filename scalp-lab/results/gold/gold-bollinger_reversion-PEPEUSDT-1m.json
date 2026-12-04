@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": 0.32, "base_pf": 1.004, "neighbor_median_sharpe": -1.23, "n_neighbors": 4, "sharpe_half1": 0.97, "sharpe_half2": -0.16, "mc_p5_total": -0.2901, "folds": 31, "params": {"k": 3.0, "n": 20}, "kind": "gold", "symbol": "PEPEUSDT", "tf": "1m", "strategy": "bollinger_reversion", "fee_mode": "maker"}
