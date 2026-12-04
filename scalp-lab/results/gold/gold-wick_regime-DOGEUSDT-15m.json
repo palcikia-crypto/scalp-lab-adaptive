@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.54, "base_pf": 0.912, "neighbor_median_sharpe": -5.56, "n_neighbors": 6, "sharpe_half1": -4.61, "sharpe_half2": -6.57, "mc_p5_total": -4.3527, "folds": 22, "params": {"h": 30, "vz_max": 1.0, "w": 0.5}, "kind": "gold", "symbol": "DOGEUSDT", "tf": "15m", "strategy": "wick_regime", "fee_mode": "maker"}

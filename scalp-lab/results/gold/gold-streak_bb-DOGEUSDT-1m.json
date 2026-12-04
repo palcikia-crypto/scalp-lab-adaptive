@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -6.4, "base_pf": 0.971, "neighbor_median_sharpe": -6.05, "n_neighbors": 6, "sharpe_half1": -5.14, "sharpe_half2": -7.55, "mc_p5_total": -2.5723, "folds": 32, "params": {"h": 60, "k": 2.0, "n_streak": 3}, "kind": "gold", "symbol": "DOGEUSDT", "tf": "1m", "strategy": "streak_bb", "fee_mode": "maker"}
