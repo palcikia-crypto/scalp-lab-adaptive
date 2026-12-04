@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -2.19, "base_pf": 0.966, "neighbor_median_sharpe": -2.08, "n_neighbors": 4, "sharpe_half1": -1.27, "sharpe_half2": -3.12, "mc_p5_total": -3.191, "folds": 22, "params": {"fast": 12, "slow": 30}, "kind": "gold", "symbol": "APTUSDT", "tf": "15m", "strategy": "ema_cross", "fee_mode": "taker"}
