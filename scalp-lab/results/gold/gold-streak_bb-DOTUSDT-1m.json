@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -5.12, "base_pf": 0.978, "neighbor_median_sharpe": -4.75, "n_neighbors": 6, "sharpe_half1": -3.65, "sharpe_half2": -6.35, "mc_p5_total": -2.84, "folds": 32, "params": {"h": 60, "k": 2.0, "n_streak": 3}, "kind": "gold", "symbol": "DOTUSDT", "tf": "1m", "strategy": "streak_bb", "fee_mode": "maker"}

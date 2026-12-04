@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.57, "base_pf": 0.959, "neighbor_median_sharpe": -1.65, "n_neighbors": 4, "sharpe_half1": -2.58, "sharpe_half2": -0.54, "mc_p5_total": -1.2472, "folds": 22, "params": {"h": 60, "vz": 4.0}, "kind": "gold", "symbol": "XRPUSDT", "tf": "15m", "strategy": "vol_burst_revert", "fee_mode": "maker"}

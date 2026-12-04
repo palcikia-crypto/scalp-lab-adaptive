@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -3.29, "base_pf": 0.949, "neighbor_median_sharpe": -3.28, "n_neighbors": 4, "sharpe_half1": -2.4, "sharpe_half2": -4.2, "mc_p5_total": -4.1573, "folds": 22, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "OPUSDT", "tf": "15m", "strategy": "wick_reversion", "fee_mode": "maker"}
