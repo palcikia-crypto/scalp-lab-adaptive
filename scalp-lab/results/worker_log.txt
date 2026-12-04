@@ -1,22 +1,22 @@
-done gold-vol_burst_revert-AVAXUSDT-15m
-done gold-funding_revert-SOLUSDT-5m
-done gold-spike_follow-NEARUSDT-5m
-done gold-qr_revert-UNIUSDT-1m
-done gold-streak_reversion-DOGEUSDT-15m
-done gold-spike_follow-NEARUSDT-15m
+done gold-vol_drift-APTUSDT-5m
+done gold-bb_maker-XRPUSDT-15m
+done gold-bb_maker-BTCUSDT-1m
+done gold-vol_drift-SOLUSDT-5m
+done gold-vol_drift-BNBUSDT-5m
+done gold-ema_cross-OPUSDT-15m
 gold: 6 leaders -> robustness check
-done gold-bollinger_reversion-ETHUSDT-15m
-done gold-bb_fast-DOGEUSDT-15m
-done gold-bb_fast-ATOMUSDT-1m
-done gold-flow_fade-NEARUSDT-5m
-done gold-streak_vol-XRPUSDT-1m
-done gold-streak_reversion-OPUSDT-5m
+done gold-bb_maker-DOGEUSDT-1m
+done gold-streak_reversion-ADAUSDT-15m
+done gold-funding_revert-DOGEUSDT-1m
+done gold-qr_revert-BTCUSDT-5m
+done gold-funding_revert-APTUSDT-15m
+done gold-vwap_reversion-XRPUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-streak_vol-APTUSDT-5m
-done gold-streak_reversion-SUIUSDT-15m
-done gold-funding_revert-XRPUSDT-15m
-done gold-bollinger_reversion-PEPEUSDT-1m
-done gold-spike_bb-UNIUSDT-15m
-done gold-streak_vol-DOGEUSDT-1m
+done gold-streak_bb-ADAUSDT-15m
+done gold-streak_vol-LINKUSDT-5m
+done gold-streak_reversion-ARBUSDT-15m
+done gold-qr_revert-ADAUSDT-5m
+done gold-qr_revert-ETHUSDT-5m
+done gold-flow_fade-UNIUSDT-5m
 gold: 6 leaders -> robustness check
 processed 18
