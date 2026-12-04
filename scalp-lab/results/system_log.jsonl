@@ -93,3 +93,4 @@
 {"ts": "2026-12-04T21:46:06Z", "stage": "исследование + золото", "pct": 100.0, "equity": 1456.52, "pnl": 45.65, "gold_passed": 22, "gold_checked": 1230, "reality_mult": 0.6, "errors_new": 0}
 {"ts": "2026-12-04T22:13:41Z", "stage": "исследование + золото", "pct": 100.0, "equity": 1468.54, "pnl": 46.85, "gold_passed": 22, "gold_checked": 1248, "reality_mult": 0.6, "errors_new": 0}
 {"ts": "2026-12-04T22:40:33Z", "stage": "исследование + золото", "pct": 100.0, "equity": 1468.54, "pnl": 46.85, "gold_passed": 22, "gold_checked": 1266, "reality_mult": 0.6, "errors_new": 0}
+{"ts": "2026-12-04T23:07:20Z", "stage": "исследование + золото", "pct": 100.0, "equity": 1443.47, "pnl": 44.35, "gold_passed": 22, "gold_checked": 1284, "reality_mult": 0.6, "errors_new": 0}

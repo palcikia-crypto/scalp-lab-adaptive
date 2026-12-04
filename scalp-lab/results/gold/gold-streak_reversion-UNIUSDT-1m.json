@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -8.73, "base_pf": 0.965, "neighbor_median_sharpe": -8.82, "n_neighbors": 4, "sharpe_half1": -8.6, "sharpe_half2": -8.87, "mc_p5_total": -5.1921, "folds": 32, "params": {"h": 60, "n_streak": 4}, "kind": "gold", "symbol": "UNIUSDT", "tf": "1m", "strategy": "streak_reversion", "fee_mode": "maker"}

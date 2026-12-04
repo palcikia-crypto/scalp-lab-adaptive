@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -7.24, "base_pf": 0.93, "neighbor_median_sharpe": -7.48, "n_neighbors": 4, "sharpe_half1": -6.4, "sharpe_half2": -8.3, "mc_p5_total": -4.8055, "folds": 47, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "ETHUSDT", "tf": "5m", "strategy": "ema_cross", "fee_mode": "taker"}

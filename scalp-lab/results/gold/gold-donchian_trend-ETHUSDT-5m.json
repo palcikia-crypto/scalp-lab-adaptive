@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -7.38, "base_pf": 0.559, "neighbor_median_sharpe": -7.49, "n_neighbors": 2, "sharpe_half1": -7.78, "sharpe_half2": -6.98, "mc_p5_total": -1.2191, "folds": 47, "params": {"n": 384}, "kind": "gold", "symbol": "ETHUSDT", "tf": "5m", "strategy": "donchian_trend", "fee_mode": "taker"}

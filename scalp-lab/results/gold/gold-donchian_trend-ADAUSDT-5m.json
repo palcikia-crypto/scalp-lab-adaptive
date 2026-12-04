@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -8.1, "base_pf": 0.553, "neighbor_median_sharpe": -7.88, "n_neighbors": 2, "sharpe_half1": -6.92, "sharpe_half2": -9.19, "mc_p5_total": -1.7152, "folds": 47, "params": {"n": 384}, "kind": "gold", "symbol": "ADAUSDT", "tf": "5m", "strategy": "donchian_trend", "fee_mode": "taker"}
