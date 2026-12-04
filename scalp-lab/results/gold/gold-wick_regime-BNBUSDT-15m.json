@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -6.15, "base_pf": 0.902, "neighbor_median_sharpe": -6.25, "n_neighbors": 6, "sharpe_half1": -4.28, "sharpe_half2": -8.52, "mc_p5_total": -2.7918, "folds": 22, "params": {"h": 15, "vz_max": 1.5, "w": 0.5}, "kind": "gold", "symbol": "BNBUSDT", "tf": "15m", "strategy": "wick_regime", "fee_mode": "maker"}
