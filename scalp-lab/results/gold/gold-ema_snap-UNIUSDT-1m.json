@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -2.29, "base_pf": 0.977, "neighbor_median_sharpe": -3.06, "n_neighbors": 4, "sharpe_half1": -2.54, "sharpe_half2": -2.08, "mc_p5_total": -1.1279, "folds": 31, "params": {"k": 2.5, "n": 50}, "kind": "gold", "symbol": "UNIUSDT", "tf": "1m", "strategy": "ema_snap", "fee_mode": "maker"}
