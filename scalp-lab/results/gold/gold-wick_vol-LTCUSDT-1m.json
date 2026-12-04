@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.73, "base_pf": 0.988, "neighbor_median_sharpe": -1.57, "n_neighbors": 6, "sharpe_half1": -0.38, "sharpe_half2": -2.69, "mc_p5_total": -0.7848, "folds": 31, "params": {"h": 60, "vz": 3.0, "w": 0.4}, "kind": "gold", "symbol": "LTCUSDT", "tf": "1m", "strategy": "wick_vol", "fee_mode": "maker"}
