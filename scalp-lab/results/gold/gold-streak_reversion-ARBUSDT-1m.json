@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -8.9, "base_pf": 0.962, "neighbor_median_sharpe": -9.04, "n_neighbors": 4, "sharpe_half1": -7.46, "sharpe_half2": -10.22, "mc_p5_total": -5.1775, "folds": 32, "params": {"h": 60, "n_streak": 4}, "kind": "gold", "symbol": "ARBUSDT", "tf": "1m", "strategy": "streak_reversion", "fee_mode": "maker"}

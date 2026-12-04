@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -9.28, "base_pf": 0.918, "neighbor_median_sharpe": -9.28, "n_neighbors": 4, "sharpe_half1": -11.76, "sharpe_half2": -7.07, "mc_p5_total": -11.2284, "folds": 47, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "NEARUSDT", "tf": "5m", "strategy": "wick_reversion", "fee_mode": "maker"}

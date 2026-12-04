@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -9.75, "base_pf": 0.912, "neighbor_median_sharpe": -9.89, "n_neighbors": 6, "sharpe_half1": -11.45, "sharpe_half2": -8.07, "mc_p5_total": -8.883, "folds": 47, "params": {"h": 30, "vz_max": 1.0, "w": 0.5}, "kind": "gold", "symbol": "SUIUSDT", "tf": "5m", "strategy": "wick_regime", "fee_mode": "maker"}

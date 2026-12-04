@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -9.63, "base_pf": 0.488, "neighbor_median_sharpe": -9.64, "n_neighbors": 2, "sharpe_half1": -10.75, "sharpe_half2": -9.14, "mc_p5_total": -1.9579, "folds": 47, "params": {"n": 384}, "kind": "gold", "symbol": "XRPUSDT", "tf": "5m", "strategy": "donchian_trend", "fee_mode": "taker"}
