@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.7, "base_pf": 0.961, "neighbor_median_sharpe": -1.05, "n_neighbors": 4, "sharpe_half1": -1.11, "sharpe_half2": -2.21, "mc_p5_total": -0.95, "folds": 47, "params": {"k": 3.0, "n": 20}, "kind": "gold", "symbol": "XRPUSDT", "tf": "5m", "strategy": "bollinger_reversion", "fee_mode": "maker"}

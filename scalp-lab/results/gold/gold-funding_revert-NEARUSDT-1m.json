@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.09, "base_pf": 0.982, "neighbor_median_sharpe": -1.0, "n_neighbors": 4, "sharpe_half1": 2.07, "sharpe_half2": -3.23, "mc_p5_total": -0.4176, "folds": 31, "params": {"h": 30, "z": 2.5}, "kind": "gold", "symbol": "NEARUSDT", "tf": "1m", "strategy": "funding_revert", "fee_mode": "maker"}
