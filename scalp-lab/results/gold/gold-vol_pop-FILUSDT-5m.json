@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -1.22, "base_pf": 0.978, "neighbor_median_sharpe": -1.6, "n_neighbors": 4, "sharpe_half1": -1.91, "sharpe_half2": -0.57, "mc_p5_total": -1.4863, "folds": 47, "params": {"h": 30, "vz": 3.0}, "kind": "gold", "symbol": "FILUSDT", "tf": "5m", "strategy": "vol_pop", "fee_mode": "taker"}
