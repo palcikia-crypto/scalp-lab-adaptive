@@ -6275,6 +6275,7 @@
 {"id": "gold-bb_fast-BNBUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "BNBUSDT", "tf": "1m"}
 {"id": "gold-bb_fast-BNBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "BNBUSDT", "tf": "5m"}
 {"id": "gold-bb_fast-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "BTCUSDT", "tf": "15m"}
+{"id": "gold-bb_fast-BTCUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "BTCUSDT", "tf": "1m"}
 {"id": "gold-bb_fast-BTCUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "BTCUSDT", "tf": "5m"}
 {"id": "gold-bb_fast-DOGEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "DOGEUSDT", "tf": "15m"}
 {"id": "gold-bb_fast-DOGEUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "bb_fast", "symbol": "DOGEUSDT", "tf": "1m"}
@@ -6564,6 +6565,8 @@
 {"id": "gold-donchian-ARBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "ARBUSDT", "tf": "15m"}
 {"id": "gold-donchian-ATOMUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "ATOMUSDT", "tf": "15m"}
 {"id": "gold-donchian-AVAXUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "AVAXUSDT", "tf": "15m"}
+{"id": "gold-donchian-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "BNBUSDT", "tf": "15m"}
+{"id": "gold-donchian-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "BTCUSDT", "tf": "15m"}
 {"id": "gold-donchian-DOGEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "DOGEUSDT", "tf": "15m"}
 {"id": "gold-donchian-DOTUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "DOTUSDT", "tf": "15m"}
 {"id": "gold-donchian-ETHUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian", "symbol": "ETHUSDT", "tf": "15m"}
@@ -6584,6 +6587,7 @@
 {"id": "gold-donchian_trend-ARBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "ARBUSDT", "tf": "15m"}
 {"id": "gold-donchian_trend-ARBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "ARBUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-ATOMUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "ATOMUSDT", "tf": "15m"}
+{"id": "gold-donchian_trend-ATOMUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "ATOMUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-AVAXUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "AVAXUSDT", "tf": "15m"}
 {"id": "gold-donchian_trend-AVAXUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "AVAXUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "BNBUSDT", "tf": "15m"}
@@ -6599,6 +6603,7 @@
 {"id": "gold-donchian_trend-LINKUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "LINKUSDT", "tf": "15m"}
 {"id": "gold-donchian_trend-LINKUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "LINKUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-LTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "LTCUSDT", "tf": "15m"}
+{"id": "gold-donchian_trend-LTCUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "LTCUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-NEARUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "NEARUSDT", "tf": "15m"}
 {"id": "gold-donchian_trend-NEARUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "NEARUSDT", "tf": "5m"}
 {"id": "gold-donchian_trend-OPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "donchian_trend", "symbol": "OPUSDT", "tf": "15m"}
@@ -6626,6 +6631,7 @@
 {"id": "gold-ema_cross-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "BNBUSDT", "tf": "15m"}
 {"id": "gold-ema_cross-BNBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "BNBUSDT", "tf": "5m"}
 {"id": "gold-ema_cross-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "BTCUSDT", "tf": "15m"}
+{"id": "gold-ema_cross-BTCUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "BTCUSDT", "tf": "5m"}
 {"id": "gold-ema_cross-DOGEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "DOGEUSDT", "tf": "15m"}
 {"id": "gold-ema_cross-DOGEUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "DOGEUSDT", "tf": "5m"}
 {"id": "gold-ema_cross-DOTUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "ema_cross", "symbol": "DOTUSDT", "tf": "15m"}
@@ -7007,6 +7013,7 @@
 {"id": "gold-squeeze_pop-AVAXUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "AVAXUSDT", "tf": "1m"}
 {"id": "gold-squeeze_pop-BNBUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "BNBUSDT", "tf": "1m"}
 {"id": "gold-squeeze_pop-BNBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "BNBUSDT", "tf": "5m"}
+{"id": "gold-squeeze_pop-BTCUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "BTCUSDT", "tf": "1m"}
 {"id": "gold-squeeze_pop-BTCUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "BTCUSDT", "tf": "5m"}
 {"id": "gold-squeeze_pop-DOGEUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "DOGEUSDT", "tf": "1m"}
 {"id": "gold-squeeze_pop-DOGEUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "squeeze_pop", "symbol": "DOGEUSDT", "tf": "5m"}
@@ -7037,6 +7044,7 @@
 {"id": "gold-streak_bb-AVAXUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "AVAXUSDT", "tf": "1m"}
 {"id": "gold-streak_bb-AVAXUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "AVAXUSDT", "tf": "5m"}
 {"id": "gold-streak_bb-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "BNBUSDT", "tf": "15m"}
+{"id": "gold-streak_bb-BNBUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "BNBUSDT", "tf": "1m"}
 {"id": "gold-streak_bb-BNBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "BNBUSDT", "tf": "5m"}
 {"id": "gold-streak_bb-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "BTCUSDT", "tf": "15m"}
 {"id": "gold-streak_bb-BTCUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_bb", "symbol": "BTCUSDT", "tf": "1m"}
@@ -7093,12 +7101,14 @@
 {"id": "gold-streak_reversion-ATOMUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "ATOMUSDT", "tf": "1m"}
 {"id": "gold-streak_reversion-ATOMUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "ATOMUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-AVAXUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "AVAXUSDT", "tf": "15m"}
+{"id": "gold-streak_reversion-AVAXUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "AVAXUSDT", "tf": "1m"}
 {"id": "gold-streak_reversion-AVAXUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "AVAXUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "BNBUSDT", "tf": "15m"}
 {"id": "gold-streak_reversion-BNBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "BNBUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "BTCUSDT", "tf": "15m"}
 {"id": "gold-streak_reversion-BTCUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "BTCUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-DOGEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "DOGEUSDT", "tf": "15m"}
+{"id": "gold-streak_reversion-DOGEUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "DOGEUSDT", "tf": "1m"}
 {"id": "gold-streak_reversion-DOGEUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "DOGEUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-DOTUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "DOTUSDT", "tf": "15m"}
 {"id": "gold-streak_reversion-DOTUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "DOTUSDT", "tf": "1m"}
@@ -7131,6 +7141,7 @@
 {"id": "gold-streak_reversion-UNIUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "UNIUSDT", "tf": "1m"}
 {"id": "gold-streak_reversion-UNIUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "UNIUSDT", "tf": "5m"}
 {"id": "gold-streak_reversion-XRPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "XRPUSDT", "tf": "15m"}
+{"id": "gold-streak_reversion-XRPUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "XRPUSDT", "tf": "1m"}
 {"id": "gold-streak_reversion-XRPUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_reversion", "symbol": "XRPUSDT", "tf": "5m"}
 {"id": "gold-streak_vol-ADAUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_vol", "symbol": "ADAUSDT", "tf": "15m"}
 {"id": "gold-streak_vol-ADAUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "streak_vol", "symbol": "ADAUSDT", "tf": "1m"}
@@ -7349,6 +7360,7 @@
 {"id": "gold-vol_pop-SOLUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "SOLUSDT", "tf": "15m"}
 {"id": "gold-vol_pop-SOLUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "SOLUSDT", "tf": "5m"}
 {"id": "gold-vol_pop-SUIUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "SUIUSDT", "tf": "15m"}
+{"id": "gold-vol_pop-SUIUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "SUIUSDT", "tf": "1m"}
 {"id": "gold-vol_pop-SUIUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "SUIUSDT", "tf": "5m"}
 {"id": "gold-vol_pop-UNIUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "UNIUSDT", "tf": "15m"}
 {"id": "gold-vol_pop-UNIUSDT-1m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "vol_pop", "symbol": "UNIUSDT", "tf": "1m"}
@@ -7462,6 +7474,7 @@
 {"id": "gold-wick_regime-ARBUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "ARBUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-ATOMUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "ATOMUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-AVAXUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "AVAXUSDT", "tf": "15m"}
+{"id": "gold-wick_regime-AVAXUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "AVAXUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-BNBUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "BNBUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-BTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "BTCUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-DOGEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "DOGEUSDT", "tf": "15m"}
@@ -7469,10 +7482,12 @@
 {"id": "gold-wick_regime-ETHUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "ETHUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-FILUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "FILUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-LINKUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "LINKUSDT", "tf": "15m"}
+{"id": "gold-wick_regime-LINKUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "LINKUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-LTCUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "LTCUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-NEARUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "NEARUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-NEARUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "NEARUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-OPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "OPUSDT", "tf": "15m"}
+{"id": "gold-wick_regime-OPUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "OPUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-PEPEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "PEPEUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-PEPEUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "PEPEUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-SOLUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "SOLUSDT", "tf": "15m"}
@@ -7481,6 +7496,7 @@
 {"id": "gold-wick_regime-UNIUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "UNIUSDT", "tf": "15m"}
 {"id": "gold-wick_regime-UNIUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "UNIUSDT", "tf": "5m"}
 {"id": "gold-wick_regime-XRPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "XRPUSDT", "tf": "15m"}
+{"id": "gold-wick_regime-XRPUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_regime", "symbol": "XRPUSDT", "tf": "5m"}
 {"id": "gold-wick_reversion-ADAUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "ADAUSDT", "tf": "15m"}
 {"id": "gold-wick_reversion-APTUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "APTUSDT", "tf": "15m"}
 {"id": "gold-wick_reversion-APTUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "APTUSDT", "tf": "5m"}
@@ -7499,8 +7515,10 @@
 {"id": "gold-wick_reversion-NEARUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "NEARUSDT", "tf": "5m"}
 {"id": "gold-wick_reversion-OPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "OPUSDT", "tf": "15m"}
 {"id": "gold-wick_reversion-PEPEUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "PEPEUSDT", "tf": "15m"}
+{"id": "gold-wick_reversion-PEPEUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "PEPEUSDT", "tf": "5m"}
 {"id": "gold-wick_reversion-SOLUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "SOLUSDT", "tf": "15m"}
 {"id": "gold-wick_reversion-SUIUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "SUIUSDT", "tf": "15m"}
+{"id": "gold-wick_reversion-SUIUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "SUIUSDT", "tf": "5m"}
 {"id": "gold-wick_reversion-UNIUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "UNIUSDT", "tf": "15m"}
 {"id": "gold-wick_reversion-UNIUSDT-5m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "UNIUSDT", "tf": "5m"}
 {"id": "gold-wick_reversion-XRPUSDT-15m", "kind": "gold", "wave": "gold", "sharpe": null, "strategy": "wick_reversion", "symbol": "XRPUSDT", "tf": "15m"}
