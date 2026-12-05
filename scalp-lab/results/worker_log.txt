@@ -1,22 +1,22 @@
-done gold-donchian-UNIUSDT-5m
-done gold-vol_pop-APTUSDT-1m
-done gold-wick_regime-SOLUSDT-5m
-done gold-wick_regime-ADAUSDT-5m
-done gold-vol_pop-ADAUSDT-1m
-done gold-wick_reversion-DOGEUSDT-5m
+done gold-donchian-FILUSDT-5m
+done gold-vol_pop-OPUSDT-1m
+done gold-donchian-PEPEUSDT-5m
+done gold-volume_surge-FILUSDT-1m
+done gold-wick_regime-ATOMUSDT-5m
+done gold-donchian_trend-BTCUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-wick_reversion-LINKUSDT-5m
-done gold-vol_pop-XRPUSDT-1m
-done gold-wick_reversion-FILUSDT-5m
-done gold-wick_reversion-DOTUSDT-5m
-done gold-donchian_trend-BNBUSDT-5m
-done gold-wick_reversion-ADAUSDT-5m
+done gold-volume_surge-UNIUSDT-1m
+done gold-streak_reversion-ETHUSDT-1m
+done gold-level_fade-BNBUSDT-1m
+done gold-vol_pop-ATOMUSDT-1m
+done gold-wick_reversion-LTCUSDT-5m
+done gold-wick_reversion-ATOMUSDT-5m
 gold: 6 leaders -> robustness check
-done gold-wick_reversion-AVAXUSDT-5m
-done gold-wick_reversion-SOLUSDT-5m
-done gold-vol_pop-DOTUSDT-1m
-done gold-vol_pop-ETHUSDT-1m
-done gold-wick_regime-LTCUSDT-5m
-done gold-vol_pop-LINKUSDT-1m
+done gold-volume_surge-NEARUSDT-1m
+done gold-vol_pop-SOLUSDT-1m
+done gold-donchian-SUIUSDT-5m
+done gold-volume_surge-PEPEUSDT-1m
+done gold-donchian-APTUSDT-5m
+done gold-donchian-ARBUSDT-5m
 gold: 6 leaders -> robustness check
 processed 18

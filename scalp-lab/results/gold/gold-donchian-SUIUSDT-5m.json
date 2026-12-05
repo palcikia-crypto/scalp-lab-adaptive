@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -16.42, "base_pf": 0.527, "neighbor_median_sharpe": -16.63, "n_neighbors": 2, "sharpe_half1": -16.53, "sharpe_half2": -16.33, "mc_p5_total": -5.0259, "folds": 47, "params": {"n": 60}, "kind": "gold", "symbol": "SUIUSDT", "tf": "5m", "strategy": "donchian", "fee_mode": "taker"}

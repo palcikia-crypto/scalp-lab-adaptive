@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T00:53:25Z",
+ "updated": "2026-12-05T01:20:08Z",
  "stage": "исследование + золото",
  "queue": {
-  "total": 5878,
-  "done": 5878,
+  "total": 5896,
+  "done": 5896,
   "pending": 0,
   "errors": 0,
   "progress_pct": 100.0
  },
  "gold": {
-  "checked": 1356,
+  "checked": 1374,
   "passed": 22,
   "passed_list": [
    {
@@ -137,7 +137,7 @@
   "pnl_pct": 41.04,
   "winrate": 65.4,
   "n_trades": 234,
-  "open": 3,
+  "open": 4,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",

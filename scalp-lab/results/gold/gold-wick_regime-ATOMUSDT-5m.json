@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -14.69, "base_pf": 0.876, "neighbor_median_sharpe": -14.81, "n_neighbors": 6, "sharpe_half1": -15.85, "sharpe_half2": -13.56, "mc_p5_total": -11.2844, "folds": 47, "params": {"h": 15, "vz_max": 1.5, "w": 0.5}, "kind": "gold", "symbol": "ATOMUSDT", "tf": "5m", "strategy": "wick_regime", "fee_mode": "maker"}

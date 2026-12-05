@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -14.09, "base_pf": 0.543, "neighbor_median_sharpe": -14.58, "n_neighbors": 2, "sharpe_half1": -14.92, "sharpe_half2": -13.34, "mc_p5_total": -4.4928, "folds": 47, "params": {"n": 60}, "kind": "gold", "symbol": "FILUSDT", "tf": "5m", "strategy": "donchian", "fee_mode": "taker"}
