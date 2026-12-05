@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -18.32, "base_pf": 0.775, "neighbor_median_sharpe": -18.42, "n_neighbors": 4, "sharpe_half1": -18.19, "sharpe_half2": -18.51, "mc_p5_total": -3.5359, "folds": 31, "params": {"h": 10, "z": 4.0}, "kind": "gold", "symbol": "ADAUSDT", "tf": "1m", "strategy": "volume_surge", "fee_mode": "taker"}

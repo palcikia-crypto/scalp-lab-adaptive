@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -22.3, "base_pf": 0.908, "neighbor_median_sharpe": -22.24, "n_neighbors": 4, "sharpe_half1": -24.54, "sharpe_half2": -20.97, "mc_p5_total": -11.083, "folds": 31, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "PEPEUSDT", "tf": "1m", "strategy": "ema_cross", "fee_mode": "taker"}
