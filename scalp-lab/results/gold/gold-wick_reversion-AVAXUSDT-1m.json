@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -50.81, "base_pf": 0.803, "neighbor_median_sharpe": -50.81, "n_neighbors": 4, "sharpe_half1": -60.74, "sharpe_half2": -44.62, "mc_p5_total": -18.3725, "folds": 32, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "AVAXUSDT", "tf": "1m", "strategy": "wick_reversion", "fee_mode": "maker"}
