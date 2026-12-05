@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -11.27, "base_pf": 0.899, "neighbor_median_sharpe": -11.38, "n_neighbors": 6, "sharpe_half1": -11.17, "sharpe_half2": -11.39, "mc_p5_total": -10.9412, "folds": 47, "params": {"h": 30, "vz_max": 1.0, "w": 0.5}, "kind": "gold", "symbol": "FILUSDT", "tf": "5m", "strategy": "wick_regime", "fee_mode": "maker"}

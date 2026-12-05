@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -11.85, "base_pf": 0.897, "neighbor_median_sharpe": -11.8, "n_neighbors": 6, "sharpe_half1": -14.81, "sharpe_half2": -8.9, "mc_p5_total": -10.5415, "folds": 47, "params": {"h": 30, "vz_max": 1.0, "w": 0.5}, "kind": "gold", "symbol": "DOTUSDT", "tf": "5m", "strategy": "wick_regime", "fee_mode": "maker"}

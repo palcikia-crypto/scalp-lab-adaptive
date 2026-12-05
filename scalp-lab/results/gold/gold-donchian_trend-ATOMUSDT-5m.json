@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -11.5, "base_pf": 0.453, "neighbor_median_sharpe": -11.11, "n_neighbors": 2, "sharpe_half1": -12.49, "sharpe_half2": -10.53, "mc_p5_total": -1.9238, "folds": 47, "params": {"n": 384}, "kind": "gold", "symbol": "ATOMUSDT", "tf": "5m", "strategy": "donchian_trend", "fee_mode": "taker"}

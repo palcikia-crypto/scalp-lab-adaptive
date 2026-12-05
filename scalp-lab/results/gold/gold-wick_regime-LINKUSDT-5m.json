@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -11.42, "base_pf": 0.899, "neighbor_median_sharpe": -11.52, "n_neighbors": 6, "sharpe_half1": -12.56, "sharpe_half2": -10.3, "mc_p5_total": -8.0879, "folds": 47, "params": {"h": 30, "vz_max": 1.0, "w": 0.5}, "kind": "gold", "symbol": "LINKUSDT", "tf": "5m", "strategy": "wick_regime", "fee_mode": "maker"}

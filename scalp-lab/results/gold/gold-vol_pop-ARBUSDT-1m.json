@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -11.63, "base_pf": 0.899, "neighbor_median_sharpe": -11.35, "n_neighbors": 4, "sharpe_half1": -15.21, "sharpe_half2": -8.44, "mc_p5_total": -3.5115, "folds": 31, "params": {"h": 30, "vz": 4.0}, "kind": "gold", "symbol": "ARBUSDT", "tf": "1m", "strategy": "vol_pop", "fee_mode": "taker"}
