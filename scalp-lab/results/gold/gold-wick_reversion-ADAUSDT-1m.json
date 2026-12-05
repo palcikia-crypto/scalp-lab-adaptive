@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -78.06, "base_pf": 0.727, "neighbor_median_sharpe": -78.06, "n_neighbors": 4, "sharpe_half1": -81.33, "sharpe_half2": -74.93, "mc_p5_total": -32.0419, "folds": 32, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "ADAUSDT", "tf": "1m", "strategy": "wick_reversion", "fee_mode": "maker"}

@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -69.51, "base_pf": 0.303, "neighbor_median_sharpe": -69.74, "n_neighbors": 2, "sharpe_half1": -74.91, "sharpe_half2": -66.87, "mc_p5_total": -12.2556, "folds": 32, "params": {"n": 60}, "kind": "gold", "symbol": "OPUSDT", "tf": "1m", "strategy": "donchian", "fee_mode": "taker"}

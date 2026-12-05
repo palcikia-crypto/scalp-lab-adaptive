@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -65.65, "base_pf": 0.745, "neighbor_median_sharpe": -65.65, "n_neighbors": 4, "sharpe_half1": -74.77, "sharpe_half2": -59.1, "mc_p5_total": -17.0511, "folds": 32, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "ETHUSDT", "tf": "1m", "strategy": "wick_reversion", "fee_mode": "maker"}

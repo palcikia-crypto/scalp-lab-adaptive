@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -56.6, "base_pf": 0.199, "neighbor_median_sharpe": -56.68, "n_neighbors": 2, "sharpe_half1": -81.25, "sharpe_half2": -45.7, "mc_p5_total": -4.3026, "folds": 32, "params": {"n": 384}, "kind": "gold", "symbol": "BNBUSDT", "tf": "1m", "strategy": "donchian_trend", "fee_mode": "taker"}
