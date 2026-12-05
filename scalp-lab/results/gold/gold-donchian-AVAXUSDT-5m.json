@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -16.32, "base_pf": 0.537, "neighbor_median_sharpe": -16.33, "n_neighbors": 2, "sharpe_half1": -17.48, "sharpe_half2": -15.4, "mc_p5_total": -4.1567, "folds": 47, "params": {"n": 60}, "kind": "gold", "symbol": "AVAXUSDT", "tf": "5m", "strategy": "donchian", "fee_mode": "taker"}
