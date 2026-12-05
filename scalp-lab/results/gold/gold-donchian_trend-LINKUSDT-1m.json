@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -40.98, "base_pf": 0.296, "neighbor_median_sharpe": -40.53, "n_neighbors": 2, "sharpe_half1": -47.64, "sharpe_half2": -37.76, "mc_p5_total": -3.8538, "folds": 32, "params": {"n": 384}, "kind": "gold", "symbol": "LINKUSDT", "tf": "1m", "strategy": "donchian_trend", "fee_mode": "taker"}

@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -34.32, "base_pf": 0.341, "neighbor_median_sharpe": -34.58, "n_neighbors": 2, "sharpe_half1": -50.02, "sharpe_half2": -27.66, "mc_p5_total": -3.4895, "folds": 32, "params": {"n": 384}, "kind": "gold", "symbol": "DOTUSDT", "tf": "1m", "strategy": "donchian_trend", "fee_mode": "taker"}
