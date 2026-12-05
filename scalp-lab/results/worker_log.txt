@@ -1,22 +1,22 @@
-done gold-streak_reversion-BTCUSDT-1m
-done gold-volume_surge-OPUSDT-1m
-done gold-volume_surge-DOTUSDT-1m
-done gold-volume_surge-ADAUSDT-1m
-done gold-wick_regime-BTCUSDT-5m
-done gold-donchian-LINKUSDT-5m
+done gold-wick_reversion-BTCUSDT-5m
+done gold-vol_pop-BNBUSDT-1m
+done gold-donchian-ATOMUSDT-5m
+done gold-volume_surge-XRPUSDT-1m
+done gold-volume_surge-SOLUSDT-1m
+done gold-volume_surge-ATOMUSDT-1m
 gold: 6 leaders -> robustness check
-done gold-ema_cross-UNIUSDT-1m
-done gold-donchian-SOLUSDT-5m
-done gold-volume_surge-DOGEUSDT-1m
-done gold-donchian-ETHUSDT-5m
-done gold-ema_cross-NEARUSDT-1m
-done gold-ema_cross-OPUSDT-1m
+done gold-donchian-LTCUSDT-5m
+done gold-volume_surge-ETHUSDT-1m
+done gold-ema_cross-AVAXUSDT-1m
+done gold-ema_cross-SUIUSDT-1m
+done gold-ema_cross-ADAUSDT-1m
+done gold-ema_cross-DOTUSDT-1m
 gold: 6 leaders -> robustness check
-done gold-donchian-XRPUSDT-5m
-done gold-streak_reversion-BNBUSDT-1m
-done gold-ema_cross-APTUSDT-1m
-done gold-vol_pop-BTCUSDT-1m
-done gold-ema_cross-PEPEUSDT-1m
-done gold-ema_cross-FILUSDT-1m
+done gold-donchian_trend-NEARUSDT-1m
+done gold-volume_surge-LTCUSDT-1m
+done gold-ema_cross-XRPUSDT-1m
+done gold-ema_cross-LINKUSDT-1m
+done gold-ema_cross-ATOMUSDT-1m
+done gold-donchian_trend-FILUSDT-1m
 gold: 6 leaders -> robustness check
 processed 18

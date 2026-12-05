@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -26.08, "base_pf": 0.363, "neighbor_median_sharpe": -25.89, "n_neighbors": 2, "sharpe_half1": -23.26, "sharpe_half2": -29.08, "mc_p5_total": -5.3366, "folds": 47, "params": {"n": 60}, "kind": "gold", "symbol": "LTCUSDT", "tf": "5m", "strategy": "donchian", "fee_mode": "taker"}
