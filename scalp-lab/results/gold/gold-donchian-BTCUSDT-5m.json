@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -33.12, "base_pf": 0.303, "neighbor_median_sharpe": -32.94, "n_neighbors": 2, "sharpe_half1": -31.52, "sharpe_half2": -34.99, "mc_p5_total": -5.1854, "folds": 47, "params": {"n": 60}, "kind": "gold", "symbol": "BTCUSDT", "tf": "5m", "strategy": "donchian", "fee_mode": "taker"}

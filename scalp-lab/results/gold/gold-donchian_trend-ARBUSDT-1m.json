@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -32.04, "base_pf": 0.396, "neighbor_median_sharpe": -32.59, "n_neighbors": 2, "sharpe_half1": -36.38, "sharpe_half2": -29.12, "mc_p5_total": -3.8554, "folds": 31, "params": {"n": 384}, "kind": "gold", "symbol": "ARBUSDT", "tf": "1m", "strategy": "donchian_trend", "fee_mode": "taker"}

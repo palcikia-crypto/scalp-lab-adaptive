@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -33.89, "base_pf": 0.867, "neighbor_median_sharpe": -34.46, "n_neighbors": 4, "sharpe_half1": -39.9, "sharpe_half2": -30.06, "mc_p5_total": -9.7996, "folds": 31, "params": {"fast": 12, "slow": 50}, "kind": "gold", "symbol": "LTCUSDT", "tf": "1m", "strategy": "ema_cross", "fee_mode": "taker"}

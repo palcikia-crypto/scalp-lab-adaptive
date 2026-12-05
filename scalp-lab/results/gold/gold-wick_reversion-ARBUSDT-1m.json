@@ -1,0 +1,1 @@
+{"gold": false, "base_sharpe": -35.9, "base_pf": 0.857, "neighbor_median_sharpe": -35.91, "n_neighbors": 4, "sharpe_half1": -33.64, "sharpe_half2": -37.9, "mc_p5_total": -18.2063, "folds": 31, "params": {"h": 30, "w": 0.5}, "kind": "gold", "symbol": "ARBUSDT", "tf": "1m", "strategy": "wick_reversion", "fee_mode": "maker"}
