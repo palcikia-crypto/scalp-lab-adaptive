@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:50:09Z",
+ "updated": "2026-12-06T13:16:13Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6038,
@@ -104,19 +104,19 @@
  },
  "brain": {
   "regimes": {
-   "chop": 1,
-   "calm": 2,
+   "range": 2,
+   "calm": 1,
    "spike": 1,
    "trend": 2
   },
   "learned": {
-   "meanrev:range": -0.08,
-   "meanrev:calm": -0.065,
-   "meanrev:spike": 0.011,
+   "meanrev:range": -0.124,
+   "meanrev:calm": -0.125,
+   "meanrev:spike": 0.006,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.111,
-   "meanrev:chop": -0.03
+   "meanrev:trend": -0.221,
+   "meanrev:chop": -0.024
   },
   "confidence_pct": {
    "meanrev:range": 100,
@@ -129,37 +129,37 @@
   }
  },
  "reality": {
-  "mult": 0.6,
-  "drawdown_pct": 10.4,
+  "mult": 0.3,
+  "drawdown_pct": 12.62,
   "alerts": [
-   "Просадка 10.4% от пика: глобальный размер x0.6"
+   "ПРОСАДКА 12.6% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1439.63,
-  "pnl_pct": 43.96,
-  "winrate": 64.7,
-  "n_trades": 252,
-  "open": 3,
+  "equity": 1403.99,
+  "pnl_pct": 40.4,
+  "winrate": 64.2,
+  "n_trades": 254,
+  "open": 1,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 0.638,
+    "fit": 0.684,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.551,
-    "fit": 0.875,
+    "weight": 0.485,
+    "fit": 0.77,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.263,
-    "fit": 0.875,
+    "weight": 0.231,
+    "fit": 0.77,
     "gold": true,
     "signal": 0.0
    },
@@ -172,17 +172,17 @@
    },
    {
     "key": "wick_vol-FILUSDT-5m",
-    "weight": 0.263,
-    "fit": 0.875,
+    "weight": 0.126,
+    "fit": 0.42,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.263,
-    "fit": 0.875,
+    "weight": 0.126,
+    "fit": 0.42,
     "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    }
   ]
  },
