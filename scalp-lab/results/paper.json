@@ -5106,13 +5106,13 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-07 09:25:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 09:25:00",
-  "wick_vol-OPUSDT-15m": "2026-12-07 09:15:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-07 09:25:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-07 09:50:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 09:50:00",
+  "wick_vol-OPUSDT-15m": "2026-12-07 09:30:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-07 09:50:00"
  },
- "updated": "2026-12-07T09:31:47Z",
- "runs": 311,
+ "updated": "2026-12-07T09:57:27Z",
+ "runs": 312,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.22,
@@ -5133,10 +5133,10 @@
    "n_recent": 3
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "weight": 1.19,
+   "weight": 1.14,
    "mode": "live",
-   "reason": "стабильный плюс (wr 90%, +3.8%) — размер повышен",
-   "recent_pnl": 3.81,
+   "reason": "стабильный плюс (wr 90%, +2.8%) — размер повышен",
+   "recent_pnl": 2.8,
    "recent_wr": 90.0,
    "loss_streak": 0,
    "n_recent": 10
@@ -5159,9 +5159,9 @@
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 13.01,
+  "dd_pct": 12.9,
   "alerts": [
-   "ПРОСАДКА 13.0% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 12.9% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5220,11 +5220,11 @@
    "oos_sharpe": 1.79,
    "score": 1.79,
    "signal": 0.0,
-   "weight": 0.312,
+   "weight": 0.299,
    "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-07 09:10:00",
-   "sig_pct": 57.52
+   "sig_pct": 57.37
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
