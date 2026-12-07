@@ -1,72 +1,74 @@
 {
- "updated": "2026-12-06T23:35:30Z",
+ "updated": "2026-12-07T00:01:42Z",
  "regimes": {
   "range": [
    "vol_burst_revert-ARBUSDT-15m",
    "bb_maker-NEARUSDT-5m",
-   "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-5m",
    "wick_vol-OPUSDT-15m",
    "wick_vol-FILUSDT-5m",
    "spike_bb-BNBUSDT-5m"
+  ],
+  "calm": [
+   "spike_revert-SUIUSDT-15m"
   ]
  },
  "regime_detail": {
   "ARBUSDT-15m": {
    "regime": "range",
-   "vol": 0.46,
-   "trend_score": -0.349,
+   "vol": 0.39,
+   "trend_score": -0.181,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "range",
-   "vol": 0.68,
-   "trend_score": -1.0,
+   "vol": 0.64,
+   "trend_score": -0.906,
    "spike_score": 0.0
   },
   "SUIUSDT-15m": {
-   "regime": "range",
-   "vol": 0.52,
-   "trend_score": -0.194,
+   "regime": "calm",
+   "vol": 0.51,
+   "trend_score": -0.001,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.55,
-   "trend_score": -1.0,
+   "vol": 0.47,
+   "trend_score": -0.795,
    "spike_score": 0.0
   },
   "OPUSDT-15m": {
    "regime": "range",
-   "vol": 0.46,
-   "trend_score": -0.351,
+   "vol": 0.45,
+   "trend_score": -0.34,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
    "regime": "range",
-   "vol": 0.49,
-   "trend_score": -0.307,
+   "vol": 0.5,
+   "trend_score": -0.509,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
    "regime": "range",
-   "vol": 0.69,
-   "trend_score": -0.459,
+   "vol": 0.59,
+   "trend_score": -0.388,
    "spike_score": 0.0
   }
  },
  "fit": {
   "vol_burst_revert-ARBUSDT-15m": 0.875,
   "bb_maker-NEARUSDT-5m": 0.875,
-  "spike_revert-SUIUSDT-15m": 0.875,
+  "spike_revert-SUIUSDT-15m": 0.77,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
   "wick_vol-OPUSDT-15m": 0.875,
   "wick_vol-FILUSDT-5m": 0.875,
   "spike_bb-BNBUSDT-5m": 0.875
  },
  "learned": {
-  "meanrev:range": -0.124,
-  "meanrev:calm": -0.164,
+  "meanrev:range": -0.097,
+  "meanrev:calm": -0.312,
   "meanrev:spike": 0.004,
   "trend:trend": 0.069,
   "trend:range": 0.069,
