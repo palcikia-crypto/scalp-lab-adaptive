@@ -11,8 +11,8 @@
    "opened": "2026-12-07 10:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.79,
-   "last_ts": "2026-12-07 12:25:00",
-   "last_px": 2.81,
+   "last_ts": "2026-12-07 12:50:00",
+   "last_px": 2.773,
    "fund": 0.0,
    "weight": 0.26333999999999996,
    "shadow": false
@@ -5122,13 +5122,13 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-07 12:25:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 12:25:00",
-  "wick_vol-OPUSDT-15m": "2026-12-07 12:15:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-07 12:25:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-07 12:50:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 12:50:00",
+  "wick_vol-OPUSDT-15m": "2026-12-07 12:30:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-07 12:50:00"
  },
- "updated": "2026-12-07T12:31:32Z",
- "runs": 318,
+ "updated": "2026-12-07T12:57:13Z",
+ "runs": 319,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.22,
@@ -5168,10 +5168,10 @@
   }
  },
  "brain_fit": {
-  "wick_vol-OPUSDT-15m": 0.77,
+  "wick_vol-OPUSDT-15m": 0.794,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "bollinger_reversion-NEARUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 0.875
+  "bollinger_reversion-NEARUSDT-5m": 0.42,
+  "spike_bb-BNBUSDT-5m": 0.794
  },
  "reality": {
   "mult": 0.3,
@@ -5196,8 +5196,8 @@
    "oos_sharpe": 1.78,
    "score": 2.23,
    "signal": 0.0,
-   "weight": 0.282,
-   "fit": 0.77,
+   "weight": 0.291,
+   "fit": 0.794,
    "mode": "live",
    "sig_last": "2026-12-05 20:30:00",
    "sig_pct": 24.24
@@ -5236,11 +5236,11 @@
    "oos_sharpe": 1.79,
    "score": 1.79,
    "signal": 1.0,
-   "weight": 0.263,
-   "fit": 0.77,
+   "weight": 0.144,
+   "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-07 12:25:00",
-   "sig_pct": 57.02
+   "sig_last": "2026-12-07 12:50:00",
+   "sig_pct": 57.27
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5258,8 +5258,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.119,
+   "fit": 0.794,
    "mode": "live",
    "sig_last": "2026-12-06 17:30:00",
    "sig_pct": 18.31
