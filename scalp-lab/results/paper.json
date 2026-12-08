@@ -11,8 +11,8 @@
    "opened": "2026-12-08 03:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-08 03:55:00",
-   "last_px": 0.4039,
+   "last_ts": "2026-12-08 04:20:00",
+   "last_px": 0.4052,
    "fund": 0.0,
    "weight": 0.11549999999999999,
    "shadow": false
@@ -5194,16 +5194,16 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-08 03:55:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 03:55:00",
-  "wick_vol-OPUSDT-15m": "2026-12-08 03:45:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 03:45:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-08 03:55:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-08 03:45:00",
-  "wick_vol-FILUSDT-5m": "2026-12-08 03:55:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-08 04:20:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 04:20:00",
+  "wick_vol-OPUSDT-15m": "2026-12-08 04:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 04:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-08 04:20:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-08 04:00:00",
+  "wick_vol-FILUSDT-5m": "2026-12-08 04:20:00"
  },
- "updated": "2026-12-08T04:03:27Z",
- "runs": 336,
+ "updated": "2026-12-08T04:29:38Z",
+ "runs": 337,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5275,8 +5275,8 @@
   "spike_revert-SUIUSDT-15m": 0.875,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
   "wick_vol-OPUSDT-15m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 0.77
+  "wick_vol-FILUSDT-5m": 0.875,
+  "spike_bb-BNBUSDT-5m": 0.875
  },
  "reality": {
   "mult": 0.3,
@@ -5404,10 +5404,10 @@
    "score": 1.86,
    "signal": -1.0,
    "weight": 0.0,
-   "fit": 0.77,
+   "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-08 03:55:00",
-   "sig_pct": 54.99
+   "sig_last": "2026-12-08 04:20:00",
+   "sig_pct": 55.24
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5425,8 +5425,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.115,
-   "fit": 0.77,
+   "weight": 0.131,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-06 17:30:00",
    "sig_pct": 18.31
