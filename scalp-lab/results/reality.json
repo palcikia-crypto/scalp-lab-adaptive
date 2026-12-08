@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:58:08Z",
+ "updated": "2026-12-08T22:23:55Z",
  "equity": 1396.45,
  "peak": 1606.77,
  "drawdown_pct": 13.09,
@@ -57,8 +57,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 26,
-   "avg_paper_pct": -0.111,
+   "n_paper": 27,
+   "avg_paper_pct": 0.201,
    "bt_expect_pct": null
   }
  }
