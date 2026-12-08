@@ -5196,14 +5196,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-08 07:50:00",
-  "wick_vol-OPUSDT-15m": "2026-12-08 07:30:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 07:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-08 07:30:00",
-  "wick_vol-APTUSDT-15m": "2026-12-08 07:30:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-08 08:15:00",
+  "wick_vol-OPUSDT-15m": "2026-12-08 08:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 08:00:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-08 08:00:00",
+  "wick_vol-APTUSDT-15m": "2026-12-08 08:00:00"
  },
- "updated": "2026-12-08T07:57:33Z",
- "runs": 338,
+ "updated": "2026-12-08T08:23:05Z",
+ "runs": 339,
  "alloc": {
   "wick_vol-APTUSDT-15m": {
    "weight": 0.5,
@@ -5252,15 +5252,15 @@
   }
  },
  "brain_fit": {
-  "wick_vol-APTUSDT-15m": 0.875,
-  "spike_revert-SUIUSDT-15m": 0.875,
-  "vol_burst_revert-ARBUSDT-15m": 0.875,
-  "wick_vol-OPUSDT-15m": 0.875,
+  "wick_vol-APTUSDT-15m": 1.3,
+  "spike_revert-SUIUSDT-15m": 1.3,
+  "vol_burst_revert-ARBUSDT-15m": 1.3,
+  "wick_vol-OPUSDT-15m": 1.3,
   "spike_bb-BNBUSDT-5m": 0.77
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 13.06,
+  "dd_pct": 13.09,
   "alerts": [
    "ПРОСАДКА 13.1% от пика: глобальный размер x0.3"
   ]
@@ -5281,8 +5281,8 @@
    "oos_sharpe": 3.01,
    "score": 3.01,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.195,
+   "fit": 1.3,
    "mode": "live",
    "sig_last": "2026-12-06 14:00:00",
    "sig_pct": 19.29
@@ -5302,8 +5302,8 @@
    "oos_sharpe": 2.6,
    "score": 2.11,
    "signal": 0.0,
-   "weight": 0.131,
-   "fit": 0.875,
+   "weight": 0.195,
+   "fit": 1.3,
    "mode": "live",
    "sig_last": "2026-12-05 06:45:00",
    "sig_pct": 13.81
@@ -5323,7 +5323,7 @@
    "score": 1.98,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 0.875,
+   "fit": 1.3,
    "mode": "shadow",
    "sig_last": "2026-12-06 16:30:00",
    "sig_pct": 54.91
@@ -5343,8 +5343,8 @@
    "oos_sharpe": 2.36,
    "score": 1.91,
    "signal": 0.0,
-   "weight": 0.331,
-   "fit": 0.875,
+   "weight": 0.491,
+   "fit": 1.3,
    "mode": "live",
    "sig_last": "2026-12-07 19:45:00",
    "sig_pct": 10.86
