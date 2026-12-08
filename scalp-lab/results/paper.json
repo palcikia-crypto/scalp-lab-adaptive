@@ -11,8 +11,8 @@
    "opened": "2026-12-08 20:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.19,
-   "last_ts": "2026-12-08 22:40:00",
-   "last_px": 0.1046,
+   "last_ts": "2026-12-08 23:10:00",
+   "last_px": 0.1043,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -26,8 +26,8 @@
    "opened": "2026-12-08 21:50:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-08 22:40:00",
-   "last_px": 2.946,
+   "last_ts": "2026-12-08 23:10:00",
+   "last_px": 2.958,
    "fund": 0.0,
    "weight": 0.13125,
    "shadow": false
@@ -5245,16 +5245,16 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-08 22:45:00",
-  "wick_vol-OPUSDT-15m": "2026-12-08 22:30:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 22:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-08 22:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-08 22:40:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 22:40:00",
-  "wick_vol-FILUSDT-5m": "2026-12-08 22:45:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-08 23:10:00",
+  "wick_vol-OPUSDT-15m": "2026-12-08 23:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-08 23:00:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-08 23:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-08 23:10:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-08 23:10:00",
+  "wick_vol-FILUSDT-5m": "2026-12-08 23:10:00"
  },
- "updated": "2026-12-08T22:50:05Z",
- "runs": 358,
+ "updated": "2026-12-08T23:15:53Z",
+ "runs": 359,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5322,7 +5322,7 @@
  },
  "brain_fit": {
   "vol_burst_revert-ARBUSDT-15m": 0.875,
-  "bb_maker-NEARUSDT-5m": 0.77,
+  "bb_maker-NEARUSDT-5m": 0.875,
   "spike_revert-SUIUSDT-15m": 0.77,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
   "wick_vol-OPUSDT-15m": 0.77,
@@ -5371,11 +5371,11 @@
    "oos_sharpe": 2.37,
    "score": 2.37,
    "signal": 1.0,
-   "weight": 0.115,
-   "fit": 0.77,
+   "weight": 0.131,
+   "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-08 22:40:00",
-   "sig_pct": 58.86
+   "sig_last": "2026-12-08 23:10:00",
+   "sig_pct": 59.16
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -5415,8 +5415,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-08 22:40:00",
-   "sig_pct": 45.51
+   "sig_last": "2026-12-08 23:10:00",
+   "sig_pct": 45.81
   },
   {
    "key": "wick_vol-OPUSDT-15m",
