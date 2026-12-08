@@ -1,3 +1,4 @@
 paper: shadow mode for vol_burst_revert-ARBUSDT-15m - 3 убытков подряд / сумма -5.2% — пауза, сигналы пишутся без риска
 paper: shadow mode for vol_burst_revert-ARBUSDT-5m - 3 убытков подряд / сумма -7.6% — пауза, сигналы пишутся без риска
+paper: shadow mode for wick_vol-FILUSDT-5m - 4 убытков подряд / сумма -5.6% — пауза, сигналы пишутся без риска
 paper: equity 1396.89, trades 263, open 1, shadow 29
