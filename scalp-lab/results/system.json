@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:20:31Z",
+ "updated": "2026-12-09T21:46:17Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -109,11 +109,11 @@
   },
   "learned": {
    "meanrev:range": -0.14,
-   "meanrev:calm": -0.232,
+   "meanrev:calm": -0.249,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.011,
+   "meanrev:trend": 0.013,
    "meanrev:chop": -0.024
   },
   "confidence_pct": {
@@ -157,28 +157,28 @@
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.0,
-    "fit": 0.605,
+    "fit": 0.651,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.229,
-    "fit": 0.605,
+    "weight": 0.246,
+    "fit": 0.651,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.605,
+    "fit": 0.651,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.091,
-    "fit": 0.605,
+    "weight": 0.098,
+    "fit": 0.651,
     "gold": false,
     "signal": 1.0
    }
