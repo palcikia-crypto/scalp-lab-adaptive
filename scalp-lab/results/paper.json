@@ -11,8 +11,8 @@
    "opened": "2026-12-08 20:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.19,
-   "last_ts": "2026-12-09 06:30:00",
-   "last_px": 0.1019,
+   "last_ts": "2026-12-09 06:55:00",
+   "last_px": 0.1015,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -5284,13 +5284,13 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-09 06:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-09 06:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 06:30:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 06:30:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-09 06:55:00",
+  "wick_vol-OPUSDT-15m": "2026-12-09 06:45:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 06:55:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 06:55:00"
  },
- "updated": "2026-12-09T06:36:15Z",
- "runs": 370,
+ "updated": "2026-12-09T07:01:43Z",
+ "runs": 371,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.26,
@@ -5311,12 +5311,12 @@
    "n_recent": 3
   },
   "bollinger_reversion-NEARUSDT-5m": {
-   "weight": 1.08,
+   "weight": 1.09,
    "mode": "live",
-   "reason": "стабильный плюс (wr 80%, +1.5%) — размер повышен",
-   "recent_pnl": 1.55,
-   "recent_wr": 80.0,
-   "loss_streak": 1,
+   "reason": "стабильный плюс (wr 90%, +1.9%) — размер повышен",
+   "recent_pnl": 1.86,
+   "recent_wr": 90.0,
+   "loss_streak": 0,
    "n_recent": 10
   },
   "spike_bb-BNBUSDT-5m": {
@@ -5337,9 +5337,9 @@
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 13.58,
+  "dd_pct": 13.5,
   "alerts": [
-   "ПРОСАДКА 13.6% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.5% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5381,8 +5381,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-09 06:30:00",
-   "sig_pct": 50.17
+   "sig_last": "2026-12-09 06:55:00",
+   "sig_pct": 50.42
   },
   {
    "key": "bollinger_reversion-NEARUSDT-5m",
@@ -5398,7 +5398,7 @@
    "oos_sharpe": 1.79,
    "score": 1.79,
    "signal": 0.0,
-   "weight": 0.284,
+   "weight": 0.286,
    "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-09 06:05:00",
