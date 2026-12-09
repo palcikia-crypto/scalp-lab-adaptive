@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:01:30Z",
+ "updated": "2026-12-09T07:26:58Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -108,8 +108,8 @@
    "range": 3
   },
   "learned": {
-   "meanrev:range": -0.161,
-   "meanrev:calm": 0.683,
+   "meanrev:range": -0.16,
+   "meanrev:calm": 0.79,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -156,7 +156,7 @@
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.284,
+    "weight": 0.286,
     "fit": 0.875,
     "gold": false,
     "signal": 0.0
