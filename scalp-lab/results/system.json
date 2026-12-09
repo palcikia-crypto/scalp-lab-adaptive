@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:26:58Z",
+ "updated": "2026-12-09T07:52:27Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -109,7 +109,7 @@
   },
   "learned": {
    "meanrev:range": -0.16,
-   "meanrev:calm": 0.79,
+   "meanrev:calm": 0.878,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -138,7 +138,7 @@
   "pnl_pct": 38.98,
   "winrate": 62.8,
   "n_trades": 266,
-  "open": 1,
+  "open": 3,
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -159,14 +159,14 @@
     "weight": 0.286,
     "fit": 0.875,
     "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
     "weight": 0.131,
     "fit": 0.875,
     "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    }
   ]
  },
