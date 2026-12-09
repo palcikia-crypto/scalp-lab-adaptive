@@ -1,6 +1,6 @@
 {
  "capital_start": 1000,
- "equity": 1388.6220718297523,
+ "equity": 1389.8133670818313,
  "positions": {
   "vol_burst_revert-ARBUSDT-5m": {
    "strategy": "vol_burst_revert",
@@ -11,26 +11,11 @@
    "opened": "2026-12-08 20:10:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.19,
-   "last_ts": "2026-12-09 06:05:00",
-   "last_px": 0.102,
+   "last_ts": "2026-12-09 06:30:00",
+   "last_px": 0.1019,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
-  },
-  "bollinger_reversion-NEARUSDT-5m": {
-   "strategy": "bollinger_reversion",
-   "symbol": "NEARUSDT",
-   "tf": "5m",
-   "signal": 1.0,
-   "entry": 2.836,
-   "opened": "2026-12-09 04:45:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 1.79,
-   "last_ts": "2026-12-09 06:05:00",
-   "last_px": 2.842,
-   "fund": 0.0,
-   "weight": 0.28350000000000003,
-   "shadow": false
   }
  },
  "closed": [
@@ -5278,16 +5263,34 @@
    "closed_ts": "2026-12-09 04:45:00",
    "fee_mode": "maker",
    "reason": "rotated out"
+  },
+  {
+   "key": "bollinger_reversion-NEARUSDT-5m",
+   "strategy": "bollinger_reversion",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 2.836,
+   "exit": 2.846,
+   "pnl_pct": 0.0858,
+   "pnl_raw_pct": 0.3026,
+   "weight": 0.28350000000000003,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-09 04:45:00",
+   "closed_ts": "2026-12-09 06:10:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-09 06:05:00",
-  "wick_vol-OPUSDT-15m": "2026-12-09 05:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 06:05:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 06:05:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-09 06:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-09 06:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-09 06:30:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-09 06:30:00"
  },
- "updated": "2026-12-09T06:10:47Z",
- "runs": 369,
+ "updated": "2026-12-09T06:36:15Z",
+ "runs": 370,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.26,
@@ -5378,8 +5381,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-09 06:05:00",
-   "sig_pct": 49.93
+   "sig_last": "2026-12-09 06:30:00",
+   "sig_pct": 50.17
   },
   {
    "key": "bollinger_reversion-NEARUSDT-5m",
@@ -5394,7 +5397,7 @@
    "gold": false,
    "oos_sharpe": 1.79,
    "score": 1.79,
-   "signal": 1.0,
+   "signal": 0.0,
    "weight": 0.284,
    "fit": 0.875,
    "mode": "live",
@@ -5425,12 +5428,12 @@
   }
  ],
  "stats": {
-  "n_trades": 265,
-  "wins": 166,
-  "winrate": 62.6,
-  "equity": 1388.62,
-  "pnl_pct": 38.86,
-  "open": 2,
+  "n_trades": 266,
+  "wins": 167,
+  "winrate": 62.8,
+  "equity": 1389.81,
+  "pnl_pct": 38.98,
+  "open": 1,
   "shadow_trades": 31,
   "shadow_open": 1
  },
