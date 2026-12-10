@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T00:20:39Z",
- "equity": 1399.79,
+ "updated": "2026-12-10T07:58:04Z",
+ "equity": 1400.03,
  "peak": 1606.77,
- "drawdown_pct": 12.88,
+ "drawdown_pct": 12.87,
  "global_mult": 0.3,
  "alerts": [
   "ПРОСАДКА 12.9% от пика: глобальный размер x0.3"
@@ -47,8 +47,8 @@
    "bt_expect_pct": null
   },
   "spike_bb-BNBUSDT-5m": {
-   "n_paper": 12,
-   "avg_paper_pct": -0.851,
+   "n_paper": 13,
+   "avg_paper_pct": -1.22,
    "bt_expect_pct": null
   },
   "bb_maker-NEARUSDT-5m": {

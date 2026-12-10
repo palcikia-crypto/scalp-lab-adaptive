@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:20:39Z",
+ "updated": "2026-12-10T07:58:04Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -13,107 +13,108 @@
   "passed": 22,
   "passed_list": [
    {
-    "key": "streak_vol-LTCUSDT-15m",
-    "sharpe": 1.6
-   },
-   {
-    "key": "spike_follow-BTCUSDT-15m",
-    "sharpe": 2.47
-   },
-   {
-    "key": "spike_bb-APTUSDT-5m",
-    "sharpe": 2.43
-   },
-   {
-    "key": "streak_vol-ARBUSDT-15m",
-    "sharpe": 2.4
-   },
-   {
-    "key": "streak_vol-SOLUSDT-15m",
-    "sharpe": 1.69
+    "key": "spike_bb-FILUSDT-15m",
+    "sharpe": 1.89
    },
    {
     "key": "ema_snap-APTUSDT-15m",
     "sharpe": 1.74
    },
    {
-    "key": "bb_vol-APTUSDT-15m",
-    "sharpe": 2.52
-   },
-   {
-    "key": "streak_vol-ETHUSDT-15m",
-    "sharpe": 1.23
-   },
-   {
-    "key": "spike_bb-FILUSDT-15m",
-    "sharpe": 1.89
-   },
-   {
-    "key": "spike_follow-ADAUSDT-5m",
-    "sharpe": 1.19
-   },
-   {
-    "key": "crash_revert-DOGEUSDT-5m",
-    "sharpe": 1.5
-   },
-   {
-    "key": "vwap_reversion-LTCUSDT-15m",
-    "sharpe": 2.16
-   },
-   {
-    "key": "wick_vol-PEPEUSDT-15m",
-    "sharpe": 2.33
-   },
-   {
-    "key": "wick_vol-AVAXUSDT-15m",
-    "sharpe": 2.42
-   },
-   {
-    "key": "ema_snap-LTCUSDT-15m",
-    "sharpe": 1.58
-   },
-   {
-    "key": "bb_vol-OPUSDT-15m",
-    "sharpe": 1.11
-   },
-   {
-    "key": "spike_revert-ARBUSDT-5m",
-    "sharpe": 1.33
-   },
-   {
-    "key": "bollinger_reversion-SUIUSDT-15m",
-    "sharpe": 1.45
-   },
-   {
     "key": "flow_fade-LINKUSDT-15m",
     "sharpe": 2.01
    },
    {
-    "key": "spike_revert-SUIUSDT-15m",
-    "sharpe": 2.63
+    "key": "wick_vol-OPUSDT-15m",
+    "sharpe": 2.73
+   },
+   {
+    "key": "streak_vol-LTCUSDT-15m",
+    "sharpe": 1.6
    },
    {
     "key": "spike_revert-XRPUSDT-15m",
     "sharpe": 3.72
    },
    {
-    "key": "wick_vol-OPUSDT-15m",
-    "sharpe": 2.73
+    "key": "streak_vol-ETHUSDT-15m",
+    "sharpe": 1.23
+   },
+   {
+    "key": "spike_bb-APTUSDT-5m",
+    "sharpe": 2.43
+   },
+   {
+    "key": "ema_snap-LTCUSDT-15m",
+    "sharpe": 1.58
+   },
+   {
+    "key": "spike_revert-ARBUSDT-5m",
+    "sharpe": 1.33
+   },
+   {
+    "key": "spike_revert-SUIUSDT-15m",
+    "sharpe": 2.63
+   },
+   {
+    "key": "spike_follow-ADAUSDT-5m",
+    "sharpe": 1.19
+   },
+   {
+    "key": "wick_vol-AVAXUSDT-15m",
+    "sharpe": 2.42
+   },
+   {
+    "key": "spike_follow-BTCUSDT-15m",
+    "sharpe": 2.47
+   },
+   {
+    "key": "bb_vol-APTUSDT-15m",
+    "sharpe": 2.52
+   },
+   {
+    "key": "streak_vol-SOLUSDT-15m",
+    "sharpe": 1.69
+   },
+   {
+    "key": "bollinger_reversion-SUIUSDT-15m",
+    "sharpe": 1.45
+   },
+   {
+    "key": "crash_revert-DOGEUSDT-5m",
+    "sharpe": 1.5
+   },
+   {
+    "key": "bb_vol-OPUSDT-15m",
+    "sharpe": 1.11
+   },
+   {
+    "key": "wick_vol-PEPEUSDT-15m",
+    "sharpe": 2.33
+   },
+   {
+    "key": "streak_vol-ARBUSDT-15m",
+    "sharpe": 2.4
+   },
+   {
+    "key": "vwap_reversion-LTCUSDT-15m",
+    "sharpe": 2.16
    }
   ]
  },
  "brain": {
   "regimes": {
+   "range": 3,
    "calm": 2,
-   "trend": 4
+   "trend": 1
   },
   "learned": {
-   "meanrev:range": -0.14,
-   "meanrev:calm": -0.226,
+   "meanrev:range": -0.086,
+   "meanrev:calm": -0.138,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.013,
+   "meanrev:trend": 0.008,
    "meanrev:chop": -0.024
   },
   "confidence_pct": {
@@ -128,17 +129,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 12.88,
+  "drawdown_pct": 12.87,
   "alerts": [
    "ПРОСАДКА 12.9% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1399.79,
-  "pnl_pct": 39.98,
-  "winrate": 63.2,
+  "equity": 1400.03,
+  "pnl_pct": 40.0,
+  "winrate": 63.5,
   "n_trades": 266,
-  "open": 5,
+  "open": 4,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
@@ -157,30 +158,30 @@
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.0,
-    "fit": 0.659,
+    "fit": 0.662,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.249,
-    "fit": 0.659,
+    "weight": 0.25,
+    "fit": 0.662,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.659,
+    "fit": 0.662,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
     "weight": 0.099,
-    "fit": 0.659,
+    "fit": 0.662,
     "gold": false,
-    "signal": 1.0
+    "signal": 0.0
    }
   ]
  },
