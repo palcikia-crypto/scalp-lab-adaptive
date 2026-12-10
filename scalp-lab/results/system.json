@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:58:04Z",
+ "updated": "2026-12-10T08:24:10Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -104,13 +104,12 @@
  },
  "brain": {
   "regimes": {
-   "range": 3,
    "calm": 2,
-   "trend": 1
+   "range": 4
   },
   "learned": {
-   "meanrev:range": -0.086,
-   "meanrev:calm": -0.138,
+   "meanrev:range": -0.033,
+   "meanrev:calm": 0.001,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -129,57 +128,57 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 12.87,
+  "drawdown_pct": 12.82,
   "alerts": [
-   "ПРОСАДКА 12.9% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 12.8% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1400.03,
-  "pnl_pct": 40.0,
-  "winrate": 63.5,
-  "n_trades": 266,
-  "open": 4,
+  "equity": 1400.73,
+  "pnl_pct": 40.07,
+  "winrate": 64.0,
+  "n_trades": 264,
+  "open": 2,
   "portfolio": [
    {
-    "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.0,
+    "key": "wick_vol-OPUSDT-15m",
+    "weight": 0.291,
     "fit": 0.77,
-    "gold": false,
-    "signal": 1.0
+    "gold": true,
+    "signal": 0.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
     "weight": 0.115,
     "fit": 0.77,
     "gold": true,
-    "signal": 1.0
+    "signal": 0.0
    },
    {
-    "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.0,
-    "fit": 0.662,
+    "key": "bb_maker-NEARUSDT-1m",
+    "weight": 0.354,
+    "fit": 0.875,
     "gold": false,
     "signal": -1.0
    },
    {
-    "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.25,
-    "fit": 0.662,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
-    "key": "wick_vol-FILUSDT-5m",
+    "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 0.662,
+    "fit": 0.875,
     "gold": false,
     "signal": 1.0
    },
    {
+    "key": "wick_vol-FILUSDT-5m",
+    "weight": 0.0,
+    "fit": 0.875,
+    "gold": false,
+    "signal": 0.0
+   },
+   {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.099,
-    "fit": 0.662,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    }
