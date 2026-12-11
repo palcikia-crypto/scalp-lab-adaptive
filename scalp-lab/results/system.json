@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:45:32Z",
+ "updated": "2026-12-11T06:11:22Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -104,11 +104,12 @@
  },
  "brain": {
   "regimes": {
-   "range": 6
+   "range": 5,
+   "calm": 1
   },
   "learned": {
-   "meanrev:range": -0.065,
-   "meanrev:calm": -0.075,
+   "meanrev:range": -0.053,
+   "meanrev:calm": -0.087,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
