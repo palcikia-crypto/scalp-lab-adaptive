@@ -11,8 +11,8 @@
    "opened": "2026-12-11 01:20:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.19,
-   "last_ts": "2026-12-11 06:30:00",
-   "last_px": 0.0963,
+   "last_ts": "2026-12-11 06:55:00",
+   "last_px": 0.0959,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -26,8 +26,8 @@
    "opened": "2026-12-10 20:55:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-11 06:30:00",
-   "last_px": 0.3857,
+   "last_ts": "2026-12-11 06:55:00",
+   "last_px": 0.3846,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -5365,15 +5365,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-11 06:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-11 06:15:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-11 06:15:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-11 06:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-11 06:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-11 06:30:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-11 06:55:00",
+  "wick_vol-OPUSDT-15m": "2026-12-11 06:45:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-11 06:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-11 06:45:00",
+  "wick_vol-FILUSDT-5m": "2026-12-11 06:55:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-11 06:55:00"
  },
- "updated": "2026-12-11T06:37:38Z",
- "runs": 420,
+ "updated": "2026-12-11T07:03:29Z",
+ "runs": 421,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5435,7 +5435,7 @@
   "spike_revert-SUIUSDT-15m": 0.875,
   "vol_burst_revert-ARBUSDT-5m": 0.875,
   "wick_vol-OPUSDT-15m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.804,
+  "wick_vol-FILUSDT-5m": 1.3,
   "spike_bb-BNBUSDT-5m": 0.72
  },
  "reality": {
@@ -5504,8 +5504,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-11 06:30:00",
-   "sig_pct": 46.1
+   "sig_last": "2026-12-11 06:55:00",
+   "sig_pct": 46.35
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -5544,10 +5544,10 @@
    "score": 1.86,
    "signal": 1.0,
    "weight": 0.0,
-   "fit": 0.804,
+   "fit": 1.3,
    "mode": "shadow",
-   "sig_last": "2026-12-11 06:30:00",
-   "sig_pct": 62.03
+   "sig_last": "2026-12-11 06:55:00",
+   "sig_pct": 62.28
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
