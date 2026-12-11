@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:04:38Z",
+ "updated": "2026-12-11T17:30:22Z",
  "equity": 1395.27,
  "peak": 1606.77,
  "drawdown_pct": 13.16,
@@ -11,24 +11,14 @@
   "risk_off_hard"
  ],
  "per_strategy": {
-  "bb_regime-NEARUSDT-1m": {
-   "n_paper": 11,
-   "avg_paper_pct": 0.782,
-   "bt_expect_pct": null
-  },
-  "streak_bb-LTCUSDT-5m": {
-   "n_paper": 14,
-   "avg_paper_pct": 0.731,
-   "bt_expect_pct": null
-  },
   "vol_burst_revert-ARBUSDT-15m": {
    "n_paper": 16,
    "avg_paper_pct": 0.415,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-5m": {
-   "n_paper": 28,
-   "avg_paper_pct": -0.056,
+   "n_paper": 29,
+   "avg_paper_pct": 0.617,
    "bt_expect_pct": null
   },
   "spike_revert-SUIUSDT-15m": {
@@ -39,6 +29,16 @@
   "bb_maker-NEARUSDT-1m": {
    "n_paper": 16,
    "avg_paper_pct": 0.686,
+   "bt_expect_pct": null
+  },
+  "bb_regime-NEARUSDT-1m": {
+   "n_paper": 10,
+   "avg_paper_pct": 0.782,
+   "bt_expect_pct": null
+  },
+  "streak_bb-LTCUSDT-5m": {
+   "n_paper": 13,
+   "avg_paper_pct": 0.731,
    "bt_expect_pct": null
   },
   "bollinger_reversion-NEARUSDT-5m": {
@@ -57,8 +57,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 30,
-   "avg_paper_pct": -0.215,
+   "n_paper": 31,
+   "avg_paper_pct": -0.206,
    "bt_expect_pct": null
   }
  }
