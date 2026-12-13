@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:25:56Z",
+ "updated": "2026-12-13T05:51:56Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -104,12 +104,13 @@
  },
  "brain": {
   "regimes": {
-   "range": 4,
+   "trend": 1,
+   "range": 3,
    "calm": 2
   },
   "learned": {
-   "meanrev:range": -0.012,
-   "meanrev:calm": -0.139,
+   "meanrev:range": -0.015,
+   "meanrev:calm": -0.165,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -138,28 +139,28 @@
   "pnl_pct": 39.85,
   "winrate": 64.2,
   "n_trades": 254,
-  "open": 1,
+  "open": 2,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 1.129,
+    "fit": 1.131,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
     "weight": 0.339,
-    "fit": 1.129,
+    "fit": 1.131,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.169,
-    "fit": 1.129,
+    "weight": 0.17,
+    "fit": 1.131,
     "gold": false,
-    "signal": 0.0
+    "signal": -1.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -171,14 +172,14 @@
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.77,
+    "fit": 1.131,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.169,
-    "fit": 1.129,
+    "weight": 0.115,
+    "fit": 0.77,
     "gold": false,
     "signal": 0.0
    }
