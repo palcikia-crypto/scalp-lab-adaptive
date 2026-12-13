@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-13T05:00:11Z",
+ "updated": "2026-12-13T05:26:11Z",
  "regimes": {
   "range": [
    "vol_burst_revert-ARBUSDT-15m",
    "spike_revert-SUIUSDT-15m",
    "vol_burst_revert-ARBUSDT-5m",
-   "spike_bb-BNBUSDT-5m"
+   "wick_vol-FILUSDT-5m"
   ],
   "calm": [
    "wick_vol-OPUSDT-15m",
-   "wick_vol-FILUSDT-5m"
+   "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "ARBUSDT-15m": {
    "regime": "range",
-   "vol": 0.34,
-   "trend_score": -0.312,
+   "vol": 0.55,
+   "trend_score": -0.303,
    "spike_score": 0.0
   },
   "SUIUSDT-15m": {
    "regime": "range",
-   "vol": 0.34,
-   "trend_score": -0.394,
+   "vol": 0.44,
+   "trend_score": -0.374,
    "spike_score": 0.0
   },
   "ARBUSDT-5m": {
    "regime": "range",
-   "vol": 0.6,
-   "trend_score": -0.872,
-   "spike_score": 0.0
+   "vol": 1.2,
+   "trend_score": -0.599,
+   "spike_score": 0.033
   },
   "OPUSDT-15m": {
    "regime": "calm",
-   "vol": 0.4,
-   "trend_score": 0.194,
+   "vol": 0.49,
+   "trend_score": 0.083,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
-   "regime": "calm",
-   "vol": 0.61,
-   "trend_score": -0.092,
-   "spike_score": 0.0
+   "regime": "range",
+   "vol": 0.99,
+   "trend_score": -0.292,
+   "spike_score": 0.033
   },
   "BNBUSDT-5m": {
-   "regime": "range",
-   "vol": 0.37,
-   "trend_score": -0.293,
+   "regime": "calm",
+   "vol": 0.67,
+   "trend_score": 0.006,
    "spike_score": 0.0
   }
  },
  "fit": {
-  "vol_burst_revert-ARBUSDT-15m": 1.129,
-  "spike_revert-SUIUSDT-15m": 1.129,
-  "vol_burst_revert-ARBUSDT-5m": 1.129,
+  "vol_burst_revert-ARBUSDT-15m": 1.131,
+  "spike_revert-SUIUSDT-15m": 1.131,
+  "vol_burst_revert-ARBUSDT-5m": 1.131,
   "wick_vol-OPUSDT-15m": 0.77,
-  "wick_vol-FILUSDT-5m": 0.77,
-  "spike_bb-BNBUSDT-5m": 1.129
+  "wick_vol-FILUSDT-5m": 1.131,
+  "spike_bb-BNBUSDT-5m": 0.77
  },
  "learned": {
-  "meanrev:range": -0.011,
-  "meanrev:calm": -0.115,
+  "meanrev:range": -0.012,
+  "meanrev:calm": -0.155,
   "meanrev:spike": 0.004,
   "trend:trend": 0.069,
   "trend:range": 0.069,
