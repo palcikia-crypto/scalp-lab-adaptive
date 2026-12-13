@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:11:57Z",
+ "updated": "2026-12-13T15:37:27Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -104,11 +104,12 @@
  },
  "brain": {
   "regimes": {
-   "calm": 5
+   "range": 3,
+   "calm": 2
   },
   "learned": {
-   "meanrev:range": -0.129,
-   "meanrev:calm": -0.043,
+   "meanrev:range": -0.066,
+   "meanrev:calm": -0.066,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -141,8 +142,8 @@
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.312,
-    "fit": 0.875,
+    "weight": 0.28,
+    "fit": 0.77,
     "gold": true,
     "signal": 0.0
    },
