@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:19:28Z",
+ "updated": "2026-12-13T17:44:58Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -142,15 +142,15 @@
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.33,
-    "fit": 0.91,
+    "weight": 0.331,
+    "fit": 0.911,
     "gold": true,
     "signal": 1.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.137,
-    "fit": 0.91,
+    "fit": 0.911,
     "gold": false,
     "signal": -1.0
    },
@@ -171,7 +171,7 @@
    {
     "key": "spike_bb-BNBUSDT-5m",
     "weight": 0.137,
-    "fit": 0.91,
+    "fit": 0.911,
     "gold": false,
     "signal": 0.0
    }
