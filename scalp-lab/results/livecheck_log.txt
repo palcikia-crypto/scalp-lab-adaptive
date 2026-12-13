@@ -1,1 +1,1 @@
-live_check: 5 проверено, {'pass': 4, 'warn': 1, 'fail': 0}
+live_check: 5 проверено, {'pass': 3, 'warn': 2, 'fail': 0}
