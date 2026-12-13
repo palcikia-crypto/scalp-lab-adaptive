@@ -11,8 +11,8 @@
    "opened": "2026-12-12 08:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-13 00:45:00",
-   "last_px": 0.0984,
+   "last_ts": "2026-12-13 01:15:00",
+   "last_px": 0.0983,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -26,8 +26,8 @@
    "opened": "2026-12-12 20:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-13 01:00:00",
-   "last_px": 0.3966,
+   "last_ts": "2026-12-13 01:25:00",
+   "last_px": 0.3955,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -5378,15 +5378,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-13 01:00:00",
-  "wick_vol-OPUSDT-15m": "2026-12-13 00:45:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-13 00:45:00",
-  "wick_vol-FILUSDT-5m": "2026-12-13 01:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-13 01:00:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-13 00:45:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-13 01:25:00",
+  "wick_vol-OPUSDT-15m": "2026-12-13 01:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-13 01:15:00",
+  "wick_vol-FILUSDT-5m": "2026-12-13 01:25:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-13 01:25:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-13 01:15:00"
  },
- "updated": "2026-12-13T01:06:28Z",
- "runs": 451,
+ "updated": "2026-12-13T01:32:26Z",
+ "runs": 452,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5476,8 +5476,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-13 00:45:00",
-   "sig_pct": 44.05
+   "sig_last": "2026-12-13 01:15:00",
+   "sig_pct": 44.22
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -5559,8 +5559,8 @@
    "weight": 0.0,
    "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-13 01:00:00",
-   "sig_pct": 50.97
+   "sig_last": "2026-12-13 01:25:00",
+   "sig_pct": 51.22
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
