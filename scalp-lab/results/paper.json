@@ -11,8 +11,8 @@
    "opened": "2026-12-12 08:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.49,
-   "last_ts": "2026-12-13 00:15:00",
-   "last_px": 0.0983,
+   "last_ts": "2026-12-13 00:45:00",
+   "last_px": 0.0984,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -26,8 +26,8 @@
    "opened": "2026-12-12 20:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.86,
-   "last_ts": "2026-12-13 00:35:00",
-   "last_px": 0.3959,
+   "last_ts": "2026-12-13 01:00:00",
+   "last_px": 0.3966,
    "fund": 0.0,
    "weight": 0.0,
    "shadow": true
@@ -5378,15 +5378,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-13 00:35:00",
-  "wick_vol-OPUSDT-15m": "2026-12-13 00:15:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-13 00:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-13 00:35:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-13 00:35:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-13 00:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-13 01:00:00",
+  "wick_vol-OPUSDT-15m": "2026-12-13 00:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-13 00:45:00",
+  "wick_vol-FILUSDT-5m": "2026-12-13 01:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-13 01:00:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-13 00:45:00"
  },
- "updated": "2026-12-13T00:40:28Z",
- "runs": 450,
+ "updated": "2026-12-13T01:06:28Z",
+ "runs": 451,
  "alloc": {
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.0,
@@ -5409,11 +5409,11 @@
   "vol_burst_revert-ARBUSDT-5m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-7.4%, 2 убытков подряд) — размер снижен",
-   "recent_pnl": -7.38,
-   "recent_wr": 0.0,
-   "loss_streak": 2,
-   "n_recent": 2
+   "reason": "минусовая серия (-7.3%, 0 убытков подряд) — размер снижен",
+   "recent_pnl": -7.32,
+   "recent_wr": 33.3,
+   "loss_streak": 0,
+   "n_recent": 3
   },
   "wick_vol-OPUSDT-15m": {
    "weight": 1.19,
@@ -5444,18 +5444,18 @@
   }
  },
  "brain_fit": {
-  "vol_burst_revert-ARBUSDT-15m": 0.935,
-  "spike_revert-SUIUSDT-15m": 0.935,
-  "vol_burst_revert-ARBUSDT-5m": 0.935,
-  "wick_vol-OPUSDT-15m": 0.935,
-  "wick_vol-FILUSDT-5m": 0.935,
-  "spike_bb-BNBUSDT-5m": 0.935
+  "vol_burst_revert-ARBUSDT-15m": 0.875,
+  "spike_revert-SUIUSDT-15m": 0.875,
+  "vol_burst_revert-ARBUSDT-5m": 0.875,
+  "wick_vol-OPUSDT-15m": 0.875,
+  "wick_vol-FILUSDT-5m": 0.875,
+  "spike_bb-BNBUSDT-5m": 0.875
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 12.81,
+  "dd_pct": 12.96,
   "alerts": [
-   "ПРОСАДКА 12.8% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.0% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5474,10 +5474,10 @@
    "score": 2.49,
    "signal": 1.0,
    "weight": 0.0,
-   "fit": 0.935,
+   "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-13 00:15:00",
-   "sig_pct": 43.87
+   "sig_last": "2026-12-13 00:45:00",
+   "sig_pct": 44.05
   },
   {
    "key": "spike_revert-SUIUSDT-15m",
@@ -5494,8 +5494,8 @@
    "oos_sharpe": 1.86,
    "score": 2.32,
    "signal": 0.0,
-   "weight": 0.281,
-   "fit": 0.935,
+   "weight": 0.263,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-10 02:30:00",
    "sig_pct": 13.81
@@ -5514,8 +5514,8 @@
    "oos_sharpe": 2.19,
    "score": 2.19,
    "signal": 0.0,
-   "weight": 0.14,
-   "fit": 0.935,
+   "weight": 0.131,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-12 21:25:00",
    "sig_pct": 46.55
@@ -5535,8 +5535,8 @@
    "oos_sharpe": 1.65,
    "score": 2.06,
    "signal": 0.0,
-   "weight": 0.334,
-   "fit": 0.935,
+   "weight": 0.312,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-10 21:00:00",
    "sig_pct": 13.47
@@ -5557,10 +5557,10 @@
    "score": 1.86,
    "signal": 1.0,
    "weight": 0.0,
-   "fit": 0.935,
+   "fit": 0.875,
    "mode": "shadow",
-   "sig_last": "2026-12-13 00:35:00",
-   "sig_pct": 50.72
+   "sig_last": "2026-12-13 01:00:00",
+   "sig_pct": 50.97
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5578,8 +5578,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.14,
-   "fit": 0.935,
+   "weight": 0.131,
+   "fit": 0.875,
    "mode": "live",
    "sig_last": "2026-12-10 00:00:00",
    "sig_pct": 6.05
