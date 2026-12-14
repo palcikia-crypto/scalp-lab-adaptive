@@ -1,2 +1,1 @@
-paper: STOP LOSS wick_vol-OPUSDT-15m -4.95%
 paper: equity 1378.00, trades 250, open 3, shadow 50
