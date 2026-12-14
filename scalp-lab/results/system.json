@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:06:24Z",
+ "updated": "2026-12-14T07:32:31Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6048,
@@ -109,7 +109,7 @@
   },
   "learned": {
    "meanrev:range": -0.002,
-   "meanrev:calm": -0.0,
+   "meanrev:calm": -0.004,
    "meanrev:spike": 0.004,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -143,49 +143,49 @@
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
     "weight": 0.0,
-    "fit": 1.212,
+    "fit": 1.23,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.182,
-    "fit": 1.212,
+    "weight": 0.184,
+    "fit": 1.23,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.364,
-    "fit": 1.212,
+    "weight": 0.369,
+    "fit": 1.23,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.086,
-    "fit": 0.571,
+    "weight": 0.165,
+    "fit": 1.099,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.444,
-    "fit": 1.212,
+    "weight": 0.45,
+    "fit": 1.23,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 1.212,
+    "fit": 1.23,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.182,
-    "fit": 1.212,
+    "weight": 0.184,
+    "fit": 1.23,
     "gold": false,
     "signal": 0.0
    }
