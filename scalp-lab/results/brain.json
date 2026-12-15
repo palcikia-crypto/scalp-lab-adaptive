@@ -1,72 +1,74 @@
 {
- "updated": "2026-12-15T16:07:15Z",
+ "updated": "2026-12-15T16:33:17Z",
  "regimes": {
-  "calm": [
-   "wick_vol-APTUSDT-15m",
-   "spike_revert-SUIUSDT-15m"
+  "range": [
+   "wick_vol-APTUSDT-15m"
   ],
   "trend": [
    "vol_burst_revert-ARBUSDT-15m",
    "wick_vol-OPUSDT-15m",
    "streak_bb-NEARUSDT-5m"
   ],
-  "chop": [
+  "calm": [
+   "spike_revert-SUIUSDT-15m"
+  ],
+  "spike": [
    "spike_bb-BNBUSDT-5m"
   ]
  },
  "regime_detail": {
   "APTUSDT-15m": {
-   "regime": "calm",
-   "vol": 1.0,
-   "trend_score": -0.145,
+   "regime": "range",
+   "vol": 0.72,
+   "trend_score": -0.156,
    "spike_score": 0.0
   },
   "ARBUSDT-15m": {
    "regime": "trend",
-   "vol": 1.14,
-   "trend_score": 0.325,
+   "vol": 0.83,
+   "trend_score": 0.339,
    "spike_score": 0.0
   },
   "OPUSDT-15m": {
    "regime": "trend",
-   "vol": 1.16,
-   "trend_score": 0.618,
+   "vol": 0.74,
+   "trend_score": 0.629,
    "spike_score": 0.033
   },
   "SUIUSDT-15m": {
    "regime": "calm",
-   "vol": 1.01,
-   "trend_score": 0.049,
+   "vol": 0.83,
+   "trend_score": 0.013,
    "spike_score": 0.0
   },
   "NEARUSDT-5m": {
    "regime": "trend",
-   "vol": 1.42,
-   "trend_score": 0.403,
+   "vol": 1.11,
+   "trend_score": 0.411,
    "spike_score": 0.033
   },
   "BNBUSDT-5m": {
-   "regime": "chop",
-   "vol": 1.73,
-   "trend_score": -0.118,
-   "spike_score": 0.067
+   "regime": "spike",
+   "vol": 1.84,
+   "trend_score": -0.189,
+   "spike_score": 0.1
   }
  },
  "fit": {
-  "wick_vol-APTUSDT-15m": 0.77,
+  "wick_vol-APTUSDT-15m": 1.156,
   "vol_burst_revert-ARBUSDT-15m": 0.42,
   "wick_vol-OPUSDT-15m": 0.42,
   "spike_revert-SUIUSDT-15m": 0.77,
   "streak_bb-NEARUSDT-5m": 0.42,
-  "spike_bb-BNBUSDT-5m": 0.825
+  "spike_bb-BNBUSDT-5m": 0.823
  },
  "learned": {
-  "meanrev:range": -0.013,
-  "meanrev:calm": -0.188,
+  "meanrev:range": -0.009,
+  "meanrev:calm": -0.127,
   "meanrev:spike": 0.004,
   "trend:trend": 0.069,
   "trend:range": 0.069,
-  "meanrev:trend": -0.126,
+  "meanrev:trend": -0.116,
   "meanrev:chop": -0.008
  }
 }

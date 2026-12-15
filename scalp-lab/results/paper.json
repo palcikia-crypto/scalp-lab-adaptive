@@ -11,8 +11,8 @@
    "opened": "2026-12-15 12:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.51,
-   "last_ts": "2026-12-15 15:45:00",
-   "last_px": 0.0987,
+   "last_ts": "2026-12-15 16:15:00",
+   "last_px": 0.0984,
    "fund": 0.0,
    "weight": 0.063,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-15 16:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.77,
-   "last_ts": "2026-12-15 16:00:00",
-   "last_px": 2.274,
+   "last_ts": "2026-12-15 16:25:00",
+   "last_px": 2.292,
    "fund": 0.0,
    "weight": 0.063,
    "shadow": false
@@ -5406,24 +5406,24 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-15 16:00:00",
-  "wick_vol-OPUSDT-15m": "2026-12-15 15:45:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-15 15:45:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-15 15:45:00",
-  "wick_vol-APTUSDT-15m": "2026-12-15 15:45:00",
-  "streak_bb-NEARUSDT-5m": "2026-12-15 16:00:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-15 16:25:00",
+  "wick_vol-OPUSDT-15m": "2026-12-15 16:15:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-15 16:15:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-15 16:15:00",
+  "wick_vol-APTUSDT-15m": "2026-12-15 16:15:00",
+  "streak_bb-NEARUSDT-5m": "2026-12-15 16:25:00"
  },
- "updated": "2026-12-15T16:07:31Z",
- "runs": 506,
+ "updated": "2026-12-15T16:33:30Z",
+ "runs": 507,
  "alloc": {
   "wick_vol-APTUSDT-15m": {
    "weight": 0.5,
    "mode": "live",
-   "reason": "минусовая серия (-3.3%, 1 убытков подряд) — размер снижен",
-   "recent_pnl": -3.33,
-   "recent_wr": 25.0,
+   "reason": "минусовая серия (-2.0%, 1 убытков подряд) — размер снижен",
+   "recent_pnl": -2.02,
+   "recent_wr": 33.3,
    "loss_streak": 1,
-   "n_recent": 4
+   "n_recent": 3
   },
   "vol_burst_revert-ARBUSDT-15m": {
    "weight": 0.5,
@@ -5435,19 +5435,19 @@
    "n_recent": 6
   },
   "wick_vol-OPUSDT-15m": {
-   "weight": 1.05,
+   "weight": 1.12,
    "mode": "live",
-   "reason": "стабильный плюс (wr 70%, +1.0%) — размер повышен",
-   "recent_pnl": 1.03,
-   "recent_wr": 70.0,
-   "loss_streak": 1,
+   "reason": "стабильный плюс (wr 80%, +2.4%) — размер повышен",
+   "recent_pnl": 2.44,
+   "recent_wr": 80.0,
+   "loss_streak": 0,
    "n_recent": 10
   },
   "spike_revert-SUIUSDT-15m": {
    "weight": 1.0,
    "mode": "live",
    "reason": "норма",
-   "recent_pnl": 5.78,
+   "recent_pnl": 2.94,
    "recent_wr": 40.0,
    "loss_streak": 0,
    "n_recent": 10
@@ -5472,18 +5472,18 @@
   }
  },
  "brain_fit": {
-  "wick_vol-APTUSDT-15m": 0.77,
+  "wick_vol-APTUSDT-15m": 1.156,
   "vol_burst_revert-ARBUSDT-15m": 0.42,
   "wick_vol-OPUSDT-15m": 0.42,
   "spike_revert-SUIUSDT-15m": 0.77,
   "streak_bb-NEARUSDT-5m": 0.42,
-  "spike_bb-BNBUSDT-5m": 0.825
+  "spike_bb-BNBUSDT-5m": 0.823
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 14.28,
+  "dd_pct": 13.84,
   "alerts": [
-   "ПРОСАДКА 14.3% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.8% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5502,8 +5502,8 @@
    "oos_sharpe": 3.34,
    "score": 3.04,
    "signal": 0.0,
-   "weight": 0.115,
-   "fit": 0.77,
+   "weight": 0.173,
+   "fit": 1.156,
    "mode": "live",
    "sig_last": "2026-12-15 10:15:00",
    "sig_pct": 9.3
@@ -5525,8 +5525,8 @@
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-15 15:45:00",
-   "sig_pct": 33.62
+   "sig_last": "2026-12-15 16:15:00",
+   "sig_pct": 33.8
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -5543,7 +5543,7 @@
    "oos_sharpe": 1.98,
    "score": 2.25,
    "signal": 0.0,
-   "weight": 0.132,
+   "weight": 0.141,
    "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-15 03:30:00",
@@ -5588,8 +5588,8 @@
    "weight": 0.063,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-15 16:00:00",
-   "sig_pct": 98.06
+   "sig_last": "2026-12-15 16:25:00",
+   "sig_pct": 98.21
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5607,8 +5607,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.124,
-   "fit": 0.825,
+   "weight": 0.123,
+   "fit": 0.823,
    "mode": "live",
    "sig_last": "2026-12-15 03:30:00",
    "sig_pct": 6.05
