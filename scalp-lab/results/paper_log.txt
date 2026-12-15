@@ -1,1 +1,1 @@
-paper: equity 1384.46, trades 250, open 2, shadow 50
+paper: equity 1386.53, trades 250, open 2, shadow 50
