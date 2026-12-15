@@ -1,1 +1,12 @@
-processed 0
+rotation: 10 re-verify tasks -> results/queue368.json
+done rot-20261215-vol_burst_revert-ARBUSDT-15m
+done rot-20261215-bb_maker-NEARUSDT-5m
+done rot-20261215-vol_burst_revert-ARBUSDT-5m
+done rot-20261215-spike_revert-SUIUSDT-15m
+done rot-20261215-wick_vol-OPUSDT-15m
+done rot-20261215-wick_vol-APTUSDT-15m
+done rot-20261215-wick_vol-FILUSDT-5m
+done rot-20261215-ema_snap-NEARUSDT-5m
+done rot-20261215-streak_bb-NEARUSDT-5m
+done rot-20261215-vol_drift-PEPEUSDT-15m
+processed 10

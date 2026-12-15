@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T03:47:46Z",
- "equity": 1377.28,
+ "updated": "2026-12-15T16:07:01Z",
+ "equity": 1377.32,
  "peak": 1606.77,
  "drawdown_pct": 14.28,
  "global_mult": 0.3,
@@ -27,8 +27,8 @@
    "bt_expect_pct": null
   },
   "spike_bb-BNBUSDT-5m": {
-   "n_paper": 13,
-   "avg_paper_pct": -1.22,
+   "n_paper": 14,
+   "avg_paper_pct": -0.819,
    "bt_expect_pct": null
   },
   "vol_burst_revert-ARBUSDT-15m": {

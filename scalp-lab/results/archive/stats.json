@@ -1,11 +1,11 @@
 {
- "total": 7874,
- "backtest_results": 4252,
- "admitted": 231,
+ "total": 7884,
+ "backtest_results": 4262,
+ "admitted": 234,
  "waves": {
   "frontier": 2480,
   "base": 2306,
-  "rotation": 60,
+  "rotation": 70,
   "deep": 144,
   "research": 123,
   "fee-aware": 300,
@@ -19,5 +19,5 @@
   "pump-dump-2": 180,
   "gold": 1516
  },
- "updated": "2026-12-15T03:48:10Z"
+ "updated": "2026-12-15T16:07:40Z"
 }
