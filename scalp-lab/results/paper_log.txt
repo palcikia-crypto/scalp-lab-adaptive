@@ -1,1 +1,2 @@
-paper: equity 1386.53, trades 250, open 2, shadow 50
+paper: STOP LOSS streak_bb-NEARUSDT-5m -2.62%
+paper: equity 1384.20, trades 250, open 1, shadow 50
