@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:41:52Z",
+ "updated": "2026-12-16T08:07:47Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,12 +104,12 @@
  },
  "brain": {
   "regimes": {
-   "range": 5,
-   "calm": 1
+   "range": 2,
+   "calm": 3
   },
   "learned": {
-   "meanrev:range": -0.046,
-   "meanrev:calm": -0.154,
+   "meanrev:range": -0.018,
+   "meanrev:calm": -0.121,
    "meanrev:spike": 0.006,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -128,57 +128,50 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 13.85,
+  "drawdown_pct": 13.72,
   "alerts": [
-   "ПРОСАДКА 13.9% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.7% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1384.2,
-  "pnl_pct": 38.42,
+  "equity": 1386.39,
+  "pnl_pct": 38.64,
   "winrate": 62.8,
   "n_trades": 250,
-  "open": 1,
+  "open": 0,
   "portfolio": [
    {
-    "key": "wick_vol-APTUSDT-15m",
-    "weight": 0.195,
-    "fit": 1.3,
-    "gold": false,
+    "key": "spike_revert-SUIUSDT-15m",
+    "weight": 0.263,
+    "fit": 0.875,
+    "gold": true,
     "signal": 0.0
    },
    {
-    "key": "vol_burst_revert-ARBUSDT-15m",
-    "weight": 0.115,
-    "fit": 0.77,
+    "key": "vol_burst_revert-ARBUSDT-5m",
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.259,
-    "fit": 0.77,
+    "weight": 0.294,
+    "fit": 0.875,
     "gold": true,
     "signal": 0.0
    },
    {
-    "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.231,
+    "key": "wick_vol-FILUSDT-5m",
+    "weight": 0.0,
     "fit": 0.77,
-    "gold": true,
-    "signal": 0.0
-   },
-   {
-    "key": "streak_bb-NEARUSDT-5m",
-    "weight": 0.087,
-    "fit": 0.578,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.087,
-    "fit": 0.578,
+    "weight": 0.115,
+    "fit": 0.77,
     "gold": false,
     "signal": 0.0
    }
