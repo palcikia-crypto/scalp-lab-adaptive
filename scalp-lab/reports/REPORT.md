@@ -12,22 +12,22 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | # | стратегия | пара | TF | Sharpe | PF | t | сделок | сд/день | в день | в месяц | $/мес на $1000 | стаб. | режим |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | wick_vol* | OPUSDT | 15m | 2.85 | 1.12 | 2.6 | 436 | 1.2 | +0.212% | +6.55% | $+66 | 100% | maker |
-| 2 | wick_vol* | AVAXUSDT | 15m | 2.60 | 1.09 | 2.4 | 790 | 2.2 | +0.177% | +5.45% | $+55 | 100% | maker |
-| 3 | bb_maker | NEARUSDT | 5m | 2.10 | 1.02 | 2.0 | 2581 | 7.1 | +0.277% | +8.65% | $+86 | 100% | maker |
-| 4 | bollinger_reversion | NEARUSDT | 5m | 1.67 | 1.02 | 1.6 | 2860 | 7.8 | +0.225% | +6.97% | $+70 | 38% | maker |
-| 5 | vol_burst_revert | ARBUSDT | 5m | 1.66 | 1.03 | 1.6 | 401 | 1.1 | +0.169% | +5.19% | $+52 | 100% | maker |
-| 6 | bb_regime | APTUSDT | 15m | 1.61 | 1.03 | 1.5 | 559 | 1.5 | +0.189% | +5.84% | $+58 | 100% | maker |
-| 7 | streak_bb | NEARUSDT | 5m | 1.49 | 1.01 | 1.4 | 1843 | 5.0 | +0.244% | +7.58% | $+76 | 100% | maker |
-| 8 | wick_vol | APTUSDT | 15m | 1.46 | 1.07 | 1.3 | 377 | 1.0 | +0.106% | +3.23% | $+32 | 100% | maker |
-| 9 | vol_drift | PEPEUSDT | 15m | 1.33 | 1.04 | 1.2 | 222 | 0.6 | +0.131% | +4.01% | $+40 | 100% | taker |
-| 10 | bb_regime | ARBUSDT | 5m | 1.32 | 1.02 | 1.3 | 1203 | 3.3 | +0.169% | +5.21% | $+52 | 100% | maker |
-| 11 | streak_bb | SUIUSDT | 5m | 1.19 | 1.01 | 1.1 | 2323 | 6.4 | +0.173% | +5.31% | $+53 | 100% | maker |
+| 2 | spike_revert* | SUIUSDT | 15m | 2.62 | 1.11 | 2.4 | 413 | 1.1 | +0.191% | +5.90% | $+59 | 100% | maker |
+| 3 | bb_maker | NEARUSDT | 1m | 2.41 | 1.01 | 1.6 | 2263 | 12.6 | +0.360% | +11.37% | $+114 | 100% | maker |
+| 4 | bb_maker* | NEARUSDT | 5m | 2.37 | 1.03 | 2.2 | 3787 | 10.4 | +0.297% | +9.32% | $+93 | 100% | maker |
+| 5 | vol_burst_revert | ARBUSDT | 15m | 2.17 | 1.04 | 2.0 | 316 | 0.9 | +0.265% | +8.25% | $+82 | 100% | maker |
+| 6 | wick_vol | FILUSDT | 5m | 1.86 | 1.03 | 1.8 | 1120 | 3.1 | +0.222% | +6.88% | $+69 | 100% | maker |
+| 7 | bb_regime | APTUSDT | 15m | 1.61 | 1.03 | 1.5 | 559 | 1.5 | +0.189% | +5.84% | $+58 | 100% | maker |
+| 8 | ema_snap | NEARUSDT | 5m | 1.48 | 1.03 | 1.4 | 1293 | 3.5 | +0.155% | +4.74% | $+47 | 100% | maker |
+| 9 | vol_burst_revert | ARBUSDT | 5m | 1.31 | 1.02 | 1.2 | 932 | 2.6 | +0.189% | +5.83% | $+58 | 100% | maker |
+| 10 | streak_vol | SUIUSDT | 15m | 1.29 | 1.04 | 1.2 | 279 | 0.8 | +0.130% | +3.96% | $+40 | 100% | maker |
+| 11 | vol_drift | PEPEUSDT | 15m | 1.21 | 1.03 | 1.1 | 286 | 0.8 | +0.153% | +4.68% | $+47 | 100% | taker |
 | 12 | bb_vol | PEPEUSDT | 15m | 1.19 | 1.04 | 1.1 | 471 | 1.3 | +0.129% | +3.95% | $+40 | 18% | maker |
 | 13 | bb_regime | LINKUSDT | 5m | 1.18 | 1.02 | 1.1 | 1314 | 3.6 | +0.125% | +3.81% | $+38 | 23% | maker |
 | 14 | vol_burst_revert | XRPUSDT | 5m | 1.17 | 1.02 | 1.1 | 1025 | 2.8 | +0.113% | +3.46% | $+35 | 26% | maker |
-| 15 | ema_snap | NEARUSDT | 5m | 1.17 | 1.03 | 1.1 | 569 | 1.6 | +0.109% | +3.32% | $+33 | 100% | maker |
-| 16 | streak_vol | SOLUSDT | 15m | 1.16 | 1.05 | 1.1 | 374 | 1.0 | +0.079% | +2.40% | $+24 | 27% | maker |
-| 17 | vwap_reversion | LTCUSDT | 15m | 1.15 | 1.03 | 1.1 | 621 | 1.7 | +0.086% | +2.60% | $+26 | 36% | maker |
+| 15 | streak_vol | SOLUSDT | 15m | 1.16 | 1.05 | 1.1 | 374 | 1.0 | +0.079% | +2.40% | $+24 | 27% | maker |
+| 16 | vwap_reversion | LTCUSDT | 15m | 1.15 | 1.03 | 1.1 | 621 | 1.7 | +0.086% | +2.60% | $+26 | 36% | maker |
+| 17 | bollinger_reversion | NEARUSDT | 5m | 1.14 | 1.02 | 1.0 | 2345 | 6.4 | +0.158% | +4.86% | $+49 | 33% | maker |
 | 18 | spike_revert | ARBUSDT | 15m | 1.12 | 1.05 | 1.0 | 231 | 0.6 | +0.111% | +3.38% | $+34 | 27% | maker |
 | 19 | spike_bb | APTUSDT | 15m | 1.12 | 1.05 | 1.0 | 219 | 0.6 | +0.101% | +3.08% | $+31 | 32% | maker |
 | 20 | spike_revert | NEARUSDT | 5m | 1.10 | 1.04 | 1.0 | 258 | 0.7 | +0.095% | +2.90% | $+29 | 30% | maker |
@@ -48,25 +48,27 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 
 | стратегия | TF | пар | медиана Sharpe | медиана PF | пар с Sharpe>0 | режим |
 |---|---|---|---|---|---|---|
-| bb_maker | 5m | 2 | 1.59 | 1.02 | 2 | maker |
+| bb_maker | 1m | 1 | 2.41 | 1.01 | 1 | maker |
+| bb_maker | 5m | 2 | 1.72 | 1.02 | 2 | maker |
 | bb_regime | 15m | 1 | 1.61 | 1.03 | 1 | maker |
-| bb_regime | 5m | 2 | 1.25 | 1.02 | 2 | maker |
+| bb_regime | 5m | 1 | 1.18 | 1.02 | 1 | maker |
 | bb_vol | 15m | 1 | 1.19 | 1.04 | 1 | maker |
-| bollinger_reversion | 5m | 1 | 1.67 | 1.02 | 1 | maker |
+| bollinger_reversion | 5m | 1 | 1.14 | 1.02 | 1 | maker |
 | crash_revert | 15m | 2 | 0.79 | 1.05 | 2 | maker |
 | crash_revert | 5m | 1 | 0.74 | 1.07 | 1 | maker |
-| ema_snap | 5m | 1 | 1.17 | 1.03 | 1 | maker |
+| ema_snap | 5m | 1 | 1.48 | 1.03 | 1 | maker |
 | spike_bb | 15m | 1 | 1.12 | 1.05 | 1 | maker |
 | spike_bb | 5m | 2 | 0.81 | 1.06 | 2 | maker |
-| spike_revert | 15m | 1 | 1.12 | 1.05 | 1 | maker |
+| spike_revert | 15m | 2 | 1.87 | 1.08 | 2 | maker |
 | spike_revert | 5m | 1 | 1.10 | 1.04 | 1 | maker |
-| streak_bb | 5m | 2 | 1.34 | 1.01 | 2 | maker |
-| streak_vol | 15m | 1 | 1.16 | 1.05 | 1 | maker |
-| vol_burst_revert | 5m | 2 | 1.42 | 1.02 | 2 | maker |
-| vol_drift | 15m | 1 | 1.33 | 1.04 | 1 | taker |
+| streak_vol | 15m | 2 | 1.22 | 1.04 | 2 | maker |
+| vol_burst_revert | 15m | 1 | 2.17 | 1.04 | 1 | maker |
+| vol_burst_revert | 5m | 2 | 1.24 | 1.02 | 2 | maker |
+| vol_drift | 15m | 1 | 1.21 | 1.03 | 1 | taker |
 | vwap_reversion | 15m | 1 | 1.15 | 1.03 | 1 | maker |
 | vwap_reversion | 5m | 1 | 1.08 | 1.02 | 1 | maker |
-| wick_vol | 15m | 3 | 2.60 | 1.09 | 3 | maker |
+| wick_vol | 15m | 1 | 2.85 | 1.12 | 1 | maker |
+| wick_vol | 5m | 1 | 1.86 | 1.03 | 1 | maker |
 
 ## Паттерны, выжившие поправку Бенджамини-Хохберга (FDR 5%%)
 
