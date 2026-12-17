@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:19:07Z",
+ "updated": "2026-12-17T02:45:17Z",
  "equity": 1381.13,
  "peak": 1606.77,
  "drawdown_pct": 14.04,
@@ -12,7 +12,7 @@
  ],
  "per_strategy": {
   "spike_revert-SUIUSDT-15m": {
-   "n_paper": 13,
+   "n_paper": 12,
    "avg_paper_pct": -0.244,
    "bt_expect_pct": null
   },
@@ -42,8 +42,8 @@
    "bt_expect_pct": null
   },
   "wick_vol-FILUSDT-5m": {
-   "n_paper": 37,
-   "avg_paper_pct": -0.215,
+   "n_paper": 38,
+   "avg_paper_pct": -0.773,
    "bt_expect_pct": null
   },
   "wick_vol-OPUSDT-15m": {
