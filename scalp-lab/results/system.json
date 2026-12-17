@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:57:28Z",
+ "updated": "2026-12-17T16:23:17Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,19 +104,18 @@
  },
  "brain": {
   "regimes": {
-   "calm": 1,
+   "calm": 2,
    "range": 1,
-   "trend": 3,
-   "chop": 1
+   "trend": 3
   },
   "learned": {
    "meanrev:range": -0.227,
-   "meanrev:calm": -0.265,
+   "meanrev:calm": -0.307,
    "meanrev:spike": 0.006,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": -0.013,
-   "meanrev:chop": -0.026
+   "meanrev:trend": 0.004,
+   "meanrev:chop": -0.028
   },
   "confidence_pct": {
    "meanrev:range": 100,
@@ -130,17 +129,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 14.07,
+  "drawdown_pct": 13.78,
   "alerts": [
-   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 13.8% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1380.71,
-  "pnl_pct": 38.07,
-  "winrate": 62.2,
+  "equity": 1385.3,
+  "pnl_pct": 38.53,
+  "winrate": 62.6,
   "n_trades": 246,
-  "open": 4,
+  "open": 2,
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -159,28 +158,28 @@
    {
     "key": "bb_maker-NEARUSDT-5m",
     "weight": 0.08,
-    "fit": 0.536,
+    "fit": 0.535,
     "gold": false,
-    "signal": 1.0
+    "signal": 0.0
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.174,
-    "fit": 0.536,
+    "weight": 0.173,
+    "fit": 0.535,
     "gold": false,
-    "signal": 1.0
+    "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
     "weight": 0.162,
-    "fit": 0.536,
+    "fit": 0.535,
     "gold": false,
     "signal": -1.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.113,
-    "fit": 0.751,
+    "weight": 0.107,
+    "fit": 0.712,
     "gold": false,
     "signal": -1.0
    }
