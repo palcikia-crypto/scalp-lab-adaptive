@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:00:44Z",
+ "updated": "2026-12-17T01:26:52Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -108,8 +108,8 @@
    "calm": 2
   },
   "learned": {
-   "meanrev:range": -0.067,
-   "meanrev:calm": 0.013,
+   "meanrev:range": -0.066,
+   "meanrev:calm": 0.005,
    "meanrev:spike": 0.006,
    "trend:trend": 0.069,
    "trend:range": 0.069,
@@ -128,17 +128,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 14.02,
+  "drawdown_pct": 14.04,
   "alerts": [
    "ПРОСАДКА 14.0% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1381.44,
-  "pnl_pct": 38.14,
+  "equity": 1381.13,
+  "pnl_pct": 38.11,
   "winrate": 62.2,
   "n_trades": 249,
-  "open": 2,
+  "open": 1,
   "portfolio": [
    {
     "key": "vol_burst_revert-ARBUSDT-15m",
@@ -152,19 +152,19 @@
     "weight": 0.131,
     "fit": 0.875,
     "gold": false,
-    "signal": -1.0
+    "signal": 0.0
    },
    {
     "key": "spike_revert-SUIUSDT-15m",
-    "weight": 0.359,
-    "fit": 1.196,
+    "weight": 0.263,
+    "fit": 0.875,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.131,
-    "fit": 0.875,
+    "weight": 0.182,
+    "fit": 1.214,
     "gold": false,
     "signal": 0.0
    },
@@ -184,8 +184,8 @@
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.131,
-    "fit": 0.875,
+    "weight": 0.182,
+    "fit": 1.214,
     "gold": false,
     "signal": 0.0
    }
