@@ -11,8 +11,8 @@
    "opened": "2026-12-17 14:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.1,
-   "last_ts": "2026-12-17 15:00:00",
-   "last_px": 2.331,
+   "last_ts": "2026-12-17 15:25:00",
+   "last_px": 2.316,
    "fund": 0.0,
    "weight": 0.1338,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-17 13:45:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.67,
-   "last_ts": "2026-12-17 15:00:00",
-   "last_px": 2.331,
+   "last_ts": "2026-12-17 15:25:00",
+   "last_px": 2.316,
    "fund": 0.0,
    "weight": 0.28900800000000004,
    "shadow": false
@@ -41,8 +41,8 @@
    "opened": "2026-12-17 14:50:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.66,
-   "last_ts": "2026-12-17 15:00:00",
-   "last_px": 0.1072,
+   "last_ts": "2026-12-17 15:25:00",
+   "last_px": 0.1056,
    "fund": 0.0,
    "weight": 0.165741,
    "shadow": false
@@ -56,8 +56,8 @@
    "opened": "2026-12-17 14:50:00",
    "fee_mode": "maker",
    "oos_sharpe": 0.84,
-   "last_ts": "2026-12-17 15:00:00",
-   "last_px": 442.1,
+   "last_ts": "2026-12-17 15:25:00",
+   "last_px": 439.1,
    "fund": 0.0,
    "weight": 0.12,
    "shadow": false
@@ -5451,15 +5451,15 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-17 15:00:00",
-  "wick_vol-OPUSDT-15m": "2026-12-17 14:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-17 15:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-17 15:00:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-17 14:45:00",
-  "bollinger_reversion-NEARUSDT-5m": "2026-12-17 15:00:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-17 15:25:00",
+  "wick_vol-OPUSDT-15m": "2026-12-17 15:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-17 15:25:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-17 15:25:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-17 15:15:00",
+  "bollinger_reversion-NEARUSDT-5m": "2026-12-17 15:25:00"
  },
- "updated": "2026-12-17T15:06:14Z",
- "runs": 565,
+ "updated": "2026-12-17T15:32:03Z",
+ "runs": 566,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5513,12 +5513,12 @@
   }
  },
  "brain_fit": {
-  "wick_vol-OPUSDT-15m": 0.875,
+  "wick_vol-OPUSDT-15m": 0.77,
   "wick_vol-AVAXUSDT-15m": 0.875,
-  "bb_maker-NEARUSDT-5m": 0.547,
-  "bollinger_reversion-NEARUSDT-5m": 0.547,
-  "vol_burst_revert-ARBUSDT-5m": 0.547,
-  "spike_bb-BNBUSDT-5m": 0.8
+  "bb_maker-NEARUSDT-5m": 0.536,
+  "bollinger_reversion-NEARUSDT-5m": 0.536,
+  "vol_burst_revert-ARBUSDT-5m": 0.536,
+  "spike_bb-BNBUSDT-5m": 0.751
  },
  "reality": {
   "mult": 0.3,
@@ -5543,8 +5543,8 @@
    "oos_sharpe": 2.85,
    "score": 3.57,
    "signal": 0.0,
-   "weight": 0.294,
-   "fit": 0.875,
+   "weight": 0.259,
+   "fit": 0.77,
    "mode": "live",
    "sig_last": "2026-12-16 14:45:00",
    "sig_pct": 14.16
@@ -5584,11 +5584,11 @@
    "oos_sharpe": 2.1,
    "score": 2.1,
    "signal": 1.0,
-   "weight": 0.082,
-   "fit": 0.547,
+   "weight": 0.08,
+   "fit": 0.536,
    "mode": "live",
-   "sig_last": "2026-12-17 15:00:00",
-   "sig_pct": 63.62
+   "sig_last": "2026-12-17 15:25:00",
+   "sig_pct": 63.67
   },
   {
    "key": "bollinger_reversion-NEARUSDT-5m",
@@ -5604,11 +5604,11 @@
    "oos_sharpe": 1.67,
    "score": 1.67,
    "signal": 1.0,
-   "weight": 0.177,
-   "fit": 0.547,
+   "weight": 0.174,
+   "fit": 0.536,
    "mode": "live",
-   "sig_last": "2026-12-17 15:00:00",
-   "sig_pct": 59.31
+   "sig_last": "2026-12-17 15:25:00",
+   "sig_pct": 59.55
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5624,11 +5624,11 @@
    "oos_sharpe": 1.66,
    "score": 1.66,
    "signal": -1.0,
-   "weight": 0.166,
-   "fit": 0.547,
+   "weight": 0.162,
+   "fit": 0.536,
    "mode": "live",
-   "sig_last": "2026-12-17 15:00:00",
-   "sig_pct": 16.58
+   "sig_last": "2026-12-17 15:25:00",
+   "sig_pct": 16.82
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5646,11 +5646,11 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": -1.0,
-   "weight": 0.12,
-   "fit": 0.8,
+   "weight": 0.113,
+   "fit": 0.751,
    "mode": "live",
-   "sig_last": "2026-12-17 15:00:00",
-   "sig_pct": 6.2
+   "sig_last": "2026-12-17 15:25:00",
+   "sig_pct": 6.45
   }
  ],
  "stats": {
