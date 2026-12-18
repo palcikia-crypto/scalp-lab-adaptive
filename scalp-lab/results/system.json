@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:51:28Z",
+ "updated": "2026-12-18T17:17:06Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -104,18 +104,18 @@
  },
  "brain": {
   "regimes": {
-   "calm": 2,
+   "range": 3,
    "chop": 1,
-   "spike": 2
+   "spike": 1
   },
   "learned": {
-   "meanrev:range": -0.212,
-   "meanrev:calm": -0.131,
-   "meanrev:spike": 0.003,
+   "meanrev:range": -0.067,
+   "meanrev:calm": -0.115,
+   "meanrev:spike": -0.006,
    "trend:trend": 0.069,
    "trend:range": 0.069,
    "meanrev:trend": 0.021,
-   "meanrev:chop": 0.048
+   "meanrev:chop": 0.065
   },
   "confidence_pct": {
    "meanrev:range": 100,
@@ -129,17 +129,17 @@
  },
  "reality": {
   "mult": 0.3,
-  "drawdown_pct": 14.12,
+  "drawdown_pct": 14.67,
   "alerts": [
-   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.7% от пика: глобальный размер x0.3"
   ]
  },
  "paper": {
-  "equity": 1379.9,
-  "pnl_pct": 37.99,
-  "winrate": 63.2,
+  "equity": 1371.03,
+  "pnl_pct": 37.1,
+  "winrate": 62.8,
   "n_trades": 247,
-  "open": 2,
+  "open": 1,
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
@@ -165,7 +165,7 @@
    {
     "key": "wick_vol-FILUSDT-5m",
     "weight": 0.0,
-    "fit": 0.72,
+    "fit": 0.77,
     "gold": false,
     "signal": 0.0
    },
