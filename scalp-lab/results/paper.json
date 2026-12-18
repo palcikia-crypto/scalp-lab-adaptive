@@ -11,8 +11,8 @@
    "opened": "2026-12-18 06:55:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.1,
-   "last_ts": "2026-12-18 07:15:00",
-   "last_px": 2.272,
+   "last_ts": "2026-12-18 07:40:00",
+   "last_px": 2.273,
    "fund": 0.0,
    "weight": 0.1371,
    "shadow": false
@@ -5421,14 +5421,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 07:15:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 07:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 07:15:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-18 07:00:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 07:15:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 07:40:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 07:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 07:40:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 07:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 07:40:00"
  },
- "updated": "2026-12-18T07:24:11Z",
- "runs": 590,
+ "updated": "2026-12-18T07:49:44Z",
+ "runs": 591,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5477,15 +5477,15 @@
   }
  },
  "brain_fit": {
-  "wick_vol-OPUSDT-15m": 0.458,
-  "wick_vol-AVAXUSDT-15m": 0.458,
-  "bb_maker-NEARUSDT-5m": 0.914,
-  "vol_burst_revert-ARBUSDT-5m": 0.906,
-  "spike_bb-BNBUSDT-5m": 0.458
+  "wick_vol-OPUSDT-15m": 0.42,
+  "wick_vol-AVAXUSDT-15m": 0.42,
+  "bb_maker-NEARUSDT-5m": 1.042,
+  "vol_burst_revert-ARBUSDT-5m": 1.131,
+  "spike_bb-BNBUSDT-5m": 1.042
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 14.21,
+  "dd_pct": 14.2,
   "alerts": [
    "ПРОСАДКА 14.2% от пика: глобальный размер x0.3"
   ]
@@ -5506,8 +5506,8 @@
    "oos_sharpe": 2.85,
    "score": 3.57,
    "signal": 0.0,
-   "weight": 0.154,
-   "fit": 0.458,
+   "weight": 0.141,
+   "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-16 14:45:00",
    "sig_pct": 14.16
@@ -5527,8 +5527,8 @@
    "oos_sharpe": 2.6,
    "score": 3.25,
    "signal": 0.0,
-   "weight": 0.069,
-   "fit": 0.458,
+   "weight": 0.063,
+   "fit": 0.42,
    "mode": "live",
    "sig_last": "2026-12-17 20:15:00",
    "sig_pct": 27.02
@@ -5547,11 +5547,11 @@
    "oos_sharpe": 2.1,
    "score": 2.1,
    "signal": -1.0,
-   "weight": 0.137,
-   "fit": 0.914,
+   "weight": 0.156,
+   "fit": 1.042,
    "mode": "live",
-   "sig_last": "2026-12-18 07:15:00",
-   "sig_pct": 62.03
+   "sig_last": "2026-12-18 07:40:00",
+   "sig_pct": 61.34
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -5567,8 +5567,8 @@
    "oos_sharpe": 1.66,
    "score": 1.66,
    "signal": 0.0,
-   "weight": 0.272,
-   "fit": 0.906,
+   "weight": 0.339,
+   "fit": 1.131,
    "mode": "live",
    "sig_last": "2026-12-18 00:50:00",
    "sig_pct": 22.43
@@ -5589,8 +5589,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.069,
-   "fit": 0.458,
+   "weight": 0.156,
+   "fit": 1.042,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
