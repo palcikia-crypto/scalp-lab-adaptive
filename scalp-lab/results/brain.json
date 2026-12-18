@@ -1,57 +1,75 @@
 {
- "updated": "2026-12-18T19:51:01Z",
+ "updated": "2026-12-18T22:44:55Z",
  "regimes": {
   "range": [
    "wick_vol-OPUSDT-15m",
    "spike_revert-SUIUSDT-15m",
+   "bb_maker-NEARUSDT-1m",
    "bb_maker-NEARUSDT-5m",
-   "wick_vol-FILUSDT-5m",
+   "vol_burst_revert-ARBUSDT-15m",
    "spike_bb-BNBUSDT-5m"
+  ],
+  "spike": [
+   "wick_vol-FILUSDT-5m"
   ]
  },
  "regime_detail": {
   "OPUSDT-15m": {
    "regime": "range",
-   "vol": 0.92,
-   "trend_score": -0.35,
-   "spike_score": 0.033
+   "vol": 0.88,
+   "trend_score": -0.484,
+   "spike_score": 0.0
   },
   "SUIUSDT-15m": {
    "regime": "range",
-   "vol": 1.34,
-   "trend_score": -0.294,
+   "vol": 1.11,
+   "trend_score": -0.212,
    "spike_score": 0.067
+  },
+  "NEARUSDT-1m": {
+   "regime": "range",
+   "vol": 1.2,
+   "trend_score": -0.464,
+   "spike_score": 0.033
   },
   "NEARUSDT-5m": {
    "regime": "range",
-   "vol": 0.64,
-   "trend_score": -0.912,
+   "vol": 1.49,
+   "trend_score": -0.245,
+   "spike_score": 0.033
+  },
+  "ARBUSDT-15m": {
+   "regime": "range",
+   "vol": 0.9,
+   "trend_score": -0.512,
    "spike_score": 0.0
   },
   "FILUSDT-5m": {
-   "regime": "range",
-   "vol": 0.79,
-   "trend_score": -1.0,
-   "spike_score": 0.0
+   "regime": "spike",
+   "vol": 2.82,
+   "trend_score": -0.579,
+   "spike_score": 0.1
   },
   "BNBUSDT-5m": {
    "regime": "range",
-   "vol": 0.8,
-   "trend_score": -0.59,
-   "spike_score": 0.0
+   "vol": 1.59,
+   "trend_score": -0.727,
+   "spike_score": 0.033
   }
  },
  "fit": {
   "wick_vol-OPUSDT-15m": 0.875,
   "spike_revert-SUIUSDT-15m": 0.875,
+  "bb_maker-NEARUSDT-1m": 0.875,
   "bb_maker-NEARUSDT-5m": 0.875,
-  "wick_vol-FILUSDT-5m": 0.875,
+  "vol_burst_revert-ARBUSDT-15m": 0.875,
+  "wick_vol-FILUSDT-5m": 0.608,
   "spike_bb-BNBUSDT-5m": 0.875
  },
  "learned": {
-  "meanrev:range": -0.044,
+  "meanrev:range": -0.06,
   "meanrev:calm": -0.115,
-  "meanrev:spike": -0.043,
+  "meanrev:spike": -0.021,
   "trend:trend": 0.069,
   "trend:range": 0.069,
   "meanrev:trend": 0.021,
