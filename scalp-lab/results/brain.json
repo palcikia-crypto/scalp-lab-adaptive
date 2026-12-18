@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:08:30Z",
+ "updated": "2026-12-18T18:34:08Z",
  "regimes": {
   "range": [
    "wick_vol-OPUSDT-15m",
@@ -14,33 +14,33 @@
  "regime_detail": {
   "OPUSDT-15m": {
    "regime": "range",
-   "vol": 1.29,
-   "trend_score": -0.248,
+   "vol": 0.98,
+   "trend_score": -0.26,
    "spike_score": 0.033
   },
   "SUIUSDT-15m": {
    "regime": "range",
-   "vol": 1.89,
-   "trend_score": -0.279,
+   "vol": 1.56,
+   "trend_score": -0.356,
    "spike_score": 0.067
   },
   "NEARUSDT-5m": {
    "regime": "range",
-   "vol": 1.32,
+   "vol": 0.85,
    "trend_score": -1.0,
    "spike_score": 0.033
   },
   "FILUSDT-5m": {
    "regime": "range",
-   "vol": 1.23,
-   "trend_score": -0.711,
+   "vol": 0.8,
+   "trend_score": -0.767,
    "spike_score": 0.0
   },
   "BNBUSDT-5m": {
    "regime": "spike",
-   "vol": 1.37,
-   "trend_score": -0.688,
-   "spike_score": 0.133
+   "vol": 1.0,
+   "trend_score": -0.786,
+   "spike_score": 0.1
   }
  },
  "fit": {
@@ -48,12 +48,12 @@
   "spike_revert-SUIUSDT-15m": 0.875,
   "bb_maker-NEARUSDT-5m": 0.875,
   "wick_vol-FILUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.577
+  "spike_bb-BNBUSDT-5m": 0.56
  },
  "learned": {
   "meanrev:range": -0.043,
   "meanrev:calm": -0.115,
-  "meanrev:spike": -0.038,
+  "meanrev:spike": -0.041,
   "trend:trend": 0.069,
   "trend:range": 0.069,
   "meanrev:trend": 0.021,
