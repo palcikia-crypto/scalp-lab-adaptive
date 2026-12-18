@@ -5405,14 +5405,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 14:10:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 14:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 14:10:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-18 14:00:00",
-  "wick_vol-FILUSDT-5m": "2026-12-18 14:10:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 14:35:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 14:15:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 14:35:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-18 14:15:00",
+  "wick_vol-FILUSDT-5m": "2026-12-18 14:35:00"
  },
- "updated": "2026-12-18T14:17:53Z",
- "runs": 604,
+ "updated": "2026-12-18T14:43:31Z",
+ "runs": 605,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5433,11 +5433,11 @@
    "n_recent": 10
   },
   "bb_maker-NEARUSDT-5m": {
-   "weight": 0.5,
+   "weight": 1.01,
    "mode": "live",
-   "reason": "минусовая серия (-0.2%, 0 убытков подряд) — размер снижен",
-   "recent_pnl": -0.17,
-   "recent_wr": 60.0,
+   "reason": "стабильный плюс (wr 70%, +0.1%) — размер повышен",
+   "recent_pnl": 0.1,
+   "recent_wr": 70.0,
    "loss_streak": 0,
    "n_recent": 10
   },
@@ -5462,16 +5462,16 @@
  },
  "brain_fit": {
   "wick_vol-OPUSDT-15m": 0.875,
-  "spike_revert-SUIUSDT-15m": 0.646,
-  "bb_maker-NEARUSDT-5m": 0.646,
-  "wick_vol-FILUSDT-5m": 0.646,
-  "spike_bb-BNBUSDT-5m": 1.057
+  "spike_revert-SUIUSDT-15m": 0.659,
+  "bb_maker-NEARUSDT-5m": 1.154,
+  "wick_vol-FILUSDT-5m": 1.154,
+  "spike_bb-BNBUSDT-5m": 0.659
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 14.05,
+  "dd_pct": 14.12,
   "alerts": [
-   "ПРОСАДКА 14.0% от пика: глобальный размер x0.3"
+   "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
   ]
  },
  "tops": [
@@ -5511,8 +5511,8 @@
    "oos_sharpe": 2.62,
    "score": 3.27,
    "signal": 0.0,
-   "weight": 0.194,
-   "fit": 0.646,
+   "weight": 0.198,
+   "fit": 0.659,
    "mode": "live",
    "sig_last": "2026-12-17 20:15:00",
    "sig_pct": 5.99
@@ -5531,8 +5531,8 @@
    "oos_sharpe": 2.37,
    "score": 2.37,
    "signal": 0.0,
-   "weight": 0.097,
-   "fit": 0.646,
+   "weight": 0.35,
+   "fit": 1.154,
    "mode": "live",
    "sig_last": "2026-12-18 13:05:00",
    "sig_pct": 66.05
@@ -5553,7 +5553,7 @@
    "score": 1.86,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 0.646,
+   "fit": 1.154,
    "mode": "shadow",
    "sig_last": "2026-12-18 13:20:00",
    "sig_pct": 55.63
@@ -5574,8 +5574,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.159,
-   "fit": 1.057,
+   "weight": 0.099,
+   "fit": 0.659,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
