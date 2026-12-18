@@ -11,8 +11,8 @@
    "opened": "2026-12-18 14:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 0.84,
-   "last_ts": "2026-12-18 18:50:00",
-   "last_px": 443.3,
+   "last_ts": "2026-12-18 19:20:00",
+   "last_px": 444.0,
    "fund": 0.0,
    "weight": 0.0987,
    "shadow": false
@@ -26,8 +26,8 @@
    "opened": "2026-12-18 18:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.37,
-   "last_ts": "2026-12-18 18:50:00",
-   "last_px": 2.332,
+   "last_ts": "2026-12-18 19:20:00",
+   "last_px": 2.337,
    "fund": 0.0,
    "weight": 0.13125,
    "shadow": false
@@ -5436,14 +5436,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 18:50:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 18:30:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 18:50:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-18 18:30:00",
-  "wick_vol-FILUSDT-5m": "2026-12-18 18:50:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 19:20:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 19:00:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 19:20:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-18 19:00:00",
+  "wick_vol-FILUSDT-5m": "2026-12-18 19:20:00"
  },
- "updated": "2026-12-18T18:59:54Z",
- "runs": 615,
+ "updated": "2026-12-18T19:25:32Z",
+ "runs": 616,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5496,7 +5496,7 @@
   "spike_revert-SUIUSDT-15m": 0.875,
   "bb_maker-NEARUSDT-5m": 0.875,
   "wick_vol-FILUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.56
+  "spike_bb-BNBUSDT-5m": 0.875
  },
  "reality": {
   "mult": 0.3,
@@ -5565,8 +5565,8 @@
    "weight": 0.131,
    "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-18 18:50:00",
-   "sig_pct": 68.59
+   "sig_last": "2026-12-18 19:20:00",
+   "sig_pct": 67.2
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5605,11 +5605,11 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": -1.0,
-   "weight": 0.084,
-   "fit": 0.56,
+   "weight": 0.131,
+   "fit": 0.875,
    "mode": "live",
-   "sig_last": "2026-12-18 18:50:00",
-   "sig_pct": 11.61
+   "sig_last": "2026-12-18 19:20:00",
+   "sig_pct": 11.91
   }
  ],
  "stats": {
