@@ -1,22 +1,7 @@
 {
  "capital_start": 1000,
- "equity": 1379.9031804457688,
+ "equity": 1371.0281314701565,
  "positions": {
-  "bb_maker-NEARUSDT-5m": {
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "5m",
-   "signal": -1.0,
-   "entry": 2.275,
-   "opened": "2026-12-18 14:40:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 2.37,
-   "last_ts": "2026-12-18 16:20:00",
-   "last_px": 2.317,
-   "fund": 0.0,
-   "weight": 0.243309,
-   "shadow": false
-  },
   "spike_bb-BNBUSDT-5m": {
    "strategy": "spike_bb",
    "symbol": "BNBUSDT",
@@ -26,32 +11,14 @@
    "opened": "2026-12-18 14:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 0.84,
-   "last_ts": "2026-12-18 16:20:00",
-   "last_px": 440.6,
+   "last_ts": "2026-12-18 16:45:00",
+   "last_px": 443.6,
    "fund": 0.0,
    "weight": 0.0987,
    "shadow": false
   }
  },
  "closed": [
-  {
-   "key": "spike_bb-BNBUSDT-5m",
-   "strategy": "spike_bb",
-   "symbol": "BNBUSDT",
-   "tf": "5m",
-   "side": "short",
-   "entry": 577.77,
-   "exit": 562.63,
-   "pnl_pct": 0.6747,
-   "pnl_raw_pct": 2.5704,
-   "weight": 0.2625,
-   "shadow": false,
-   "fund_pct": 0.0,
-   "opened": "2026-11-23 13:55:00",
-   "closed_ts": "2026-11-23 19:00:00",
-   "fee_mode": "maker",
-   "reason": "flat signal"
-  },
   {
    "key": "spike_revert-SUIUSDT-15m",
    "strategy": "spike_revert",
@@ -5433,17 +5400,35 @@
    "closed_ts": "2026-12-18 13:10:00",
    "fee_mode": "maker",
    "reason": "flat signal"
+  },
+  {
+   "key": "bb_maker-NEARUSDT-5m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 2.275,
+   "exit": 2.334,
+   "pnl_pct": -0.6432,
+   "pnl_raw_pct": -2.6434,
+   "weight": 0.243309,
+   "shadow": false,
+   "fund_pct": 0.0,
+   "opened": "2026-12-18 14:40:00",
+   "closed_ts": "2026-12-18 16:40:00",
+   "fee_mode": "maker",
+   "reason": "stop loss"
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 16:20:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 16:00:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 16:20:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-18 16:00:00",
-  "wick_vol-FILUSDT-5m": "2026-12-18 16:20:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 16:45:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 16:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 16:45:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-18 16:30:00",
+  "wick_vol-FILUSDT-5m": "2026-12-18 16:45:00"
  },
- "updated": "2026-12-18T16:26:08Z",
- "runs": 609,
+ "updated": "2026-12-18T16:51:46Z",
+ "runs": 610,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5495,7 +5480,7 @@
   "wick_vol-OPUSDT-15m": 0.77,
   "spike_revert-SUIUSDT-15m": 1.08,
   "bb_maker-NEARUSDT-5m": 0.817,
-  "wick_vol-FILUSDT-5m": 0.72,
+  "wick_vol-FILUSDT-5m": 0.77,
   "spike_bb-BNBUSDT-5m": 0.817
  },
  "reality": {
@@ -5565,8 +5550,8 @@
    "weight": 0.248,
    "fit": 0.817,
    "mode": "live",
-   "sig_last": "2026-12-18 16:20:00",
-   "sig_pct": 67.1
+   "sig_last": "2026-12-18 16:45:00",
+   "sig_pct": 67.34
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5584,7 +5569,7 @@
    "score": 1.86,
    "signal": 0.0,
    "weight": 0.0,
-   "fit": 0.72,
+   "fit": 0.77,
    "mode": "shadow",
    "sig_last": "2026-12-18 13:20:00",
    "sig_pct": 55.63
@@ -5608,17 +5593,17 @@
    "weight": 0.123,
    "fit": 0.817,
    "mode": "live",
-   "sig_last": "2026-12-18 16:20:00",
-   "sig_pct": 10.12
+   "sig_last": "2026-12-18 16:45:00",
+   "sig_pct": 10.37
   }
  ],
  "stats": {
   "n_trades": 247,
-  "wins": 156,
-  "winrate": 63.2,
-  "equity": 1379.9,
-  "pnl_pct": 37.99,
-  "open": 2,
+  "wins": 155,
+  "winrate": 62.8,
+  "equity": 1371.03,
+  "pnl_pct": 37.1,
+  "open": 1,
   "shadow_trades": 53,
   "shadow_open": 0
  },
@@ -5756,7 +5741,7 @@
  "cooldown": {
   "bollinger_reversion-NEARUSDT-5m": "2026-12-07 16:25:00",
   "vol_burst_revert-ARBUSDT-5m": "2026-12-12 09:20:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 01:30:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 18:40:00",
   "wick_vol-FILUSDT-5m": "2026-12-11 09:25:00",
   "vol_burst_revert-ARBUSDT-15m": "2026-12-06 12:45:00",
   "spike_bb-BNBUSDT-5m": "2026-12-05 14:45:00",
