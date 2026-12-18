@@ -11,8 +11,8 @@
    "opened": "2026-12-17 22:15:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.17,
-   "last_ts": "2026-12-18 01:15:00",
-   "last_px": 0.1063,
+   "last_ts": "2026-12-18 01:45:00",
+   "last_px": 0.1064,
    "fund": 0.0,
    "weight": 0.039375,
    "shadow": false
@@ -5418,16 +5418,16 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 01:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 01:15:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 01:30:00",
-  "spike_revert-SUIUSDT-15m": "2026-12-18 01:15:00",
-  "bb_maker-NEARUSDT-1m": "2026-12-18 01:37:00",
-  "vol_burst_revert-ARBUSDT-15m": "2026-12-18 01:15:00",
-  "wick_vol-FILUSDT-5m": "2026-12-18 01:30:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 02:00:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 01:45:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 01:55:00",
+  "spike_revert-SUIUSDT-15m": "2026-12-18 01:45:00",
+  "bb_maker-NEARUSDT-1m": "2026-12-18 02:03:00",
+  "vol_burst_revert-ARBUSDT-15m": "2026-12-18 01:45:00",
+  "wick_vol-FILUSDT-5m": "2026-12-18 02:00:00"
  },
- "updated": "2026-12-18T01:38:59Z",
- "runs": 583,
+ "updated": "2026-12-18T02:05:06Z",
+ "runs": 584,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5500,7 +5500,7 @@
   "bb_maker-NEARUSDT-5m": 0.565,
   "vol_burst_revert-ARBUSDT-15m": 0.77,
   "wick_vol-FILUSDT-5m": 0.565,
-  "spike_bb-BNBUSDT-5m": 0.689
+  "spike_bb-BNBUSDT-5m": 0.654
  },
  "reality": {
   "mult": 0.3,
@@ -5570,7 +5570,7 @@
    "fit": 0.77,
    "mode": "live",
    "sig_last": "2026-12-18 01:00:00",
-   "sig_pct": 67.49
+   "sig_pct": 66.38
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5609,8 +5609,8 @@
    "weight": 0.115,
    "fit": 0.77,
    "mode": "live",
-   "sig_last": "2026-12-18 01:15:00",
-   "sig_pct": 58.73
+   "sig_last": "2026-12-18 01:45:00",
+   "sig_pct": 58.91
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -5631,7 +5631,7 @@
    "fit": 0.565,
    "mode": "shadow",
    "sig_last": "2026-12-18 00:00:00",
-   "sig_pct": 54.69
+   "sig_pct": 50.67
   },
   {
    "key": "spike_bb-BNBUSDT-5m",
@@ -5649,8 +5649,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.103,
-   "fit": 0.689,
+   "weight": 0.098,
+   "fit": 0.654,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
