@@ -11,8 +11,8 @@
    "opened": "2026-12-18 10:45:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.6,
-   "last_ts": "2026-12-18 10:45:00",
-   "last_px": 5.907,
+   "last_ts": "2026-12-18 11:15:00",
+   "last_px": 5.875,
    "fund": 0.0,
    "weight": 0.063,
    "shadow": false
@@ -5421,14 +5421,14 @@
   }
  ],
  "seen": {
-  "spike_bb-BNBUSDT-5m": "2026-12-18 11:05:00",
-  "wick_vol-OPUSDT-15m": "2026-12-18 10:45:00",
-  "bb_maker-NEARUSDT-5m": "2026-12-18 11:05:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-18 10:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 11:05:00"
+  "spike_bb-BNBUSDT-5m": "2026-12-18 11:30:00",
+  "wick_vol-OPUSDT-15m": "2026-12-18 11:15:00",
+  "bb_maker-NEARUSDT-5m": "2026-12-18 11:30:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-18 11:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-18 11:30:00"
  },
- "updated": "2026-12-18T11:14:04Z",
- "runs": 599,
+ "updated": "2026-12-18T11:39:36Z",
+ "runs": 600,
  "alloc": {
   "wick_vol-OPUSDT-15m": {
    "weight": 1.12,
@@ -5440,13 +5440,13 @@
    "n_recent": 10
   },
   "wick_vol-AVAXUSDT-15m": {
-   "weight": 0.5,
+   "weight": 1.0,
    "mode": "live",
-   "reason": "минусовая серия (-0.0%, 1 убытков подряд) — размер снижен",
-   "recent_pnl": -0.01,
-   "recent_wr": 0.0,
-   "loss_streak": 1,
-   "n_recent": 1
+   "reason": "норма",
+   "recent_pnl": 0.04,
+   "recent_wr": 50.0,
+   "loss_streak": 0,
+   "n_recent": 2
   },
   "bb_maker-NEARUSDT-5m": {
    "weight": 0.5,
@@ -5479,13 +5479,13 @@
  "brain_fit": {
   "wick_vol-OPUSDT-15m": 0.875,
   "wick_vol-AVAXUSDT-15m": 0.42,
-  "bb_maker-NEARUSDT-5m": 0.89,
-  "vol_burst_revert-ARBUSDT-5m": 0.875,
-  "spike_bb-BNBUSDT-5m": 0.42
+  "bb_maker-NEARUSDT-5m": 1.117,
+  "vol_burst_revert-ARBUSDT-5m": 1.117,
+  "spike_bb-BNBUSDT-5m": 1.117
  },
  "reality": {
   "mult": 0.3,
-  "dd_pct": 14.11,
+  "dd_pct": 14.07,
   "alerts": [
    "ПРОСАДКА 14.1% от пика: глобальный размер x0.3"
   ]
@@ -5527,11 +5527,11 @@
    "oos_sharpe": 2.6,
    "score": 3.25,
    "signal": -1.0,
-   "weight": 0.063,
+   "weight": 0.126,
    "fit": 0.42,
    "mode": "live",
-   "sig_last": "2026-12-18 10:45:00",
-   "sig_pct": 26.15
+   "sig_last": "2026-12-18 11:15:00",
+   "sig_pct": 26.32
   },
   {
    "key": "bb_maker-NEARUSDT-5m",
@@ -5547,8 +5547,8 @@
    "oos_sharpe": 2.1,
    "score": 2.1,
    "signal": 0.0,
-   "weight": 0.134,
-   "fit": 0.89,
+   "weight": 0.168,
+   "fit": 1.117,
    "mode": "live",
    "sig_last": "2026-12-18 08:05:00",
    "sig_pct": 59.55
@@ -5567,8 +5567,8 @@
    "oos_sharpe": 1.66,
    "score": 1.66,
    "signal": 0.0,
-   "weight": 0.263,
-   "fit": 0.875,
+   "weight": 0.335,
+   "fit": 1.117,
    "mode": "live",
    "sig_last": "2026-12-18 00:50:00",
    "sig_pct": 22.43
@@ -5589,8 +5589,8 @@
    "oos_sharpe": 0.84,
    "score": 0.51,
    "signal": 0.0,
-   "weight": 0.063,
-   "fit": 0.42,
+   "weight": 0.168,
+   "fit": 1.117,
    "mode": "live",
    "sig_last": "2026-12-17 19:50:00",
    "sig_pct": 9.08
