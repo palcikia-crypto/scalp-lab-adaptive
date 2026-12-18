@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:55:59Z",
+ "updated": "2026-12-18T14:17:34Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -13,108 +13,108 @@
   "passed": 22,
   "passed_list": [
    {
-    "key": "spike_bb-APTUSDT-5m",
-    "sharpe": 2.43
+    "key": "spike_bb-FILUSDT-15m",
+    "sharpe": 1.89
    },
    {
     "key": "ema_snap-APTUSDT-15m",
     "sharpe": 1.74
    },
    {
-    "key": "wick_vol-AVAXUSDT-15m",
-    "sharpe": 2.42
-   },
-   {
-    "key": "bb_vol-APTUSDT-15m",
-    "sharpe": 2.52
-   },
-   {
-    "key": "streak_vol-ARBUSDT-15m",
-    "sharpe": 2.4
-   },
-   {
     "key": "flow_fade-LINKUSDT-15m",
     "sharpe": 2.01
-   },
-   {
-    "key": "ema_snap-LTCUSDT-15m",
-    "sharpe": 1.58
-   },
-   {
-    "key": "spike_follow-BTCUSDT-15m",
-    "sharpe": 2.47
-   },
-   {
-    "key": "streak_vol-ETHUSDT-15m",
-    "sharpe": 1.23
-   },
-   {
-    "key": "wick_vol-PEPEUSDT-15m",
-    "sharpe": 2.33
-   },
-   {
-    "key": "spike_revert-XRPUSDT-15m",
-    "sharpe": 3.72
-   },
-   {
-    "key": "spike_bb-FILUSDT-15m",
-    "sharpe": 1.89
-   },
-   {
-    "key": "streak_vol-SOLUSDT-15m",
-    "sharpe": 1.69
-   },
-   {
-    "key": "vwap_reversion-LTCUSDT-15m",
-    "sharpe": 2.16
-   },
-   {
-    "key": "bb_vol-OPUSDT-15m",
-    "sharpe": 1.11
-   },
-   {
-    "key": "spike_revert-SUIUSDT-15m",
-    "sharpe": 2.63
    },
    {
     "key": "wick_vol-OPUSDT-15m",
     "sharpe": 2.73
    },
    {
-    "key": "crash_revert-DOGEUSDT-5m",
-    "sharpe": 1.5
+    "key": "streak_vol-LTCUSDT-15m",
+    "sharpe": 1.6
    },
    {
-    "key": "spike_follow-ADAUSDT-5m",
-    "sharpe": 1.19
+    "key": "spike_revert-XRPUSDT-15m",
+    "sharpe": 3.72
    },
    {
-    "key": "bollinger_reversion-SUIUSDT-15m",
-    "sharpe": 1.45
+    "key": "streak_vol-ETHUSDT-15m",
+    "sharpe": 1.23
+   },
+   {
+    "key": "spike_bb-APTUSDT-5m",
+    "sharpe": 2.43
+   },
+   {
+    "key": "ema_snap-LTCUSDT-15m",
+    "sharpe": 1.58
    },
    {
     "key": "spike_revert-ARBUSDT-5m",
     "sharpe": 1.33
    },
    {
-    "key": "streak_vol-LTCUSDT-15m",
-    "sharpe": 1.6
+    "key": "spike_revert-SUIUSDT-15m",
+    "sharpe": 2.63
+   },
+   {
+    "key": "spike_follow-ADAUSDT-5m",
+    "sharpe": 1.19
+   },
+   {
+    "key": "wick_vol-AVAXUSDT-15m",
+    "sharpe": 2.42
+   },
+   {
+    "key": "spike_follow-BTCUSDT-15m",
+    "sharpe": 2.47
+   },
+   {
+    "key": "bb_vol-APTUSDT-15m",
+    "sharpe": 2.52
+   },
+   {
+    "key": "streak_vol-SOLUSDT-15m",
+    "sharpe": 1.69
+   },
+   {
+    "key": "bollinger_reversion-SUIUSDT-15m",
+    "sharpe": 1.45
+   },
+   {
+    "key": "crash_revert-DOGEUSDT-5m",
+    "sharpe": 1.5
+   },
+   {
+    "key": "bb_vol-OPUSDT-15m",
+    "sharpe": 1.11
+   },
+   {
+    "key": "wick_vol-PEPEUSDT-15m",
+    "sharpe": 2.33
+   },
+   {
+    "key": "streak_vol-ARBUSDT-15m",
+    "sharpe": 2.4
+   },
+   {
+    "key": "vwap_reversion-LTCUSDT-15m",
+    "sharpe": 2.16
    }
   ]
  },
  "brain": {
   "regimes": {
    "range": 1,
-   "calm": 1,
-   "trend": 3
+   "trend": 3,
+   "calm": 1
   },
   "learned": {
-   "meanrev:range": -0.141,
-   "meanrev:calm": 0.001,
+   "meanrev:range": -0.18,
+   "meanrev:calm": -0.005,
    "meanrev:spike": -0.028,
    "trend:trend": 0.069,
    "trend:range": 0.069,
-   "meanrev:trend": 0.003,
+   "meanrev:trend": 0.01,
    "meanrev:chop": 0.058
   },
   "confidence_pct": {
@@ -150,29 +150,29 @@
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
-    "weight": 0.33,
-    "fit": 1.099,
+    "weight": 0.332,
+    "fit": 1.107,
     "gold": true,
     "signal": 1.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.086,
-    "fit": 0.571,
+    "weight": 0.092,
+    "fit": 0.612,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.33,
-    "fit": 1.099,
+    "weight": 0.184,
+    "fit": 0.612,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.165,
-    "fit": 1.099,
+    "weight": 0.092,
+    "fit": 0.612,
     "gold": false,
     "signal": 0.0
    }
