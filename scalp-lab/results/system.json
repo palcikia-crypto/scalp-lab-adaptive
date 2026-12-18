@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:25:15Z",
+ "updated": "2026-12-18T19:50:52Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -169,8 +169,8 @@
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.084,
-    "fit": 0.56,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": -1.0
    }
