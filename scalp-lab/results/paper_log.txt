@@ -1,3 +1,2 @@
-paper: STOP LOSS bb_maker-NEARUSDT-1m -2.60%
 paper: shadow mode for wick_vol-FILUSDT-5m - 5 убытков подряд / сумма -3.0% — пауза, сигналы пишутся без риска
 paper: equity 1370.56, trades 248, open 5, shadow 52
