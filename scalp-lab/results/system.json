@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:38:49Z",
+ "updated": "2026-12-19T14:04:23Z",
  "stage": "исследование + золото",
  "queue": {
   "total": 6058,
@@ -108,7 +108,7 @@
    "trend": 2
   },
   "learned": {
-   "meanrev:range": -0.04,
+   "meanrev:range": -0.053,
    "meanrev:calm": 0.003,
    "meanrev:spike": -0.003,
    "trend:trend": 0.069,
@@ -142,43 +142,43 @@
   "portfolio": [
    {
     "key": "wick_vol-OPUSDT-15m",
-    "weight": 0.349,
-    "fit": 1.107,
+    "weight": 0.276,
+    "fit": 0.875,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "wick_vol-AVAXUSDT-15m",
-    "weight": 0.166,
-    "fit": 1.107,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": true,
     "signal": 0.0
    },
    {
     "key": "bb_maker-NEARUSDT-5m",
-    "weight": 0.194,
-    "fit": 0.647,
+    "weight": 0.196,
+    "fit": 0.654,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "bollinger_reversion-NEARUSDT-5m",
-    "weight": 0.208,
-    "fit": 0.647,
+    "weight": 0.21,
+    "fit": 0.654,
     "gold": false,
     "signal": 1.0
    },
    {
     "key": "vol_burst_revert-ARBUSDT-5m",
-    "weight": 0.332,
-    "fit": 1.107,
+    "weight": 0.263,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    },
    {
     "key": "spike_bb-BNBUSDT-5m",
-    "weight": 0.166,
-    "fit": 1.107,
+    "weight": 0.131,
+    "fit": 0.875,
     "gold": false,
     "signal": 0.0
    }
